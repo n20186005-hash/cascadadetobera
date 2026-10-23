@@ -18,7 +18,7 @@
     "title": "Cascada de Tobera (Tobera)",
     "subtitle": "Monumento natural de travertino · Burgos, Castilla y León",
     "rating": "4.7",
-    "reviewCount": "8,488 opiniones",
+    "reviewCount": "8.648 opiniones",
     "type": "Lugar turístico · Monumento natural protegido",
     "openMaps": "Ver en Google Maps"
   },
@@ -84,7 +84,7 @@
       {
         "id": "mills",
         "title": "Watermill Heritage — Los molinos del río Molinar",
-        "content": "El río Molinar toma su nombre precisamente de la numerosa cadena de molinos harineros y batanes que aprovechaban su caudal constante desde la Edad Media hasta mediados del siglo XX. Se han documentado 17 ingenios hidráulicos a lo largo de su recorrido, de los que 4 se encontraban en el tramo inmediatamente superior e inferior a la Cascada de Tobera. Restos de su infraestructura —presas de derivación parcial, canales de azud (acequias), muros de contención en mampostería de caliza y cimentaciones de ruedas de paletas horizontales— aún son visibles en senderos accesibles al público. Este patrimonio industrial hidráulico fue declarado 'Bien de Interés Cultural' en la categoría de 'Lugar Etnográfico' por la Junta de Castilla y León en 2011, y se pueden adquirir guías interpretativas en la Oficina de Turismo de Frías."
+        "content": "El río Molinar toma su nombre precisamente de la numerosa cadena de molinos harineros y batanes que aprovechaban su caudal constante desde la Edad Media hasta mediados del siglo XX. Varios ingenios hidráulicos se distribuyen a lo largo de su recorrido, con algunos en los tramos superior e inferior a la Cascada de Tobera. Restos de su infraestructura —presas de derivación parcial, canales de azud (acequias), muros de contención en mampostería de caliza y cimentaciones de ruedas de paletas horizontales— aún son visibles en senderos accesibles al público. Este patrimonio industrial hidráulico está inventariado como patrimonio etnográfico (el catálogo oficial se consulta en la Oficina de Turismo de Frías), donde también se adquieren guías interpretativas."
       },
       {
         "id": "climate",
@@ -104,7 +104,7 @@
       {
         "id": "facilities",
         "title": "Facilities & Services — Infraestructura pública de acceso",
-        "content": "La visita a la Cascada de Tobera se apoya en una red de infraestructura de carácter público mantenida por el Ayuntamiento de Frías y la Diputación de Burgos: 1) Área Recreativa de Tobera, con mesas de picnic y bancos (uso exclusivo para picnics sin cocina de fuego). 2) Señalización vertical y horizontal de la Ruta SL-BU 17 'Sendero de la Cascada de Tobera' (4,8 km de recorrido de nivel bajo, marcado blanco y rojo). 3) Paneles interpretativos trilingües (es, en, zh) sobre la geología, biodiversidad y patrimonio de molinos en los dos miradores oficiales. 4) Paneles pictográficos para personas con necesidades educativas especiales, ubicados en el mirador inferior. 5) Bicicletario público en el área recreativa. Para servicios complementarios de hostelería, aseos, alojamiento y comercio, consulte la sección dedicada 'Servicios para el Visitante' en esta misma guía."
+        "content": "La visita a la Cascada de Tobera se apoya en una red de infraestructura de carácter público mantenida por el Ayuntamiento de Frías y la Diputación de Burgos: 1) Área Recreativa de Tobera, con mesas de picnic y bancos (uso exclusivo para picnics sin cocina de fuego). 2) Señalización vertical y horizontal de la Ruta SL-BU 17 'Sendero de la Cascada de Tobera' (recorrido de corta distancia, marcado blanco y rojo). 3) Paneles interpretativos trilingües (es, en, zh) sobre la geología, biodiversidad y patrimonio de molinos en los dos miradores oficiales. 4) Paneles pictográficos para personas con necesidades educativas especiales, ubicados en el mirador inferior. 5) Bicicletario público en el área recreativa. Para servicios complementarios de hostelería, aseos, alojamiento y comercio, consulte la sección dedicada 'Servicios para el Visitante' en esta misma guía."
       }
     ]
   },
@@ -129,7 +129,7 @@
     "city": "Localidad",
     "cityValue": "Tobera (Burgos) — Pedanía de Frías",
     "googleRating": "Valoración Google",
-    "googleRatingValue": "4,7 / 5 · 8 488 reseñas (2026)",
+    "googleRatingValue": "4,7 / 5 · 8 648 reseñas (2026)",
     "address": "Dirección postal",
     "addressValue": "C. San Vicente, 2, 09211 Tobera, Burgos, Castilla y León, España",
     "plusCode": "Plus Code",
@@ -153,7 +153,7 @@
     "accessibilityGrade": "Grado de accesibilidad",
     "accessibilityGradeValue": "Grado 2 (moderado) · Primer mirador accesible a silla de ruedas; senderos inferiores no aptos. Ver sección accesibilidad en FAQ.",
     "protectionLevel": "Nivel de protección legal",
-    "protectionLevelValue": "BIC (Bien de Interés Cultural · Etnográfico 2011) · LIC + ZEPA Natura 2000 · Parque Natural Montes Obarenes-San Zadornil"
+    "protectionLevelValue": "BIC (Bien de Interés Cultural · Etnográfico) · LIC + ZEPA Natura 2000 · Parque Natural Montes Obarenes-San Zadornil"
   },
   "hours": {
     "title": "Horario de visita y temporada",
@@ -192,12 +192,12 @@
     "publicTransport": "Transporte público local (Las Merindades)",
     "publicTransportDesc": "Autobús comarcal Burgos–Briviesca–Frías con parada en cruce de Tobera (1,2 km de distancia al mirador superior, camino asfaltado). Horarios reducidos en fin de semana: recomendable confirmar en TURESPAÑA.",
     "walking": "Rutas a pie señalizadas",
-    "walkingDesc": "SL-BU 17 Cascada de Tobera (4,8 km, nivel bajo): sale del Área Recreativa, rodea la cortina de agua y regresa. SL-BU 18 Variante Puente Viejo de Frías (8,3 km): conecta con el casco histórico de Frías por la margen izquierda del Molinar.",
+    "walkingDesc": "SL-BU 17 Cascada de Tobera (recorrido de corta distancia, nivel bajo): sale del Área Recreativa, rodea la cortina de agua y regresa. SL-BU 18 Variante Puente Viejo de Frías (recorrido más largo): conecta con el casco histórico de Frías por la margen izquierda del Molinar.",
     "driving": "En coche (accesos y aparcamiento)",
     "drivingDesc": "La carretera BU-V-1002 tiene 2 tramos con curvas cerradas en los últimos 3 km; conducción atenta. Aparcamiento público general en el Área Recreativa (70 plazas). Los fines de semana en primavera-verano, desde las 11:00 hasta las 17:00 el acceso inmediato a la cascada se cierra a vehículos particulares; se recomienda llegar temprano (antes de las 09:00) o bien hacer la caminata desde el Área Recreativa hasta el mirador inferior (15 min de bajada)."
   },
   "route": {
-    "title": "Ruta interpretativa recomendada (SL-BU 17 · 4,8 km · 2h30)",
+    "title": "Ruta interpretativa recomendada (SL-BU 17 · recorrido de corta distancia · unas 2 h)",
     "overview": "Sendero circular de nivel bajo-moderado, con ascenso acumulado de 142 metros y 7 puntos de parada interpretativa. Marcaje blanco/rojo.",
     "steps": [
       "0,0 km · Salida desde el Área Recreativa de Tobera (información + mapa + wc público)",
@@ -207,7 +207,7 @@
       "2,4 km · Mirador Inferior · Acceso a pie a la base de la cortina · Zona de observación de comunidades de musgos",
       "3,2 km · Desvío a Cueva de la Virgen (no accesible al público, mirador pictográfico) — Leyenda de Maria la pastora",
       "3,9 km · Bifurcación SL-BU 18 Frías: retorno por margen derecha del río Molinar, zona de observación de flora ribereña",
-      "4,8 km · Llegada al Área Recreativa + panel de Código Leave No Trace"
+      "Recorrido de corta distancia · Llegada al Área Recreativa + panel de Código Leave No Trace"
     ]
   },
   "photoSpots": {
@@ -344,7 +344,7 @@
       },
       {
         "question": "¿Hay aparcamiento público cercano y cuánto cuesta?",
-        "answer": "Existen dos áreas de estacionamiento gestionadas directamente por el Ayuntamiento de Frías, ambas GRATUITAS y sin servicio de vigilancia: 1) Área Recreativa de Tobera: ~70 plazas, de acceso cómodo, ubicada a 400 metros del mirador superior (caminata de 6 minutos). 2) Zona inmediata de acceso: ~25 plazas, reservadas a personas con movilidad reducida y servicios de emergencia. Los fines de semana entre las 11:00 y las 17:00 de marzo a octubre el acceso vehicular inmediato suele cerrarse; en ese caso solo se puede utilizar el Área Recreativa."
+        "answer": "Existen dos áreas de estacionamiento gestionadas directamente por el Ayuntamiento de Frías, ambas GRATUITAS y sin servicio de vigilancia: 1) Área Recreativa de Tobera: varias decenas de plazas, de acceso cómodo, ubicada a unos 400 metros del mirador superior. 2) Zona inmediata de acceso: plazas reducidas, reservadas a personas con movilidad reducida y servicios de emergencia. Los fines de semana entre las 11:00 y las 17:00 de marzo a octubre el acceso vehicular inmediato suele cerrarse; en ese caso solo se puede utilizar el Área Recreativa."
       },
       {
         "question": "¿Qué opciones de restauración y alojamiento existen cerca? (sin recomendación comercial)",
@@ -504,7 +504,7 @@
       "burgos": "Diputación Provincial de Burgos · Turismo Burgos",
       "frias": "Ayuntamiento de Frías · Concejo municipal de Tobera pedanía",
       "naturalHeritage": "Fundación Patrimonio Natural de Castilla y León",
-      "natura2000": "Red Natura 2000 de la Unión Europea · Comisión Europea (DG ENV)"
+      "galicia": "Turismo de Galicia · Portal oficial"
     },
     "disclaimer": "Este sitio web es un proyecto editorial independiente de información turística, científica y cultural de terceros, redactado por voluntarios y asociados de la Asociación Independiente de Investigación Turística y del Patrimonio Natural. NO ESTAMOS AFILIADOS ni patrocinados por el Gobierno de España, la Junta de Castilla y León, la Diputación de Burgos, el Ayuntamiento de Frías ni operadoras comerciales de ningún tipo. La información se publica con fines exclusivamente divulgativos, sin ánimo de lucro y bajo licencia Creative Commons BY-NC-SA 4.0 España, siempre que se mencione la autoría. No hacemos recomendaciones comerciales de ningún establecimiento concreto ni aceptamos publicidad. Los derechos de autor de las imágenes son propiedad de sus autores originales y se reproducen con su consentimiento expreso."
   },

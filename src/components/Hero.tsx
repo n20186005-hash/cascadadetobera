@@ -6,6 +6,7 @@ const ALT_I18N: Record<string, string> = {
   es: 'Cascada de Tobera - Vista principal en Tobera, Burgos, España',
   en: 'Cascada de Tobera - Main view in Tobera, Burgos, Spain',
   zh: '托贝拉瀑布 Cascada de Tobera - 西班牙布尔戈斯托贝拉主景',
+  fr: 'Cascada de Tobera - Vue principale à Tobera, Burgos, Espagne',
 };
 
 export default function Hero() {

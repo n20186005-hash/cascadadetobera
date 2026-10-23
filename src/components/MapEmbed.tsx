@@ -6,7 +6,7 @@ const OFFICIAL_URLS = [
   { key: 'burgos', href: 'https://turismoburgos.org/' },
   { key: 'frias', href: 'http://www.ciudaddefrias.es/' },
   { key: 'naturalHeritage', href: 'https://patrimonionatural.org/' },
-  { key: 'natura2000', href: 'https://ec.europa.eu/environment/nature/natura2000/' },
+  { key: 'galicia', href: 'https://www.turismo.gal/' },
 ];
 
 const MAPS_EMBED_SRC =
@@ -16,6 +16,7 @@ const ALT_I18N: Record<string, string> = {
   es: 'Mapa de ubicación de la Cascada de Tobera en Tobera, Burgos, España',
   en: 'Location map of Cascada de Tobera in Tobera, Burgos, Spain',
   zh: '托贝拉瀑布 Cascada de Tobera 地理位置地图（西班牙布尔戈斯托贝拉）',
+  fr: "Plan d'emplacement de la Cascada de Tobera à Tobera, Burgos, Espagne",
 };
 
 export default function MapEmbed() {

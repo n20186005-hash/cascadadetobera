@@ -1,0 +1,16 @@
+export const DOMAIN_NAME = 'cascadadetobera.com';
+export const SITE_URL = `https://${DOMAIN_NAME}`;
+export const ATTRACTION_FULL_NAME = 'Cascada de Tobera';
+export const ATTRACTION_SHORT_NAME = 'Cascada de Tobera';
+export const CITY_NAME = 'Tobera';
+export const STATE_PROVINCE = 'Burgos';
+export const STATE_REGION = 'Castilla y León';
+export const COUNTRY_NAME_ES = 'España';
+export const MAPS_SHARE_URL = 'https://maps.app.goo.gl/7X96TBmK29sVp9Wp7';
+export const GOOGLE_RATING = '4,7';
+export const GOOGLE_REVIEW_COUNT = '8.648';
+export const LATITUDE = 42.7500214;
+export const LONGITUDE = -3.3049858;
+export const PLUS_CODE = 'QM2W+22 Tobera, España';
+export const ADDRESS = 'C. San Vicente, 2, 09211 Tobera, Burgos, España';
+export const HERO_IMAGE_URL = `https://${DOMAIN_NAME}/gallery/cascada-de-tobera-1.jpg`;

@@ -1,10 +1,19 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+
+const NOTE_LABEL: Record<string, string> = {
+  es: 'Nota:',
+  en: 'Note:',
+  zh: '说明：',
+  fr: 'Note :',
+};
 
 export default function CitationsSection() {
   const t = useTranslations('citations');
   const messages = useMessages() as any;
+  const locale = useLocale();
+  const noteLabel = NOTE_LABEL[locale] || NOTE_LABEL.es;
   const blocks = messages?.citations?.blocks || [];
 
   return (
@@ -57,7 +66,7 @@ export default function CitationsSection() {
                 style={{ color: 'var(--text-muted)' }}
               >
                 <span className="font-semibold" style={{ color: 'var(--text-primary)' }}>
-                  说明 Note：
+                  {noteLabel}
                 </span>
                 <span className="ml-1.5">{b.note}</span>
               </div>

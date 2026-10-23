@@ -13,6 +13,9 @@ const ALT_ENTITY: Record<string, { fallback: (i: number) => string }> = {
   zh: {
     fallback: (i: number) => `托贝拉瀑布 Cascada de Tobera — 西班牙布尔戈斯托贝拉自然景点图片 No.${i + 1}`,
   },
+  fr: {
+    fallback: (i: number) => `Cascada de Tobera — image ${i + 1} du site naturel à Tobera, Burgos, Espagne`,
+  },
 };
 
 const BASE_PHOTOS = [

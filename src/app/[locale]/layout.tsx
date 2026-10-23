@@ -43,8 +43,8 @@ const LOCALE_DATA: Record<string, {
     ogLocale: 'es_ES',
     htmlLang: 'es',
     countryName: COUNTRY_NAME_ES,
-    metaTitle: 'Cascada de Tobera (Tobera) - Guía del Visitante y Ubicación',
-    metaDescription: `Descubre ${ATTRACTION_FULL_NAME}, el emblemático monumento natural de travertino en ${CITY_NAME}, ${STATE_PROVINCE}, ${COUNTRY_NAME_ES}. Consulta el mapa de ubicación, horarios, servicios al visitante, el ${NEARBY_LANDMARK_1_ES} cercano y consejos LNT de viaje por Las Merindades.`,
+    metaTitle: 'Cascadas de Tobera: ruta, cómo llegar y qué ver cerca de Frías',
+    metaDescription: `Planifica tu visita a las cascadas de Tobera: paseo del Molinar, acceso, aparcamiento y opciones para comer y conocer Frías. Guía independiente.`,
     ogTitle: `Cascada de Tobera - Guía de Viaje de ${CITY_NAME}, ${STATE_PROVINCE}`,
     ogDescription: `Guía oficial de visitantes de ${ATTRACTION_FULL_NAME} en ${CITY_NAME}, ${STATE_PROVINCE}, ${COUNTRY_NAME_ES}. Ubicación, flora y fauna protegida Natura 2000 (ES4120017) y acceso.`,
     nearby1: NEARBY_LANDMARK_1_ES,
@@ -210,6 +210,35 @@ const LOCALE_DATA: Record<string, {
       },
     ],
   },
+  fr: {
+    ogLocale: 'fr_FR',
+    htmlLang: 'fr',
+    countryName: 'Espagne',
+    metaTitle: 'Cascada de Tobera (Tobera) - Guide de visite et localisation',
+    metaDescription: `Découvrez ${ATTRACTION_FULL_NAME}, le monument naturel de travertin à ${CITY_NAME}, ${STATE_PROVINCE}, Espagne. Accès, services, ${NEARBY_LANDMARK_1_EN} et conseils de voyage.`,
+    ogTitle: `Cascada de Tobera - Guide de ${CITY_NAME}, ${STATE_PROVINCE}`,
+    ogDescription: `Guide visiteur de ${ATTRACTION_FULL_NAME} à ${CITY_NAME}, ${STATE_PROVINCE}, Espagne.`,
+    nearby1: NEARBY_LANDMARK_1_EN,
+    nearby2: NEARBY_LANDMARK_2_EN,
+    faq: [
+      {
+        q: 'Où se trouve exactement la cascade de Tobera ?',
+        a: 'La cascade de Tobera se trouve dans le hameau de Tobera, commune de Frías, comarque de Las Merindades, province de Burgos, Castille-et-Léon, Espagne. Adresse postale : C. San Vicente, 2, 09211 Tobera, Burgos, Espagne. Coordonnées : 42.7500214 N, -3.3049858 W.',
+      },
+      {
+        q: 'La visite est-elle gratuite ?',
+        a: 'Oui. C\'est un espace naturel public, gratuit toute l\'année, 24 h/24. Pas de billetterie ni de parking payant. L\'Aire de Loisirs a des horaires saisonniers, mais le site naturel reste accessible.',
+      },
+      {
+        q: 'Quelle est la meilleure saison ?',
+        a: 'Le printemps (mars-juin) pour le débit d\'eau, l\'automne pour les couleurs. Évitez les heures centrales en été.',
+      },
+      {
+        q: 'Peut-on se baigner ou faire un barbecue ?',
+        a: 'La baignade est interdite (protection d\'une espèce aquatique et crues soudaines). Feu et barbecues sont strictement interdits dans tout le périmètre protégé. Pique-nique uniquement sur les tables de l\'Aire de Loisirs.',
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -228,8 +257,15 @@ export async function generateMetadata({
   const esUrl = `${baseUrl}/es`;
   const enUrl = `${baseUrl}/en`;
   const zhUrl = `${baseUrl}/zh`;
+  const frUrl = `${baseUrl}/fr`;
   const selfUrl =
-    locale === 'zh' ? zhUrl : locale === 'en' ? enUrl : esUrl;
+    locale === 'zh'
+      ? zhUrl
+      : locale === 'en'
+        ? enUrl
+        : locale === 'fr'
+          ? frUrl
+          : esUrl;
 
   return {
     metadataBase: new URL(baseUrl),
@@ -241,6 +277,7 @@ export async function generateMetadata({
         es: esUrl,
         en: enUrl,
         zh: zhUrl,
+        fr: frUrl,
         'x-default': esUrl,
       },
     },
