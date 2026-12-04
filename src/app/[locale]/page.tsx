@@ -2,6 +2,7 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
+import NearbyHighlights from '@/components/NearbyHighlights';
 import CulturalTimeline from '@/components/CulturalTimeline';
 import BasicInfo from '@/components/BasicInfo';
 import HoursSection from '@/components/HoursSection';
@@ -38,6 +39,7 @@ export default async function HomePage({
       <main>
         <Hero />
         <Intro />
+        <NearbyHighlights locale={locale} />
         <CulturalTimeline />
         <BasicInfo />
         <HoursSection />

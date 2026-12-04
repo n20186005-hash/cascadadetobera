@@ -3,186 +3,341 @@
     "name": "Tedeja Fortress",
     "walk": "Walk up from Trespaderne to see how the old walls commanded La Horadada pass.",
     "photo": "From the path, frame a stretch of masonry against the Ebro corridor.",
-    "detail": "The enclosure shows why this crossing mattered: the hills squeeze the Ebro into a narrow corridor. Read the surviving wall lines against the land before heading downhill."
+    "detail": "The enclosure shows why this crossing mattered: the hills squeeze the Ebro into a narrow corridor. Read the surviving wall lines against the land before heading downhill.",
+    "background": "Trace the walls from the approach before looking out across the valley. Their position above the pass explains the fort’s defensive role. Retrace the approach and save time for the descent.",
+    "extraFaq": {
+      "q": "Where can I get the context before the climb?",
+      "a": "Start at the La Horadada interpretation centre in Trespaderne to place the fort in relation to the Ebro crossing."
+    }
   },
   "cuevas-de-los-portugueses": {
     "name": "Portuguese Caves",
     "walk": "Look for the rock-cut chambers at Tartalés de Cilla, a trace of early hermit communities.",
     "photo": "Photograph the openings from outside and give the edge a wide berth.",
-    "detail": "The caves are at Tartalés de Cilla. Several other hermit sites lie in the same valley, so use the full place name when planning. Wear shoes with good grip."
+    "detail": "The caves are at Tartalés de Cilla. Several other hermit sites lie in the same valley, so use the full place name when planning. Wear shoes with good grip.",
+    "background": "Study the chambers from outside. The hermitage was made by hollowing out the rock. Compare the openings and leave the narrow approaches clear when you stop.",
+    "extraFaq": {
+      "q": "Which village should I enter in the navigator?",
+      "a": "Add Tartalés de Cilla to the cave name. The Cillaperlata hermitages are a separate stop."
+    }
   },
   "cillaperlata": {
     "name": "Cillaperlata",
     "walk": "Start in the lower quarter by the Ebro bend and the Covanuto and Cueva Grande rock hermitages.",
     "photo": "Frame the lower houses and the curve of the river from the public lane.",
-    "detail": "Split the walk between the lower riverside quarter and the village houses. The riverside caves here are a separate site from the chambers at Tartalés de Cilla."
+    "detail": "Split the walk between the lower riverside quarter and the village houses. The riverside caves here are a separate site from the chambers at Tartalés de Cilla.",
+    "background": "In the lower quarter, compare the houses with the chambers cut into the riverbank. Hermit life and the present village represent different uses of the same bend. Finish on the village streets.",
+    "extraFaq": {
+      "q": "Where should I go if I only have time for one part?",
+      "a": "Choose the lower quarter. It puts the village, the Ebro and the riverside chambers in context in one stop."
+    }
   },
   "desfiladero-de-herran": {
     "name": "Herrán Gorge",
     "walk": "Leave Herrán on the SLC-BU 103 and follow the Purón between the walls of the Sierra de Arcena.",
     "photo": "At the narrows, frame the water and cliffs from the firm part of the path.",
-    "detail": "The full SLC-BU 103 loop is listed at 7.8 km and about two and a half hours by the regional tourism office. For a shorter visit, walk in from Herrán and retrace your steps."
+    "detail": "The full SLC-BU 103 loop is listed at 7.8 km and about two and a half hours by the regional tourism office. For a shorter visit, walk in from Herrán and retrace your steps.",
+    "background": "The Purón gorge served as a route between valleys. At the narrows, notice how the trail and river share the valley floor. On a short out-and-back, use the first narrows as a landmark before returning to Herrán.",
+    "extraFaq": {
+      "q": "What marks the circular trail?",
+      "a": "Look for SLC-BU 103 on signs in Herrán. For the short walk, retrace the approach instead of completing the full circuit."
+    }
   },
   "monasterio-san-salvador-ona": {
     "name": "San Salvador Monastery",
     "walk": "From Oña’s square, visit the monastery and allow time for the royal tombs and cloister.",
     "photo": "Step back into the square for a frame that includes the portal and façade.",
-    "detail": "The church contains tombs linked to the history of Castile, including that of Sancho García. Check which spaces your ticket covers and give the gardens a separate stop."
+    "detail": "The church contains tombs linked to the history of Castile, including that of Sancho García. Check which spaces your ticket covers and give the gardens a separate stop.",
+    "background": "Sancho García founded the monastery in 1011. Compare the abbey church with the more enclosed cloister. The tombs explain the monastery’s links with the counts and the Castilian monarchy. Begin in the church and continue into the cloister if your ticket includes it.",
+    "extraFaq": {
+      "q": "Which part best explains the link with Castile?",
+      "a": "Start at the royal and comital tombs and find Sancho García’s burial before continuing towards the cloister."
+    }
   },
   "jardines-benedictinos-ona": {
     "name": "Benedictine Gardens of Oña",
     "walk": "Follow the garden paths through the monastery’s former grounds and notice how water shapes the walk.",
     "photo": "Use the lines of the terraces for depth from a garden path.",
-    "detail": "The former monastery grounds form part of the Secret Garden. Alternate the tree-lined paths with the open areas to see how the landscape and outdoor art change along the walk."
+    "detail": "The former monastery grounds form part of the Secret Garden. Alternate the tree-lined paths with the open areas to see how the landscape and outdoor art change along the walk.",
+    "background": "The monastic gardens once put this ground to productive use. Terraces and water still make that layout legible among the Secret Garden’s modern artworks. Follow a terrace first, then compare it with the wooded area.",
+    "extraFaq": {
+      "q": "Can I get a sense of the gardens on a short visit?",
+      "a": "Yes. Start on a terrace and follow the water towards the trees to compare the two settings."
+    }
   },
   "salinas-poza-de-la-sal": {
     "name": "Poza de la Sal Saltworks",
     "walk": "Walk the saltworks paths to find the shallow pans where brine once evaporated.",
     "photo": "Frame several pans together while staying on the path.",
-    "detail": "The pans occupy several levels. A higher viewpoint shows the scale of the works and how much open ground was needed to evaporate the brine before collecting salt."
+    "detail": "The pans occupy several levels. A higher viewpoint shows the scale of the works and how much open ground was needed to evaporate the brine before collecting salt.",
+    "background": "The oldest storehouse dates to the reign of Philip II and reflects how salt production also depended on storage. Shallow pans spread the brine into a thin layer so the water could evaporate. Notice how the same arrangement repeats at different levels. On the way back, compare the view from above with the edges visible from the path.",
+    "extraFaq": {
+      "q": "What were the pans used for?",
+      "a": "The shallow surfaces spread brine so the water could evaporate. From higher ground you can see several pans as one system."
+    }
   },
   "castillo-poza-de-la-sal": {
     "name": "Castle of the Rojas",
     "walk": "Look above the village for the castle and follow the marked approach up the hillside.",
     "photo": "From above, frame the village and salt basin while staying back from the edge.",
-    "detail": "This stop looks down on the village. Save the saltworks for after the descent and notice on the climb how the fortification uses the rock."
+    "detail": "This stop looks down on the village. Save the saltworks for after the descent and notice on the climb how the fortification uses the rock.",
+    "background": "The historical approach used steps cut into the rock itself. Look from the village at how the Rojas castle fits onto the rocky spur. Above, compare natural rock with built masonry. Allow separate blocks of time for the ascent and the saltworks.",
+    "extraFaq": {
+      "q": "What can I see without making the full climb?",
+      "a": "From the village you can see how the castle crowns the rock. Use that view to understand its position before deciding whether to climb."
+    }
   },
   "alcazar-condestables": {
     "name": "Alcázar of the Constables",
     "walk": "Start on the Alcázar square and visit the regional history museum inside the old two-towered palace.",
     "photo": "From the square, leave some space around both towers in the frame.",
-    "detail": "The fourteenth-century castle-palace is known as Las Torres. The museum occupies the same building, so you can see the architecture and collections in one stop. Ask the museum about guided tours and audio guides."
+    "detail": "The fourteenth-century castle-palace is known as Las Torres. The museum occupies the same building, so you can see the architecture and collections in one stop. Ask the museum about guided tours and audio guides.",
+    "background": "The Velasco palace combines a fortified profile with a residential role. From the square, see how the centre connects the twin towers. Inside, allow time both for the regional exhibits and for the building itself.",
+    "extraFaq": {
+      "q": "Are the alcázar and the museum separate stops?",
+      "a": "The Las Merindades History Museum is inside the same palace. See the towers from the square first, then visit the collections."
+    }
   },
   "monasterio-santa-clara": {
     "name": "Santa Clara Monastery",
     "walk": "Approach the monastery to see its different architectural phases and leave time for the museum.",
     "photo": "From the public approach, frame the church alongside the monastery buildings.",
-    "detail": "Look for Gothic, Renaissance and Baroque elements. Put the Alcázar in a separate part of the day and allow time to walk between the two sites."
+    "detail": "Look for Gothic, Renaissance and Baroque elements. Put the Alcázar in a separate part of the day and allow time to walk between the two sites.",
+    "background": "Different building phases show how this religious complex expanded over time. Look first at the proportions of the church, then at the later details. Allow a separate stop for the museum after walking outside.",
+    "extraFaq": {
+      "q": "What should I look at before entering the museum?",
+      "a": "From the public approach, compare the church with the rest of the complex. This helps place the building phases you learn about inside."
+    }
   },
   "ermita-san-millan-medina": {
     "name": "San Millán Chapel",
     "walk": "The small chapel houses an interpretation centre for Romanesque art in Las Merindades. Book before travelling.",
     "photo": "Photograph the chapel’s compact form from the public approach.",
-    "detail": "An advance booking is required. Call the Historical Museum at 947 190 746. The chapel is close to Santa Clara, so coordinate the visiting times for the two sites."
+    "detail": "An advance booking is required. Call the Historical Museum at 947 190 746. The chapel is close to Santa Clara, so coordinate the visiting times for the two sites.",
+    "background": "The small chapel puts Romanesque architecture beside the modern interpretation centre inside. Take in its silhouette from the approach before entering the exhibition, then continue to Santa Clara.",
+    "extraFaq": {
+      "q": "Who handles bookings for the interpretation centre?",
+      "a": "The Las Merindades History Museum takes bookings at 947 190 746. Reserve before fitting Santa Clara into the same day."
+    }
   },
   "puente-natural-puentedey": {
     "name": "Puentedey Natural Bridge",
     "walk": "Walk down towards the Nela to see the rock arch beneath the village houses and return by the public lane.",
     "photo": "Frame both the stream and the arch from the accessible bank.",
-    "detail": "The Nela carved this natural arch. Seeing it from river level shows how the rock supports part of the village. Finish by returning to the lanes above."
+    "detail": "The Nela carved this natural arch. Seeing it from river level shows how the rock supports part of the village. Finish by returning to the lanes above.",
+    "background": "Erosion by the Nela left a rock vault with part of the village above it. Look from below first, then return through the upper lanes to see how the rock continues into the settlement.",
+    "extraFaq": {
+      "q": "Which level gives the clearest view of the arch?",
+      "a": "Head down towards the Nela to see the underside, then return through the upper lanes to see where the houses stand."
+    }
   },
   "cascada-de-la-mea": {
     "name": "La Mea Waterfall",
     "walk": "Follow PRC-BU 36 from its parking area to the limestone cliff; the waterfall is seasonal.",
     "photo": "From the path, go wide to capture the whole cliff even when the flow is low.",
-    "detail": "The flow drops in dry conditions, but the cliff still gives the walk a clear destination. For a two-stop outing, walk this trail and set aside time for the natural bridge at Puentedey."
+    "detail": "The flow drops in dry conditions, but the cliff still gives the walk a clear destination. For a two-stop outing, walk this trail and set aside time for the natural bridge at Puentedey.",
+    "background": "The Mea stream drops over a limestone ledge. On the approach, notice the narrowing ravine before looking up at the rock step. Follow the marked path back to the parking area.",
+    "extraFaq": {
+      "q": "What is there to see when the flow is low?",
+      "a": "The trail still shows the narrowing ravine and limestone ledge. For falling water, try after rain or during the thaw."
+    }
   },
   "cueva-ermita-san-bernabe": {
     "name": "San Bernabé Cave Chapel",
     "walk": "At Ojo Guareña, find the chapel tucked into the rock and book entry to see its wall paintings.",
     "photo": "From outside, photograph the junction between the façade and the rock.",
-    "detail": "The San Bernabé visit includes the shrine paintings and cave spaces such as the Silos gallery. The visitor parking area is Alto de la Concha on the BU-V-5626."
+    "detail": "The San Bernabé visit includes the shrine paintings and cave spaces such as the Silos gallery. The visitor parking area is Alto de la Concha on the BU-V-5626.",
+    "background": "The facade turns a cave opening into the threshold of a shrine. Look at that junction outside before joining the tour, then study the paintings at the guide’s designated stop.",
+    "extraFaq": {
+      "q": "Where should I park for the visit?",
+      "a": "Use Alto de la Concha parking on the BU-V-5626 as your reference, then follow the visit operator’s signs."
+    }
   },
   "cueva-palomera": {
     "name": "Palomera Cave",
     "walk": "Book the Palomera tour specifically and use the meeting point given for your chosen itinerary.",
     "photo": "For photos inside, follow your guide’s directions and keep the group moving in narrow passages.",
-    "detail": "The shorter Sima Dolencias tour takes about two and a half hours. Booking is required and the minimum age is 12. Bring warm clothing and boots with rubber soles."
+    "detail": "The shorter Sima Dolencias tour takes about two and a half hours. Booking is required and the minimum age is 12. Bring warm clothing and boots with rubber soles.",
+    "background": "Palomera reveals the karst from inside Ojo Guareña. Notice how narrow passages open into larger chambers. Follow the itinerary on your booking and keep pace with the guide.",
+    "extraFaq": {
+      "q": "Can I take a child under 12?",
+      "a": "The shorter Sima Dolencias route has a minimum age of 12. For a family trip, check the separate San Bernabé visit."
+    }
   },
   "palacio-chiloeches": {
     "name": "Chiloeches Palace",
     "walk": "Head to Plaza de Sancho García for the palace façade and its coats of arms.",
     "photo": "Take a front-on view from the square, then a closer shot of the carved arms.",
-    "detail": "The coat of arms sits at the centre of the composition. Take in the façade from the square first, then look at the arch, balconies and tower finials."
+    "detail": "The coat of arms sits at the centre of the composition. Take in the façade from the square first, then look at the arch, balconies and tower finials.",
+    "background": "A noble family’s coat of arms occupies the most visible part of the facade. Compare the restrained ends with the decorated centre. Stop first opposite the palace, then move to an oblique view.",
+    "extraFaq": {
+      "q": "Which square gives the best view of the main coat of arms?",
+      "a": "Use Plaza de Sancho García. See the whole facade first, then pick out the arms at its centre."
+    }
   },
   "torre-velasco-espinosa": {
     "name": "Velasco Tower",
     "walk": "Include the defensive tower in Espinosa’s heritage walk and view its silhouette from the public street.",
     "photo": "Leave room above the roofline when framing the tower from the street.",
-    "detail": "Look at the tower’s solid profile before heading to the town-centre palaces. The contrast shows how a defensive building differs from the noble façades on the square."
+    "detail": "Look at the tower’s solid profile before heading to the town-centre palaces. The contrast shows how a defensive building differs from the noble façades on the square.",
+    "background": "The tower recalls the defensive role of family residences. From the street, compare its vertical mass with the more open facades in the centre. Use the tower as one end of the heraldic walk.",
+    "extraFaq": {
+      "q": "Which building makes a useful comparison with the tower?",
+      "a": "Compare it with Chiloeches Palace. See the vertical mass of the tower first, then the balconies and coat of arms on the palace facade."
+    }
   },
   "iglesia-santa-cecilia-espinosa": {
     "name": "Santa Cecilia Church",
     "walk": "Stop by the church while walking through town. During visitor access, look for the carved figure of Christ on the cross.",
     "photo": "From public ground, use an oblique angle to show more than one side of the church.",
-    "detail": "The church adds a religious stop to Espinosa’s heraldic walk. Leave time between Plaza de Sancho García and the church, especially if you want to go inside."
+    "detail": "The church adds a religious stop to Espinosa’s heraldic walk. Leave time between Plaza de Sancho García and the church, especially if you want to go inside.",
+    "background": "The stone church stands out among Espinosa’s houses and palaces. Begin with the overall exterior. During interior visits, make the carved Crucifix your first stop inside.",
+    "extraFaq": {
+      "q": "What should I prioritise if the church is open?",
+      "a": "Look for the carved Crucifix. Outside, use the church as a contrast with the palaces on the heraldic walk."
+    }
   },
   "ermita-san-pantaleon-losa": {
     "name": "San Pantaleón de Losa Chapel",
     "walk": "Find the chapel on the rocky spur above the village, then follow the established approach to see the two naves from different periods.",
     "photo": "First capture the silhouette from below, then look for reliefs around the doorway.",
-    "detail": "The slope is part of the visit. Split your time between reading the building from the village and looking at the doorway and adjoining volumes from above."
+    "detail": "The slope is part of the visit. Split your time between reading the building from the village and looking at the doorway and adjoining volumes from above.",
+    "background": "The rocky spur shaped the chapel’s location and exposes the volumes of its two naves. Read the silhouette from the village first, then examine the door carvings when you reach the chapel.",
+    "extraFaq": {
+      "q": "Where can I best distinguish the two naves?",
+      "a": "From the village you can read the silhouette on the rock. Save the entrance carvings for the end of the climb."
+    }
   },
   "colegiata-valpuesta": {
     "name": "Collegiate Church of Valpuesta",
     "walk": "Walk through Valpuesta to the collegiate church and connect it with the documentary heritage of the Valpuesta cartularies.",
     "photo": "From the street, frame the church beside the houses of the old village.",
-    "detail": "The cartularies give Valpuesta a place in the history of written Castilian. A village walk shows the scale of the settlement around the old collegiate church."
+    "detail": "The cartularies give Valpuesta a place in the history of written Castilian. A village walk shows the scale of the settlement around the old collegiate church.",
+    "background": "The Gothic collegiate church is one of the village landmarks, alongside the Velasco tower. The cartularies give the collegiate church a place in the history of written Castilian. Walk through the village before stopping at the church, and use the porch to compare it with the surrounding houses.",
+    "extraFaq": {
+      "q": "Where can I follow up on the cartularies after visiting?",
+      "a": "The Spanish Archives Portal provides the collegiate church’s historical record. Pair it with the village walk to place the building and its documents in context."
+    }
   },
   "salto-del-nervion": {
     "name": "Nervión Waterfall Viewpoint",
     "walk": "Follow the Monte Santiago signs to the lookout. The gorge is visible even during periods of low flow.",
     "photo": "From the viewing platform, use a wide frame to include the waterfall lip and the opposite cliff.",
-    "detail": "The waterfall responds to rain and snowmelt. In dry periods, make the Monte Santiago woods and the view into the ravine from the platform the focus of the trip."
+    "detail": "The waterfall responds to rain and snowmelt. In dry periods, make the Monte Santiago woods and the view into the ravine from the platform the focus of the trip.",
+    "background": "The PR-BU 42 trail connects the Monte Santiago woodland with the canyon edge. At Monte Santiago, the most striking change is from forest to canyon edge. From the platform, trace the top of the cliff to the waterfall’s lip. Save time to return by the designated path.",
+    "extraFaq": {
+      "q": "What can I see when the falls are dry?",
+      "a": "The platform still looks onto the lip, the cliff and the canyon. On a dry day, add the walk through Monte Santiago’s woodland."
+    }
   },
   "san-pedro-de-tejada": {
     "name": "San Pedro de Tejada Church",
     "walk": "Approach this Romanesque church from Puente Arenas and look up at the carved corbels below the eaves.",
     "photo": "In side light, photograph the outer carvings from the path.",
-    "detail": "San Pedro stands out for its exterior sculpture. Take your time on the permitted approach around the building to see details a front-on view misses."
+    "detail": "San Pedro stands out for its exterior sculpture. Take your time on the permitted approach around the building to see details a front-on view misses.",
+    "background": "Romanesque corbels turn the eaves into a row of small sculptures. Look at the whole wall first, then compare neighbouring carvings from the path. The angled view reveals details that a front-on photograph can miss.",
+    "extraFaq": {
+      "q": "Where are the small exterior carvings?",
+      "a": "Below the eaves. Take an oblique view from the path to pick out the corbels in side light."
+    }
   },
   "puerto-de-la-mazorra": {
     "name": "La Mazorra Pass Viewpoint",
     "walk": "Stop at the pass viewpoint to see the Ebro valley unfold below the plateau.",
     "photo": "From the viewing area, frame the valley with its enclosing slopes.",
-    "detail": "The view contrasts the high plateau with the fields on the valley floor. Use the designated stopping area and choose a separate riverside access if you want a walk."
+    "detail": "The view contrasts the high plateau with the fields on the valley floor. Use the designated stopping area and choose a separate riverside access if you want a walk.",
+    "background": "From the pass, pick out the plateau edge, the slopes and the cultivated valley floor. Follow the three layers with your eyes before framing a photograph. Return to the vehicle from the designated viewpoint area.",
+    "extraFaq": {
+      "q": "Can I combine the viewpoint with a riverside walk?",
+      "a": "Yes, as separate stops. View the valley from the pass and use a marked valley access for the walk."
+    }
   },
   "desfiladero-de-los-hocinos": {
     "name": "Los Hocinos Gorge",
     "walk": "Join the GR 99 near Valdenoceda and follow the Ebro through the gorge, observing trail closures.",
     "photo": "Look for a gap along the trail to frame the river between the rock walls.",
-    "detail": "The N-232 road and the GR 99 share the corridor but follow different alignments. Check the status of each and stay on the walking route once on foot."
+    "detail": "The N-232 road and the GR 99 share the corridor but follow different alignments. Check the status of each and stay on the walking route once on foot.",
+    "background": "The Ebro carved a corridor where the road and walking path take different levels or banks. On the GR 99, use a clearing to read the terrain, then return on the open walking route.",
+    "extraFaq": {
+      "q": "Which sign should I follow on foot?",
+      "a": "Follow GR 99. The N-232 also crosses the gorge, but it is the road reference for drivers."
+    }
   },
   "monasterio-santa-maria-rioseco": {
     "name": "Santa María de Rioseco Monastery",
     "walk": "Visit the former Cistercian monastery in the Manzanedo valley and follow the marked way through the ruins.",
     "photo": "Frame the courtyard through the arches from an open visitor area.",
-    "detail": "Arches and walls mark the former abbey. Set aside time to see how the cloister and church connect, following the visitor route."
+    "detail": "Arches and walls mark the former abbey. Set aside time to see how the cloister and church connect, following the visitor route.",
+    "background": "The Cistercian community settled here permanently in 1236. The monastic cloister was commissioned in 1595. The former Cistercian abbey retains enough of its layout to distinguish church from cloister. Look first at the row of arches, then at how the walls change between the two spaces. Follow the route opened by the conservation team.",
+    "extraFaq": {
+      "q": "Does a group need to book?",
+      "a": "Fundación Rioseco requires group bookings. Check the date and route with the foundation before arriving."
+    }
   },
   "eremitorio-de-arges": {
     "name": "Argés Rock Hermitage",
     "walk": "In the Manzanedo valley, look for the hermitage chambers carved into rock near the Ebro.",
     "photo": "From the path, photograph the texture of the rock around the opening.",
-    "detail": "The main feature is the work cut directly into the rock. Look at the approach and the chambers from solid ground, keeping clear of the road."
+    "detail": "The main feature is the work cut directly into the rock. Look at the approach and the chambers from solid ground, keeping clear of the road.",
+    "background": "The hermitage uses the rock itself as its enclosure. From outside, look for the boundary between the natural face and carved work. Finish the stop from the permitted approach and keep the road clear on the way back.",
+    "extraFaq": {
+      "q": "What is the hermitage’s distinctive detail?",
+      "a": "Look at the transition from the rock face to the carved chambers. View it from the permitted approach without stopping on the road."
+    }
   },
   "desfiladero-de-las-palancas": {
     "name": "Las Palancas Gorge",
     "walk": "Leave Lándraves on foot and follow the trail into the narrows.",
     "photo": "Point the camera along the trail to show the narrowing passage.",
-    "detail": "The provincial route follows the Serna upstream from Lándraves. Use the gorge as the turning point on a first visit. Save the narrows for another day if the stream is high."
+    "detail": "The provincial route follows the Serna upstream from Lándraves. Use the gorge as the turning point on a first visit. Save the narrows for another day if the stream is high.",
+    "background": "The Serna stream confines the trail between walls that close in at the gorge. Watch the width change as you leave the more open ground. For a short first visit, turn back for Lándraves at the narrows.",
+    "extraFaq": {
+      "q": "Which village is the starting point for the stream walk?",
+      "a": "Start in Lándraves. On a first visit, use the narrows as the turning point for an out-and-back walk."
+    }
   },
   "orbaneja-del-castillo": {
     "name": "Orbaneja del Castillo",
     "walk": "From the lower approach, watch the water cross Orbaneja, then take the public lanes up towards its stone houses.",
     "photo": "Take a low view that includes the waterfall, the houses and the cliff.",
-    "detail": "Allow time for the upper lanes after seeing the waterfall. Views from both levels show how the village fits the slope."
+    "detail": "Allow time for the upper lanes after seeing the waterfall. Views from both levels show how the village fits the slope.",
+    "background": "Water crosses the village before dropping towards its lower edge. Notice the relationship between the stone houses, the slope and the cliffs. Climb from the lower approach on public lanes and retrace the same route.",
+    "extraFaq": {
+      "q": "In what order should I see the waterfall and the village?",
+      "a": "Start low for the waterfall, then climb the public lanes to understand the settlement layout."
+    }
   },
   "pesquera-de-ebro": {
     "name": "Pesquera de Ebro",
     "walk": "Walk through Pesquera past its heraldic houses, then go down towards the bridge over the Ebro.",
     "photo": "From an accessible bank, frame the bridge and riverside vegetation.",
-    "detail": "The village and bridge make a short walk together. If you continue along the Upper Ebro, treat the longer canyon trails as a separate outing."
+    "detail": "The village and bridge make a short walk together. If you continue along the Upper Ebro, treat the longer canyon trails as a separate outing.",
+    "background": "Carved coats of arms characterise the village lanes, while the bridge explains the settlement’s relationship with the river. See the heraldic houses first, walk towards the Ebro, and make the bridge your last stop before returning.",
+    "extraFaq": {
+      "q": "Where should a village walk finish?",
+      "a": "At the bridge. After the heraldic houses, the bridge adds a view of the Ebro and a natural turning point."
+    }
   },
   "iglesia-santa-maria-siones": {
     "name": "Santa María de Siones Church",
     "walk": "Start outside the Romanesque church at Siones and save time for its interior carvings during visitor access.",
     "photo": "From public ground, look for an angled view of the apse and its stonework.",
-    "detail": "Pair the visit with San Lorenzo de Vallejo in the same valley. Spend a few minutes at each church comparing the apse and stonework."
+    "detail": "Pair the visit with San Lorenzo de Vallejo in the same valley. Spend a few minutes at each church comparing the apse and stonework.",
+    "background": "The apse makes the Romanesque plan readable from outside. Start at an angle that shows its curve and the side wall together. If you enter, compare the interior space with the outline you saw from the street.",
+    "extraFaq": {
+      "q": "What should I compare with San Lorenzo in Vallejo?",
+      "a": "Start with the apse curve and the exterior stonework at Siones. At Vallejo, add the carvings on the doorway and its concentric arches."
+    }
   },
   "iglesia-san-lorenzo-vallejo": {
     "name": "San Lorenzo de Vallejo Church",
     "walk": "Approach San Lorenzo in Vallejo de Mena and pause to pick out the carved figures at the doorway before walking around to the apse.",
     "photo": "In side light, photograph a detail of the carved arch bands from the public approach.",
-    "detail": "In Vallejo, the doorway and apse show two sides of Romanesque design. View both, then leave a separate block of time for Siones."
+    "detail": "In Vallejo, the doorway and apse show two sides of Romanesque design. View both, then leave a separate block of time for Siones.",
+    "background": "The door’s concentric arches carry carved figures and motifs around the entrance. Study the doorway from public ground, then continue around the church to see how the decoration changes at the apse.",
+    "extraFaq": {
+      "q": "What changes between the doorway and the apse?",
+      "a": "At the doorway the carvings follow arches above the entrance. At the apse, compare how decoration is arranged around the far end of the church."
+    }
   }
 }

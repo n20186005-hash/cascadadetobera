@@ -4,11 +4,12 @@ import zh from './zh.json';
 import fr from './fr.json';
 import records from './places.json';
 import photos from './photos.json';
+import { describePlace } from './management';
 import { placeAccess } from './access';
 import { nearbyLabels } from './labels';
-import type { TopicContent, TopicLocaleContent } from '../topic-types';
+import type { TopicContent, TopicFaq, TopicLocaleContent } from '../topic-types';
 
-type LocalCopy = { name: string; walk: string; photo: string; detail: string };
+type LocalCopy = { name: string; walk: string; photo: string; detail: string; background: string; extraFaq: TopicFaq };
 type Labels = (typeof nearbyLabels)[string];
 type Place = { town: string; kind: keyof Labels['types']; zone: keyof Labels['zones'] };
 export type PlacePhoto = { src: string; source: string };
@@ -44,14 +45,6 @@ const visitSources: Record<string, string> = {
 
 const regionalRoutes = 'https://www.burgos.es/rutas-de-la-zona-de-las-merindades';
 
-const managers: Record<string, string> = {
-  'monasterio-san-salvador-ona': 'Parroquia de Oña · Iglesia Abacial de San Salvador',
-  'alcazar-condestables': 'Ayuntamiento de Medina de Pomar · Museo Histórico de Las Merindades',
-  'ermita-san-millan-medina': 'Ayuntamiento de Medina de Pomar · Centro de Interpretación del Arte Románico',
-  'cueva-ermita-san-bernabe': 'Ayuntamiento de la Merindad de Sotoscueva',
-  'cueva-palomera': 'Ayuntamiento de la Merindad de Sotoscueva',
-};
-
 export function mapSearch(place: string, town: string) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place}, ${town}, Burgos, España`)}`;
 }
@@ -59,12 +52,16 @@ export function mapSearch(place: string, town: string) {
 export function makeNearbyTopics(locale: string): TopicLocaleContent {
   const labels = nearbyLabels[locale];
   return Object.fromEntries(Object.entries(nearbyPlaces).map(([slug, place]) => {
-    const { name, walk, photo, detail } = copy[locale][slug];
+    const { name, walk, photo, detail, background, extraFaq } = copy[locale][slug];
     const { town, zone, kind } = place;
     const drive = labels.approach(town);
     const stay = labels.lodging(town);
     const access = placeAccess[slug]?.[locale] ?? labels.accessText[kind];
     const map = mapSearch(copy.es[slug].name, town);
+    const visit = visitSources[slug] ?? regionalRoutes;
+    const destination = new URL(map).searchParams.get('query')!;
+    const directions = `https://www.google.com/maps/dir/?api=1&origin=Tobera%2C+Burgos%2C+Espa%C3%B1a&destination=${encodeURIComponent(destination)}&travelmode=driving`;
+    const returnStep = background.match(/[^.!?。]+[.!?。]$/u)?.[0].trim() ?? background;
     const content: TopicContent = {
       slug,
       category: 'rutas',
@@ -79,14 +76,17 @@ export function makeNearbyTopics(locale: string): TopicLocaleContent {
         { id: 'photos', heading: labels.photo, body: photo },
         { id: 'lodging', heading: labels.stay, body: stay },
       ],
-      faq: [detail, drive, access, photo, stay].map((answer, index) => ({ q: labels.questions[index], a: answer })),
+      faq: [
+        extraFaq,
+        ...[drive, access, photo, stay].map((answer, index) => ({ q: labels.questions[index + 1], a: answer })),
+      ],
       related: Object.entries(nearbyPlaces)
         .filter(([other, candidate]) => other !== slug && candidate.zone === zone)
         .slice(0, 4).map(([other]) => other),
       place: {
         town: `${town}, Burgos`, type: labels.types[kind], map,
-        route: [drive, walk, photo],
-        operator: managers[slug], visit: visitSources[slug] ?? regionalRoutes,
+        route: [walk, detail, returnStep],
+        directions, about: describePlace(slug, locale, name, background, visit), visit,
         photo: placePhotos[slug],
       },
     };

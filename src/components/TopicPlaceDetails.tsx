@@ -17,6 +17,15 @@ export function TopicPlaceOverview({ place, title, locale }: { place: TopicPlace
           </figcaption>
         </figure>
       )}
+      {place.about && (
+        <section className="mt-6 rounded-lg border border-[var(--border-color)] bg-[var(--bg-secondary)] p-5">
+          <h2 className="font-display text-xl text-[var(--text-primary)]">{place.about.heading}</h2>
+          <p className="mt-2 text-sm text-[var(--text-secondary)]">
+            <strong>{place.about.role}</strong> · <a className="underline" href={place.about.url}>{place.about.entity}</a>
+          </p>
+          <p className="mt-3 leading-relaxed text-[var(--text-secondary)]">{place.about.background}</p>
+        </section>
+      )}
       <section className="mt-6 rounded-lg border border-[var(--border-color)] bg-[var(--bg-secondary)] p-4">
         <h2 className="font-display text-xl text-[var(--text-primary)]">{t.facts}</h2>
         <dl className="mt-2 space-y-2 text-sm text-[var(--text-secondary)]">
@@ -24,6 +33,7 @@ export function TopicPlaceOverview({ place, title, locale }: { place: TopicPlace
           {place.type && <div><dt className="inline font-medium">{t.kind}</dt> · <dd className="inline">{place.type}</dd></div>}
           {place.operator && <div><dt className="inline font-medium">{t.management}</dt> · <dd className="inline">{place.operator}</dd></div>}
         </dl>
+        {place.directions && <a className="mt-2 mr-4 inline-block text-sm underline" href={place.directions}>{t.drive}</a>}
         {place.visit && <a className="mt-2 inline-block text-sm underline" href={place.visit}>{t.source}</a>}
       </section>
     </>

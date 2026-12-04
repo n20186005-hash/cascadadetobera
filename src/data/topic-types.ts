@@ -37,6 +37,8 @@ export type TopicPlace = {
   type?: string;
   map: string;
   route?: string[];
+  directions?: string;
+  about?: { heading: string; role: string; entity: string; url: string; background: string };
   operator?: string;
   visit?: string;
   photo?: { src: string; source: string };
