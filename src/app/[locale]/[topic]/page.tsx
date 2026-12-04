@@ -2,21 +2,12 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
-import { getTopic, topicAlternates, topicSlugsForLocale } from '@/data/topics';
+import { getTopic, topicAlternates } from '@/data/topics';
 import TopicPage from '@/components/TopicPage';
 import { SITE_URL } from '@/lib/site';
 
-export function generateStaticParams() {
-  const params: { locale: string; topic: string }[] = [];
-  for (const locale of routing.locales) {
-    for (const slug of topicSlugsForLocale(locale)) {
-      params.push({ locale, topic: slug });
-    }
-  }
-  return params;
-}
-
-export const dynamicParams = false;
+// Render known topics from the bundled catalog when the Worker receives the request.
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({
   params,
