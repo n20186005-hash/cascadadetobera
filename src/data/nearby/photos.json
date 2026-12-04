@@ -1,0 +1,146 @@
+{
+  "fortaleza-de-tedeja": {
+    "src": "/nearby/fortaleza-de-tedeja.webp",
+    "source": "https://destinoburgos.com/pois/240/visita-la-fortaleza-de-tedeja-de-trespaderne-en-burgos"
+  },
+  "cuevas-de-los-portugueses": {
+    "src": "/nearby/cuevas-de-los-portugueses.webp",
+    "source": "https://www.lasmerindades.com/es/node/19447"
+  },
+  "desfiladero-de-herran": {
+    "src": "/nearby/desfiladero-de-herran.webp",
+    "source": "https://www.lasmerindades.com/es/naturaleza-paisajes/desfiladero-de-herran"
+  },
+  "ermita-san-millan-medina": {
+    "src": "/nearby/ermita-san-millan-medina.webp",
+    "source": "https://www.lasmerindades.com/es/node/19610"
+  },
+  "cascada-de-la-mea": {
+    "src": "/nearby/cascada-de-la-mea.webp",
+    "source": "https://www.lasmerindades.com/es/node/19569"
+  },
+  "cueva-ermita-san-bernabe": {
+    "src": "/nearby/cueva-ermita-san-bernabe.webp",
+    "source": "https://grupoedelweiss.com/cavidad/361/"
+  },
+  "torre-velasco-espinosa": {
+    "src": "/nearby/torre-velasco-espinosa.webp",
+    "source": "https://www.castillosnet.org/monumento.php?r=BU-CAS-008"
+  },
+  "cillaperlata": {
+    "src": "/nearby/cillaperlata.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cillaperlata_iglesia.JPG"
+  },
+  "monasterio-san-salvador-ona": {
+    "src": "/nearby/monasterio-san-salvador-ona.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Salvador_de_O%C3%B1a_2.jpg"
+  },
+  "salinas-poza-de-la-sal": {
+    "src": "/nearby/salinas-poza-de-la-sal.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Salinas_Poza_de_la_Sal_2017.jpg"
+  },
+  "castillo-poza-de-la-sal": {
+    "src": "/nearby/castillo-poza-de-la-sal.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Poza_de_la_Sal_-_Castillo_de_los_Rojas_-_DSC_5083_W.jpg"
+  },
+  "alcazar-condestables": {
+    "src": "/nearby/alcazar-condestables.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Medina_de_Pomar_-_Alcazar_de_los_Condestables_2.jpg"
+  },
+  "monasterio-santa-clara": {
+    "src": "/nearby/monasterio-santa-clara.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Medina_de_Pomar_-_Monasterio_de_Santa_Clara_01.jpg"
+  },
+  "puente-natural-puentedey": {
+    "src": "/nearby/puente-natural-puentedey.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arch_carved_by_the_Nela_River,_Puentedey,_Orbaneja_del_Castillo,_Province_of_Burgos,_Spain.jpg"
+  },
+  "salto-del-nervion": {
+    "src": "/nearby/salto-del-nervion.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_de_el_salto_del_Nervi%C3%B3n_en_Monte_Santiago,_Burgos.jpg"
+  },
+  "san-pedro-de-tejada": {
+    "src": "/nearby/san-pedro-de-tejada.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ermita_de_San_Pedro_de_Tejada_(Puentearenas-Merindad_de_Valdivieso)_-_003_(30072501143).jpg"
+  },
+  "monasterio-santa-maria-rioseco": {
+    "src": "/nearby/monasterio-santa-maria-rioseco.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Santa_Maria_de_Rioseco_(Rioseco-Valle_de_Manzanedo)_-_008_(30589613922).jpg"
+  },
+  "eremitorio-de-arges": {
+    "src": "/nearby/eremitorio-de-arges.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrada_al_Eremitorio_de_Arg%C3%A9s,_Valle_de_Manzanedo,_Burgos_02.jpg"
+  },
+  "orbaneja-del-castillo": {
+    "src": "/nearby/orbaneja-del-castillo.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cascada_de_Orbaneja_del_Castillo_(Burgos).JPG"
+  },
+  "pesquera-de-ebro": {
+    "src": "/nearby/pesquera-de-ebro.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_de_Pesquera_de_Ebro.jpg"
+  },
+  "iglesia-santa-maria-siones": {
+    "src": "/nearby/iglesia-santa-maria-siones.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:SionesIglesiaDeSantaMar%C3%ADaDeSionesFachadaSur2.jpg"
+  },
+  "jardines-benedictinos-ona": {
+    "src": "/nearby/jardines-benedictinos-ona.webp",
+    "source": "https://destinoburgos.com/pois/178/visita-el-jardin-secreto-de-ona-en-burgos"
+  },
+  "cueva-palomera": {
+    "src": "/nearby/cueva-palomera.webp",
+    "source": "https://patrimonionatural.org/noticias/noticia/cueva-palomera-abre-sus-puertas"
+  },
+  "palacio-chiloeches": {
+    "src": "/nearby/palacio-chiloeches.webp",
+    "source": "https://www.castillosnet.org/monumento.php?r=BU-CAS-089"
+  },
+  "iglesia-santa-cecilia-espinosa": {
+    "src": "/nearby/iglesia-santa-cecilia-espinosa.webp",
+    "source": "https://www.turismocastillayleon.com/en/heritage-culture/espinosa-de-los-monteros"
+  },
+  "ermita-san-pantaleon-losa": {
+    "src": "/nearby/ermita-san-pantaleon-losa.webp",
+    "source": "https://destinoburgos.com/pois/117/visita-la-ermita-de-san-pantaleon-de-losa-en-burgos"
+  },
+  "colegiata-valpuesta": {
+    "src": "/nearby/colegiata-valpuesta.webp",
+    "source": "https://destinoburgos.com/grupos/14/que-ver-en-valpuesta-burgos-en-1-dia"
+  },
+  "puerto-de-la-mazorra": {
+    "src": "/nearby/puerto-de-la-mazorra.webp",
+    "source": "https://www.lasmerindades.com/es/naturaleza-paisajes/alto-de-la-mazorra"
+  },
+  "desfiladero-de-los-hocinos": {
+    "src": "/nearby/desfiladero-de-los-hocinos.webp",
+    "source": "https://www.ubu.es/te-interesa/excursion-ambiental-entre-el-escondido-manzanedo-y-el-paradisiaco-valdivielso-desfiladero-de-los-hocinos-gr-99-sendero-del-ebro-monasterio-de-rioseco-eremitorio-de"
+  },
+  "desfiladero-de-las-palancas": {
+    "src": "/nearby/desfiladero-de-las-palancas.webp",
+    "source": "https://www.burgossinirmaslejos.com/blog/las-palancas-y-la-cueva-del-piscarciano/"
+  },
+  "iglesia-san-lorenzo-vallejo": {
+    "src": "/nearby/iglesia-san-lorenzo-vallejo.webp",
+    "source": "https://www.lasmerindades.com/es/patrimonio-romanico/vallejo-de-mena-iglesia-de-san-lorenzo"
+  },
+  "puente-medieval-frias": {
+    "src": "/nearby/puente-medieval-frias.webp",
+    "source": "https://www.guiasturisticosburgos.com/ona-frias-poza-sal-raices-castilla.html"
+  },
+  "casas-colgadas-frias": {
+    "src": "/nearby/casas-colgadas-frias.webp",
+    "source": "https://www.starsinsider.com/travel/749285/finding-frias-exploring-spains-smallest-city"
+  },
+  "cascada-pedrosa-tobalina": {
+    "src": "/nearby/cascada-pedrosa-tobalina.webp",
+    "source": "https://www.20minutos.es/viajes/destinos/cascada-mas-bonita-burgos-tobalina-piscina-natural-5022972/"
+  },
+  "ona-desde-tobera": {
+    "src": "/nearby/ona-desde-tobera.webp",
+    "source": "https://www.turismocastillayleon.com/en/heritage-culture/ona"
+  },
+  "iglesia-san-vicente-frias": {
+    "src": "/nearby/iglesia-san-vicente-frias.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Vicente,_Fr%C3%ADas_01.jpg"
+  }
+}

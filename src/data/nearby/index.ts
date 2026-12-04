@@ -1,0 +1,95 @@
+import es from './es.json';
+import en from './en.json';
+import zh from './zh.json';
+import fr from './fr.json';
+import records from './places.json';
+import photos from './photos.json';
+import { placeAccess } from './access';
+import { nearbyLabels } from './labels';
+import type { TopicContent, TopicLocaleContent } from '../topic-types';
+
+type LocalCopy = { name: string; walk: string; photo: string; detail: string };
+type Labels = (typeof nearbyLabels)[string];
+type Place = { town: string; kind: keyof Labels['types']; zone: keyof Labels['zones'] };
+export type PlacePhoto = { src: string; source: string };
+const copy: Record<string, Record<string, LocalCopy>> = { es, en, zh, fr };
+export const nearbyPlaces = records as Record<string, Place>;
+export const placePhotos: Record<string, PlacePhoto> = photos;
+
+const visitSources: Record<string, string> = {
+  'fortaleza-de-tedeja': 'https://www.lasmerindades.com/es/touristic-resources?field_type_tid=1592',
+  'cuevas-de-los-portugueses': 'https://www.lasmerindades.com/es/node/19447',
+  cillaperlata: 'https://www.lasmerindades.com/es/patrimonio-nuestros-pueblos/cillaperlata',
+  'desfiladero-de-herran': 'https://www.lasmerindades.com/es/ruta/slc-bu-103-sendero-de-herran',
+  'monasterio-san-salvador-ona': 'https://www.xn--monasteriodeoa-2nb.com/visita-turistica/',
+  'jardines-benedictinos-ona': 'https://destinoburgos.com/pois/178/visita-el-jardin-secreto-de-ona-en-burgos',
+  'salinas-poza-de-la-sal': 'https://pozadelasal.es/',
+  'castillo-poza-de-la-sal': 'https://pozadelasal.es/',
+  'alcazar-condestables': 'https://www.lasmerindades.com/es/que-hacer-museos/museo-historico-de-las-merindades-medina-de-pomar',
+  'monasterio-santa-clara': 'https://www.spain.info/es/destino/medina-pomar/',
+  'ermita-san-millan-medina': 'https://www.lasmerindades.com/es/node/19610',
+  'puente-natural-puentedey': 'https://www.lasmerindades.com/es/naturaleza-paisajes/puente-natural-de-puentedey',
+  'cascada-de-la-mea': 'https://www.lasmerindades.com/es/node/19569',
+  'cueva-ermita-san-bernabe': 'https://www.cuevaojoguarena.com/entradas',
+  'cueva-palomera': 'https://www.cuevaojoguarena.com/horarios',
+  'palacio-chiloeches': 'https://www.lasmerindades.com/es/node/20035',
+  'torre-velasco-espinosa': 'https://www.lasmerindades.com/es/node/20035',
+  'iglesia-santa-cecilia-espinosa': 'https://www.lasmerindades.com/es/node/20035',
+  'ermita-san-pantaleon-losa': 'https://www.burgos.es/provincia/cultura/monumentos/ermita-de-san-pantaleon-de-losa',
+  'colegiata-valpuesta': 'https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/15158',
+  'puerto-de-la-mazorra': 'https://www.lasmerindades.com/es/naturaleza-paisajes/alto-de-la-mazorra',
+  'desfiladero-de-las-palancas': 'https://idj.burgos.es/deportes/promocion-deportiva/andando-por-la-provincia/rutas-de-senderismo/desfiladero-de-las',
+  'iglesia-san-lorenzo-vallejo': 'https://www.lasmerindades.com/es/patrimonio-romanico/vallejo-de-mena-iglesia-de-san-lorenzo',
+};
+
+const regionalRoutes = 'https://www.burgos.es/rutas-de-la-zona-de-las-merindades';
+
+const managers: Record<string, string> = {
+  'monasterio-san-salvador-ona': 'Parroquia de Oña · Iglesia Abacial de San Salvador',
+  'alcazar-condestables': 'Ayuntamiento de Medina de Pomar · Museo Histórico de Las Merindades',
+  'ermita-san-millan-medina': 'Ayuntamiento de Medina de Pomar · Centro de Interpretación del Arte Románico',
+  'cueva-ermita-san-bernabe': 'Ayuntamiento de la Merindad de Sotoscueva',
+  'cueva-palomera': 'Ayuntamiento de la Merindad de Sotoscueva',
+};
+
+export function mapSearch(place: string, town: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place}, ${town}, Burgos, España`)}`;
+}
+
+export function makeNearbyTopics(locale: string): TopicLocaleContent {
+  const labels = nearbyLabels[locale];
+  return Object.fromEntries(Object.entries(nearbyPlaces).map(([slug, place]) => {
+    const { name, walk, photo, detail } = copy[locale][slug];
+    const { town, zone, kind } = place;
+    const drive = labels.approach(town);
+    const stay = labels.lodging(town);
+    const access = placeAccess[slug]?.[locale] ?? labels.accessText[kind];
+    const map = mapSearch(copy.es[slug].name, town);
+    const content: TopicContent = {
+      slug,
+      category: 'rutas',
+      title: name,
+      metaTitle: `${name} · ${town} | Cascada de Tobera`,
+      metaDescription: walk,
+      intro: walk,
+      sections: [
+        { id: 'highlights', heading: labels.highlights, body: detail },
+        { id: 'access', heading: labels.access, body: access },
+        { id: 'transport', heading: labels.drive, body: drive },
+        { id: 'photos', heading: labels.photo, body: photo },
+        { id: 'lodging', heading: labels.stay, body: stay },
+      ],
+      faq: [detail, drive, access, photo, stay].map((answer, index) => ({ q: labels.questions[index], a: answer })),
+      related: Object.entries(nearbyPlaces)
+        .filter(([other, candidate]) => other !== slug && candidate.zone === zone)
+        .slice(0, 4).map(([other]) => other),
+      place: {
+        town: `${town}, Burgos`, type: labels.types[kind], map,
+        route: [drive, walk, photo],
+        operator: managers[slug], visit: visitSources[slug] ?? regionalRoutes,
+        photo: placePhotos[slug],
+      },
+    };
+    return [slug, content];
+  }));
+}

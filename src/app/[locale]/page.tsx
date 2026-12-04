@@ -18,6 +18,9 @@ import FAQSection from '@/components/FAQSection';
 import CitationsSection from '@/components/CitationsSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import { generateHomeMetadata, TouristAttractionJsonLd, FAQJsonLd } from '@/components/HomeMetadata';
+
+export const generateMetadata = generateHomeMetadata;
 
 export default async function HomePage({
   params,
@@ -29,6 +32,8 @@ export default async function HomePage({
 
   return (
     <>
+      <TouristAttractionJsonLd locale={locale} />
+      <FAQJsonLd locale={locale} />
       <Header />
       <main>
         <Hero />

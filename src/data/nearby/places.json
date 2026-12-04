@@ -1,0 +1,157 @@
+{
+  "fortaleza-de-tedeja": {
+    "town": "Trespaderne",
+    "kind": "military",
+    "zone": "ebro"
+  },
+  "cuevas-de-los-portugueses": {
+    "town": "Tartalés de Cilla",
+    "kind": "trail",
+    "zone": "ebro"
+  },
+  "cillaperlata": {
+    "town": "Cillaperlata",
+    "kind": "town",
+    "zone": "ebro"
+  },
+  "desfiladero-de-herran": {
+    "town": "Herrán",
+    "kind": "trail",
+    "zone": "ebro"
+  },
+  "monasterio-san-salvador-ona": {
+    "town": "Oña",
+    "kind": "indoor",
+    "zone": "bureba"
+  },
+  "jardines-benedictinos-ona": {
+    "town": "Oña",
+    "kind": "indoor",
+    "zone": "bureba"
+  },
+  "salinas-poza-de-la-sal": {
+    "town": "Poza de la Sal",
+    "kind": "trail",
+    "zone": "bureba"
+  },
+  "castillo-poza-de-la-sal": {
+    "town": "Poza de la Sal",
+    "kind": "military",
+    "zone": "bureba"
+  },
+  "alcazar-condestables": {
+    "town": "Medina de Pomar",
+    "kind": "indoor",
+    "zone": "merindades"
+  },
+  "monasterio-santa-clara": {
+    "town": "Medina de Pomar",
+    "kind": "indoor",
+    "zone": "merindades"
+  },
+  "ermita-san-millan-medina": {
+    "town": "Medina de Pomar",
+    "kind": "indoor",
+    "zone": "merindades"
+  },
+  "puente-natural-puentedey": {
+    "town": "Puentedey",
+    "kind": "trail",
+    "zone": "merindades"
+  },
+  "cascada-de-la-mea": {
+    "town": "Puentedey",
+    "kind": "trail",
+    "zone": "merindades"
+  },
+  "cueva-ermita-san-bernabe": {
+    "town": "Sotoscueva",
+    "kind": "indoor",
+    "zone": "merindades"
+  },
+  "cueva-palomera": {
+    "town": "Sotoscueva",
+    "kind": "indoor",
+    "zone": "merindades"
+  },
+  "palacio-chiloeches": {
+    "town": "Espinosa de los Monteros",
+    "kind": "exterior",
+    "zone": "merindades"
+  },
+  "torre-velasco-espinosa": {
+    "town": "Espinosa de los Monteros",
+    "kind": "exterior",
+    "zone": "merindades"
+  },
+  "iglesia-santa-cecilia-espinosa": {
+    "town": "Espinosa de los Monteros",
+    "kind": "church",
+    "zone": "merindades"
+  },
+  "ermita-san-pantaleon-losa": {
+    "town": "San Pantaleón de Losa",
+    "kind": "church",
+    "zone": "east"
+  },
+  "colegiata-valpuesta": {
+    "town": "Valpuesta",
+    "kind": "church",
+    "zone": "east"
+  },
+  "salto-del-nervion": {
+    "town": "Berberana",
+    "kind": "trail",
+    "zone": "east"
+  },
+  "san-pedro-de-tejada": {
+    "town": "Puente Arenas",
+    "kind": "church",
+    "zone": "valdivielso"
+  },
+  "puerto-de-la-mazorra": {
+    "town": "Valle de Valdivielso",
+    "kind": "trail",
+    "zone": "valdivielso"
+  },
+  "desfiladero-de-los-hocinos": {
+    "town": "Valdenoceda",
+    "kind": "trail",
+    "zone": "valdivielso"
+  },
+  "monasterio-santa-maria-rioseco": {
+    "town": "Valle de Manzanedo",
+    "kind": "exterior",
+    "zone": "valdivielso"
+  },
+  "eremitorio-de-arges": {
+    "town": "Argés",
+    "kind": "trail",
+    "zone": "valdivielso"
+  },
+  "desfiladero-de-las-palancas": {
+    "town": "Lándraves",
+    "kind": "trail",
+    "zone": "valdivielso"
+  },
+  "orbaneja-del-castillo": {
+    "town": "Orbaneja del Castillo",
+    "kind": "town",
+    "zone": "valdivielso"
+  },
+  "pesquera-de-ebro": {
+    "town": "Pesquera de Ebro",
+    "kind": "town",
+    "zone": "valdivielso"
+  },
+  "iglesia-santa-maria-siones": {
+    "town": "Siones",
+    "kind": "church",
+    "zone": "east"
+  },
+  "iglesia-san-lorenzo-vallejo": {
+    "town": "Vallejo de Mena",
+    "kind": "church",
+    "zone": "east"
+  }
+}

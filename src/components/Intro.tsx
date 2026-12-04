@@ -1,3 +1,4 @@
+import { nearbyLabels } from '@/data/nearby/labels';
 import { useTranslations, useMessages, useLocale } from 'next-intl';
 
 const BREADCRUMB_I18N: Record<string, { full: string; city: string; state: string; country: string }> = {
@@ -119,6 +120,9 @@ export default function Intro() {
               i: (chunks) => <i>{chunks}</i>,
             })}
           </p>
+          <a href={`/${locale}/nearby`} className="mt-3 inline-block font-medium underline" style={{ color: 'var(--text-primary)' }}>
+            {nearbyLabels[locale].title}
+          </a>
         </div>
 
         <div className="mt-12 p-6 sm:p-8 rounded-xl border border-[var(--accent)]" style={{ background: 'var(--bg-tertiary)' }}>

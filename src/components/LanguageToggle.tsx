@@ -11,7 +11,7 @@ const labels: Record<string, string> = {
   fr: 'Français',
 };
 
-export default function LanguageToggle() {
+export default function LanguageToggle({ locales = routing.locales }: { locales?: readonly Locale[] } = {}) {
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
@@ -36,6 +36,8 @@ export default function LanguageToggle() {
     // Use next-intl router to navigate with locale handling
     router.replace(pathname, { locale: next });
   }
+
+  if (locales.length < 2) return null;
 
   return (
     <div ref={ref} className="relative">
@@ -64,7 +66,7 @@ export default function LanguageToggle() {
           className="absolute right-0 mt-2 w-40 rounded-lg shadow-lg overflow-hidden z-50"
           style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
         >
-          {routing.locales.map((loc) => (
+          {locales.map((loc) => (
             <button
               key={loc}
               onClick={() => switchLocale(loc)}

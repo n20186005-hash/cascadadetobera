@@ -1,0 +1,188 @@
+{
+  "fortaleza-de-tedeja": {
+    "name": "Fortaleza de Tedeja",
+    "walk": "Sube desde Trespaderne para leer en los muros el antiguo control del paso de La Horadada.",
+    "photo": "Desde el sendero, encuadra un tramo de muralla con el corredor del Ebro al fondo.",
+    "detail": "La posición del recinto permite entender por qué el paso era valioso: la sierra estrecha el corredor del Ebro. Mira la relación entre los lienzos y el relieve antes de bajar."
+  },
+  "cuevas-de-los-portugueses": {
+    "name": "Cuevas de los Portugueses",
+    "walk": "Busca los huecos excavados en la roca en Tartalés de Cilla, testigos de la vida eremítica.",
+    "photo": "Fotografía las bocas desde el acceso exterior y mantén distancia del borde.",
+    "detail": "Este lugar está en Tartalés de Cilla. En el mismo valle hay otros eremitorios, por lo que conviene buscar el nombre completo al preparar la visita. Lleva calzado con suela adherente."
+  },
+  "cillaperlata": {
+    "name": "Cillaperlata",
+    "walk": "Comienza en el barrio de Abajo, cerca del recodo del Ebro y de las cuevas eremíticas de Covanuto y Cueva Grande.",
+    "photo": "Enmarca las casas bajas y la curva del río desde un tramo público del paseo.",
+    "detail": "Dedica el primer tramo al barrio bajo y el segundo a las casas del núcleo. Las cuevas de ribera pertenecen a esta parada y son distintas de las de Tartalés de Cilla."
+  },
+  "desfiladero-de-herran": {
+    "name": "Desfiladero de Herrán",
+    "walk": "Sal de Herrán por el sendero SLC-BU 103 y sigue al río Purón entre las paredes de la Sierra de Arcena.",
+    "photo": "En el estrechamiento, encuadra el agua y las paredes desde terreno firme.",
+    "detail": "Si eliges el circuito SLC-BU 103, calcula 7,8 km y unas dos horas y media según la ficha comarcal. Para una visita corta, entra desde Herrán y regresa por donde viniste."
+  },
+  "monasterio-san-salvador-ona": {
+    "name": "Monasterio de San Salvador",
+    "walk": "Desde la plaza de Oña, entra al conjunto monástico y dedica tiempo al panteón real y al claustro.",
+    "photo": "Desde la plaza, encuadra la portada con suficiente distancia para incluir la fachada.",
+    "detail": "La iglesia reúne enterramientos de la historia castellana, entre ellos el de Sancho García. Consulta en la taquilla qué espacios incluye la modalidad que elijas y deja los jardines para otra parada."
+  },
+  "jardines-benedictinos-ona": {
+    "name": "Jardines Benedictinos de Oña",
+    "walk": "Recorre el antiguo recinto de huertas del monasterio por los caminos del jardín y fíjate en cómo el agua organiza el paseo.",
+    "photo": "Desde un camino, usa las líneas de los bancales para dar profundidad a la toma.",
+    "detail": "Los antiguos jardines del monasterio forman parte del recorrido del Jardín Secreto. Alterna el tramo arbolado con las zonas abiertas para apreciar los cambios del paisaje y del arte al aire libre."
+  },
+  "salinas-poza-de-la-sal": {
+    "name": "Salinas de Poza de la Sal",
+    "walk": "Recorre los caminos de las salinas para reconocer las eras donde se evaporaba la salmuera.",
+    "photo": "Incluye varias eras en el encuadre y conserva la vista desde el camino.",
+    "detail": "Las eras ocupan distintos niveles. Desde un punto alto se entienden mejor la escala de la explotación y el espacio que necesitaba la evaporación antes de recoger la sal."
+  },
+  "castillo-poza-de-la-sal": {
+    "name": "Castillo de los Rojas",
+    "walk": "Busca el castillo sobre el caserío y sigue el acceso señalizado a la ladera.",
+    "photo": "Desde arriba, compón una vista del caserío y la cuenca salinera sin aproximarte al borde.",
+    "detail": "Esta parada mira al pueblo desde arriba. Guarda la visita a las salinas para después de bajar y dedica la subida a ver cómo la fortificación aprovecha la roca."
+  },
+  "alcazar-condestables": {
+    "name": "Alcázar de los Condestables",
+    "walk": "Empieza en la plaza del Alcázar y entra al Museo Histórico de Las Merindades para relacionar las piezas con las dos torres del antiguo palacio.",
+    "photo": "Desde la plaza, deja aire entre los dos torreones al encuadrarlos.",
+    "detail": "El castillo-palacio del siglo XIV se conoce como Las Torres. El museo ocupa el mismo edificio, por lo que basta una parada para la arquitectura y las colecciones. La oficina facilita visitas guiadas y audioguías."
+  },
+  "monasterio-santa-clara": {
+    "name": "Monasterio de Santa Clara",
+    "walk": "Acércate al monasterio para distinguir sus distintas etapas arquitectónicas y deja tiempo para el museo.",
+    "photo": "Desde el acceso público, compara en una toma la iglesia y las dependencias del conjunto.",
+    "detail": "Busca el contraste entre las fases gótica, renacentista y barroca. Puedes dedicar otro tramo de la jornada al Alcázar y dejar un margen para caminar entre ambos conjuntos."
+  },
+  "ermita-san-millan-medina": {
+    "name": "Ermita de San Millán",
+    "walk": "En la pequeña ermita se encuentra el centro de interpretación del románico de Las Merindades. Reserva antes de desplazarte.",
+    "photo": "Fotografía el volumen compacto de la ermita desde el acceso público.",
+    "detail": "La visita requiere cita previa. El Museo Histórico facilita la reserva en el 947 190 746. La ermita se encuentra junto a Santa Clara, de modo que conviene coordinar los horarios de ambos lugares."
+  },
+  "puente-natural-puentedey": {
+    "name": "Puente Natural de Puentedey",
+    "walk": "Baja hacia el Nela para ver el arco de roca bajo las casas del pueblo y vuelve por la vía pública.",
+    "photo": "Encuadra el cauce y el arco juntos desde la orilla accesible.",
+    "detail": "El arco natural se formó por la acción del Nela. Mirarlo desde el nivel del agua explica por qué la roca sostiene parte del caserío. Para terminar el paseo, sube de nuevo a la zona de las casas."
+  },
+  "cascada-de-la-mea": {
+    "name": "Cascada de la Mea",
+    "walk": "Desde el aparcamiento del PRC-BU 36, sigue el sendero hasta el cortado calizo; el salto es estacional.",
+    "photo": "Desde el sendero, abre el encuadre para mostrar el cortado entero, incluso con poco caudal.",
+    "detail": "En días secos el agua disminuye, pero el cortado sigue dando sentido al paseo. Si combinas dos paradas, haz este sendero y reserva otro momento para bajar al puente natural de Puentedey."
+  },
+  "cueva-ermita-san-bernabe": {
+    "name": "Cueva y Ermita de San Bernabé",
+    "walk": "En Ojo Guareña, busca la entrada de la ermita encajada en la cueva y reserva el recorrido interior para ver sus pinturas murales.",
+    "photo": "Fotografía desde fuera la unión entre fachada y roca.",
+    "detail": "La visita de San Bernabé incluye las pinturas del santuario y espacios de la cueva como la galería de los Silos. El aparcamiento de referencia es Alto de la Concha, en la BU-V-5626."
+  },
+  "cueva-palomera": {
+    "name": "Cueva Palomera",
+    "walk": "Reserva una salida guiada específica para Palomera y toma como referencia el punto de encuentro de la modalidad elegida.",
+    "photo": "Para las fotos interiores, sigue las indicaciones del guía y evita detener al grupo en los pasos estrechos.",
+    "detail": "La modalidad corta hasta la Sima Dolencias dura unas dos horas y media. La organización exige reserva y una edad mínima de 12 años. Lleva abrigo y botas con suela de goma."
+  },
+  "palacio-chiloeches": {
+    "name": "Palacio de Chiloeches",
+    "walk": "Sal a la plaza de Sancho García para ver la fachada del palacio y sus escudos nobiliarios.",
+    "photo": "Haz una foto frontal desde la plaza y luego un detalle de las armas en piedra.",
+    "detail": "El escudo ocupa el centro de la composición. Lee primero la fachada desde la plaza y acerca la vista después al arco, los balcones y los remates de las torres."
+  },
+  "torre-velasco-espinosa": {
+    "name": "Torre de los Velasco",
+    "walk": "Incluye la torre defensiva en el paseo heráldico de Espinosa y observa su volumen desde la vía pública.",
+    "photo": "Deja espacio sobre la cubierta al encuadrar la torre desde la calle.",
+    "detail": "Mira la forma maciza de la torre antes de seguir hacia los palacios del centro. La comparación muestra la diferencia entre una construcción defensiva y las fachadas nobiliarias de la plaza."
+  },
+  "iglesia-santa-cecilia-espinosa": {
+    "name": "Iglesia de Santa Cecilia",
+    "walk": "Pasa por la iglesia durante el paseo por el centro. Si está abierta a las visitas, dedica unos minutos a la talla del Crucificado.",
+    "photo": "Desde el espacio público, usa un ángulo oblicuo para incluir más de un paño de la iglesia.",
+    "detail": "La iglesia aporta una parada religiosa al recorrido heráldico de Espinosa. Deja un margen entre la plaza de Sancho García y el templo, especialmente si quieres entrar."
+  },
+  "ermita-san-pantaleon-losa": {
+    "name": "Ermita de San Pantaleón de Losa",
+    "walk": "Desde el pueblo, localiza la ermita en el espolón y sube por el acceso establecido para ver las dos naves de distintas épocas.",
+    "photo": "Primero fotografía la silueta desde abajo y después busca los relieves de la portada.",
+    "detail": "La pendiente forma parte de la visita. Reparte el paseo entre la lectura del edificio desde el pueblo y la observación de su portada y de los volúmenes desde arriba."
+  },
+  "colegiata-valpuesta": {
+    "name": "Colegiata de Santa María de Valpuesta",
+    "walk": "Entra en Valpuesta por las calles del caserío hasta la colegiata y relaciona el lugar con la tradición documental de los Cartularios de Valpuesta.",
+    "photo": "Desde la calle, fotografía la iglesia junto a las casas del núcleo histórico.",
+    "detail": "Los cartularios sitúan Valpuesta en la historia de la lengua castellana. El paseo por el pueblo ayuda a entender la escala del lugar que rodea la antigua colegiata."
+  },
+  "salto-del-nervion": {
+    "name": "Mirador del Salto del Nervión",
+    "walk": "Sigue la señalización de Monte Santiago hasta el mirador. El barranco se ve también en periodos de poco caudal.",
+    "photo": "Desde la plataforma, abre el encuadre para incluir el nacimiento del salto y el paredón opuesto.",
+    "detail": "El salto responde a las lluvias y al deshielo. En periodos secos, centra la visita en el bosque de Monte Santiago y la vista al vacío desde la plataforma."
+  },
+  "san-pedro-de-tejada": {
+    "name": "Iglesia de San Pedro de Tejada",
+    "walk": "Acércate desde Puente Arenas a la iglesia románica y levanta la vista hacia los canecillos bajo el alero.",
+    "photo": "Con luz lateral, fotografia los relieves exteriores desde el camino.",
+    "detail": "San Pedro se distingue por la escultura exterior. Haz despacio el recorrido autorizado alrededor del edificio para ver detalles que se pierden en una mirada frontal."
+  },
+  "puerto-de-la-mazorra": {
+    "name": "Mirador del Puerto de la Mazorra",
+    "walk": "Haz la parada en el mirador del puerto para ver cómo se abre el valle del Ebro a los pies del páramo.",
+    "photo": "Desde la zona de observación, encuadra el valle y las laderas que lo cierran.",
+    "detail": "La vista muestra el contraste entre la llanura alta y las parcelas del valle. Usa el espacio habilitado para la parada y deja la caminata de ribera para otro acceso."
+  },
+  "desfiladero-de-los-hocinos": {
+    "name": "Desfiladero de los Hocinos",
+    "walk": "Accede al tramo del GR 99 próximo a Valdenoceda y sigue el Ebro por el desfiladero, respetando los cierres del sendero.",
+    "photo": "Busca un claro del camino para retratar el río entre las paredes de roca.",
+    "detail": "La carretera N-232 y el GR 99 cruzan el mismo corredor por trazados distintos. Consulta el estado de cada uno y usa el itinerario peatonal durante la caminata."
+  },
+  "monasterio-santa-maria-rioseco": {
+    "name": "Monasterio de Santa María de Rioseco",
+    "walk": "Acércate al antiguo monasterio cisterciense en el valle de Manzanedo y sigue los itinerarios señalizados entre las ruinas.",
+    "photo": "Usa las arcadas para enmarcar el patio desde una zona habilitada.",
+    "detail": "El conjunto se reconoce por las arcadas y los muros de la antigua abadía. Reserva un rato para ver cómo se relacionan el claustro y la iglesia, siguiendo el recorrido habilitado."
+  },
+  "eremitorio-de-arges": {
+    "name": "Eremitorio de Argés",
+    "walk": "En el valle de Manzanedo, busca las cámaras excavadas del eremitorio cerca del Ebro.",
+    "photo": "Desde la zona de paso, fotografía la textura de la roca alrededor del hueco.",
+    "detail": "El atractivo principal es la huella del trabajo en la propia roca. Observa el acceso y la forma de los huecos desde el terreno firme, sin ocupar la calzada."
+  },
+  "desfiladero-de-las-palancas": {
+    "name": "Desfiladero de las Palancas",
+    "walk": "Sal de Lándraves a pie y entra en el paso estrecho del desfiladero por el sendero.",
+    "photo": "Apunta el objetivo en el sentido de la marcha para mostrar cómo se estrecha el paso.",
+    "detail": "La ruta provincial remonta el arroyo de la Serna desde Lándraves. Para una primera salida, convierte la garganta en punto de retorno. Con el cauce crecido, deja el tramo estrecho para otro día."
+  },
+  "orbaneja-del-castillo": {
+    "name": "Orbaneja del Castillo",
+    "walk": "Desde el acceso inferior a Orbaneja, mira el agua que atraviesa el pueblo y sube por las calles públicas hacia las casas de piedra.",
+    "photo": "Toma una vista desde abajo que reúna la cascada, las casas y el escarpe.",
+    "detail": "Reserva tiempo para las calles altas después de ver la cascada. Mirar el caserío desde ambas alturas ayuda a apreciar cómo la aldea se adapta al relieve."
+  },
+  "pesquera-de-ebro": {
+    "name": "Pesquera de Ebro",
+    "walk": "Recorre el casco de Pesquera para ver sus casas blasonadas y baja hacia el puente sobre el Ebro.",
+    "photo": "Desde una orilla accesible, enmarca el puente y la vegetación de ribera.",
+    "detail": "El pueblo y el puente funcionan bien como paseo corto. Si continúas por el Alto Ebro, separa este recorrido urbano de las caminatas largas del cañón."
+  },
+  "iglesia-santa-maria-siones": {
+    "name": "Iglesia de Santa María de Siones",
+    "walk": "Empieza por el exterior del templo románico de Siones y reserva tiempo para las esculturas interiores si la visita está disponible.",
+    "photo": "Desde el espacio público, busca una vista oblicua del ábside y su mampostería.",
+    "detail": "La visita se puede combinar con San Lorenzo de Vallejo en el mismo valle. Deja unos minutos en cada iglesia para comparar el ábside y el tratamiento de la piedra."
+  },
+  "iglesia-san-lorenzo-vallejo": {
+    "name": "Iglesia de San Lorenzo de Vallejo",
+    "walk": "Acércate a San Lorenzo en Vallejo de Mena y detente en la portada para distinguir las figuras talladas antes de rodear el ábside.",
+    "photo": "Toma un detalle de las arquivoltas con luz lateral desde el acceso público.",
+    "detail": "En Vallejo, la portada y el ábside ofrecen dos lecturas distintas del románico. Recorre ambos lados y deja Siones como una segunda parada con tiempo propio."
+  }
+}

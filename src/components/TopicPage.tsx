@@ -1,7 +1,10 @@
+import { nearbyLabels } from '@/data/nearby/labels';
+import { nearbyPlaces } from '@/data/nearby';
+import { TopicPlaceOverview, TopicPlaceRoute } from './TopicPlaceDetails';
 import Header from './Header';
 import Footer from './Footer';
 import type { TopicContent } from '@/data/topic-types';
-import { getTopic } from '@/data/topics';
+import { getTopic, topicLocales } from '@/data/topics';
 import { SITE_URL, ATTRACTION_FULL_NAME } from '@/lib/site';
 
 export default function TopicPage({
@@ -11,6 +14,7 @@ export default function TopicPage({
   content: TopicContent;
   locale: string;
 }) {
+  const t = nearbyLabels[locale];
   const homePath = locale === 'es' ? '/es' : `/${locale}`;
   const selfUrl = `${SITE_URL}/${locale}/${content.slug}`;
 
@@ -21,7 +25,7 @@ export default function TopicPage({
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'Inicio',
+        name: t.home,
         item: `${SITE_URL}${homePath}`,
       },
       {
@@ -39,7 +43,10 @@ export default function TopicPage({
     name: content.title,
     description: content.metaDescription,
     url: selfUrl,
-    about: { '@type': 'TouristAttraction', name: ATTRACTION_FULL_NAME },
+    inLanguage: locale === 'zh' ? 'zh-Hans' : locale,
+    about: content.place
+      ? { '@type': 'TouristAttraction', name: content.title, address: content.place.town, hasMap: content.place.map }
+      : { '@type': 'TouristAttraction', name: ATTRACTION_FULL_NAME },
     isPartOf: { '@type': 'WebSite', name: 'Cascada de Tobera', url: SITE_URL },
   };
 
@@ -55,13 +62,17 @@ export default function TopicPage({
 
   return (
     <>
-      <Header />
-      <main className="mx-auto max-w-4xl px-4 py-10">
-        <nav aria-label="Breadcrumb" className="mb-4 text-sm text-[var(--text-muted)]">
+      <Header solid locales={topicLocales(content.slug)} />
+      <main className="mx-auto max-w-4xl px-4 pb-10 pt-24">
+        <nav aria-label={t.breadcrumbs} className="mb-4 text-sm text-[var(--text-muted)]">
           <a href={homePath} className="underline hover:text-[var(--text-primary)]">
-            Inicio
+            {t.home}
           </a>
           <span className="mx-2">/</span>
+          {nearbyPlaces[content.slug] && <>
+            <a href={`/${locale}/nearby`} className="underline">{t.title}</a>
+            <span className="mx-2">/</span>
+          </>}
           <span>{content.title}</span>
         </nav>
 
@@ -73,6 +84,8 @@ export default function TopicPage({
             <p className="mt-3 text-[var(--text-secondary)]">{content.intro}</p>
           </header>
 
+          {content.place && <TopicPlaceOverview place={content.place} title={content.title} locale={locale} />}
+
           {content.sections.map((s) => (
             <section key={s.id} id={s.id} className="mt-8">
               <h2 className="font-display text-2xl text-[var(--text-primary)]">{s.heading}</h2>
@@ -80,10 +93,12 @@ export default function TopicPage({
             </section>
           ))}
 
+          {content.place && <TopicPlaceRoute place={content.place} locale={locale} />}
+
           {content.faq.length > 0 && (
             <section className="mt-10">
               <h2 className="font-display text-2xl text-[var(--text-primary)]">
-                Preguntas frecuentes
+                {t.faq}
               </h2>
               <div className="mt-4 space-y-3">
                 {content.faq.map((f, i) => (
@@ -107,8 +122,8 @@ export default function TopicPage({
               .filter((x): x is { slug: string; title: string } => Boolean(x.title));
             if (relatedItems.length === 0) return null;
             return (
-              <nav aria-label="Temas relacionados" className="mt-10">
-                <h2 className="font-display text-xl text-[var(--text-primary)]">Temas relacionados</h2>
+              <nav aria-label={t.related} className="mt-10">
+                <h2 className="font-display text-xl text-[var(--text-primary)]">{t.related}</h2>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {relatedItems.map(({ slug, title }) => (
                     <li key={slug}>
@@ -124,6 +139,7 @@ export default function TopicPage({
               </nav>
             );
           })()}
+          <p className="mt-8 text-sm"><a href={`/${locale}/nearby`} className="underline">{t.title}</a></p>
         </article>
       </main>
       <Footer />

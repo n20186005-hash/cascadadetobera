@@ -4,11 +4,13 @@ import { createNavigation } from 'next-intl/navigation';
 export const routing = defineRouting({
   locales: ['es', 'en', 'zh', 'fr'],
   defaultLocale: 'es',
+  alternateLinks: false,
   localePrefix: {
     mode: 'always',
   },
   pathnames: {
     '/': '/',
+    '/nearby': '/nearby',
     '/privacy-policy': '/privacy-policy',
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',

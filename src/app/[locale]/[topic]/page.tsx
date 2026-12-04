@@ -8,7 +8,7 @@ import { SITE_URL } from '@/lib/site';
 
 export function generateStaticParams() {
   const params: { locale: string; topic: string }[] = [];
-  for (const locale of routing.locales as string[]) {
+  for (const locale of routing.locales) {
     for (const slug of topicSlugsForLocale(locale)) {
       params.push({ locale, topic: slug });
     }
@@ -33,6 +33,16 @@ export async function generateMetadata({
     alternates: {
       canonical: self,
       languages: topicAlternates(topic, SITE_URL),
+    },
+    openGraph: {
+      title: content.metaTitle,
+      description: content.metaDescription,
+      url: self,
+      siteName: 'Cascada de Tobera',
+      type: 'website',
+      images: content.place?.photo
+        ? [{ url: content.place.photo.src, alt: content.title }]
+        : undefined,
     },
     robots: { index: true, follow: true },
   };

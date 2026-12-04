@@ -4,15 +4,15 @@
     "description": "Descubre la Cascada de Tobera, monumento natural de travertino en Tobera, Burgos, Castilla y León. Consulta el mapa, servicios (WC, aparcamiento, alojamiento, restauración), historia geológica del Cañón de Tobera, consejos LNT y rutas por Las Merindades."
   },
   "header": {
-    "home": "Inicio",
-    "gallery": "Galería",
-    "reviews": "Opiniones",
-    "map": "Mapa",
-    "facilities": "Servicios",
-    "knowledge": "Conocer",
-    "status": "Estado",
+    "home": "Accueil",
+    "gallery": "Galerie",
+    "reviews": "Avis",
+    "map": "Carte",
+    "facilities": "Services",
+    "knowledge": "Découvrir",
+    "status": "État du site",
     "faq": "FAQ",
-    "backToHome": "Volver al inicio"
+    "backToHome": "Retour à l’accueil"
   },
   "hero": {
     "title": "Cascada de Tobera (Tobera)",
@@ -24,8 +24,8 @@
   },
   "semantic": {
     "equivalence": "Bienvenido a <b>Cascada de Tobera</b>, reconocida universalmente como la <b>Cascada de Tobera</b> central del valle y principal salto de agua calcáreo de la comarca. Ubicada en el corazón de <b>Tobera</b>, pedanía de <b>Frías</b> en la provincia de <b>Burgos</b>, <b>Castilla y León</b>, <b>España</b>, este destino constituye el eje principal para quienes visitan la comarca de Las Merindades y el Parque Natural de Montes Obarenes-San Zadornil.",
-    "nearbyTitle": "Entorno y puntos de interés cercanos",
-    "nearby": "Al visitar <b1>Cascada de Tobera</b1>, los viajeros pueden explorar con facilidad hitos históricos y parajes naturales de los alrededores, entre los que destacan el <b2>Cañón de Tobera</b2>, el <b3>Puente Viejo de Frías</b3>, la <b4>Ermita de Santa María de la Hoz</b4> y el casco histórico medieval de <b5>Frías</b5>. Todos los enclaves se encuentran a menos de veinte minutos en coche y completan una experiencia turística integral por la zona norte de Burgos."
+    "nearbyTitle": "Sites à découvrir dans les environs",
+    "nearby": "Après la <b1>cascade de Tobera</b1>, prolongez la visite par le <b2>défilé de Tobera</b2>, le <b3>vieux pont de Frías</b3>, l’<b4>ermitage de Santa María de la Hoz</b4> et le centre historique médiéval de <b5>Frías</b5>. Comptez moins de vingt minutes de route vers ces étapes du nord de la province de Burgos."
   },
   "intro": {
     "title": "About Cascada de Tobera — Contexto general",
@@ -491,12 +491,12 @@
   },
   "footer": {
     "brandName": "Cascada de Tobera",
-    "brandSubtitle": "Guía científica y de visita independiente sin ánimo de lucro · Sin publicidad comercial · Sin comisiones de afiliación · Sin artículos patrocinados pagados",
-    "rights": "© 2026 Asociación Independiente de Investigación Turística y del Patrimonio Natural de la Cascada de Tobera · Asociación registrada en el Registro Nacional de Asociaciones de España · Todos los derechos reservados.",
-    "photoCopyright": "Todas las imágenes mostradas en este sitio web son propiedad de sus fotógrafos originales. Todos los derechos reservados a sus respectivos autores.",
-    "privacy": "Política de privacidad",
-    "terms": "Términos de servicio",
-    "cookies": "Configuración de cookies",
+    "brandSubtitle": "Guide indépendant de visite et de découverte scientifique à but non lucratif · Sans publicité commerciale, commission d’affiliation ni article sponsorisé payant",
+    "rights": "© 2026 Association indépendante de recherche touristique et sur le patrimoine naturel de la cascade de Tobera · Association inscrite au registre national des associations d’Espagne · Tous droits réservés.",
+    "photoCopyright": "Les images présentées sur ce site appartiennent à leurs photographes. Tous droits réservés à leurs auteurs respectifs.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "cookies": "Préférences de cookies",
     "officialResourcesTitle": "Recursos oficiales y enlaces institucionales (fuentes públicas, sin afiliación)",
     "officialLinks": {
       "spainTourism": "Instituto de Turismo de España (TURESPAÑA) · Portal nacional Spain.info",
@@ -506,7 +506,7 @@
       "naturalHeritage": "Fundación Patrimonio Natural de Castilla y León",
       "galicia": "Tourisme de Galice · Portail officiel"
     },
-    "disclaimer": "Este sitio web es un proyecto editorial independiente de información turística, científica y cultural de terceros, redactado por voluntarios y asociados de la Asociación Independiente de Investigación Turística y del Patrimonio Natural. NO ESTAMOS AFILIADOS ni patrocinados por el Gobierno de España, la Junta de Castilla y León, la Diputación de Burgos, el Ayuntamiento de Frías ni operadoras comerciales de ningún tipo. La información se publica con fines exclusivamente divulgativos, sin ánimo de lucro y bajo licencia Creative Commons BY-NC-SA 4.0 España, siempre que se mencione la autoría. No hacemos recomendaciones comerciales de ningún establecimiento concreto ni aceptamos publicidad. Los derechos de autor de las imágenes son propiedad de sus autores originales y se reproducen con su consentimiento expreso."
+    "disclaimer": "Ce site est un projet éditorial indépendant d’information touristique, scientifique et culturelle, rédigé par les bénévoles et les membres de l’Association indépendante de recherche touristique et sur le patrimoine naturel. Il est indépendant du gouvernement espagnol, de la Junte de Castille-et-León, de la Députation de Burgos, de la mairie de Frías et des opérateurs commerciaux, et ne reçoit aucun parrainage de leur part. Les contenus sont publiés à des fins de vulgarisation, sans but lucratif, sous licence Creative Commons BY-NC-SA 4.0 Espagne avec attribution. Le site ne recommande aucun établissement commercial particulier et n’accepte pas de publicité. Les droits sur les images appartiennent à leurs auteurs d’origine et les images sont reproduites avec leur consentement exprès."
   },
   "privacy": {
     "title": "Política de privacidad",

@@ -27,6 +27,17 @@ export type TopicContent = {
   sections: TopicSection[];
   faq: TopicFaq[];
   related: string[];
+  place?: TopicPlace;
 };
 
 export type TopicLocaleContent = Record<string, TopicContent>;
+
+export type TopicPlace = {
+  town: string;
+  type?: string;
+  map: string;
+  route?: string[];
+  operator?: string;
+  visit?: string;
+  photo?: { src: string; source: string };
+};

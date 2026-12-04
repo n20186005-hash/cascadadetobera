@@ -1,26 +1,29 @@
+import { routing } from '@/i18n/routing';
 import { es } from './topics/es';
 import { en } from './topics/en';
 import { zh } from './topics/zh';
 import { fr } from './topics/fr';
 import type { TopicLocaleContent, TopicContent } from './topic-types';
 
-const LOCALE_CONTENT: Record<string, TopicLocaleContent> = { es, en, zh, fr };
+import { makeNearbyTopics, placePhotos } from './nearby';
+import { legacyPlaces } from './nearby/legacy';
 
-export const TOPIC_SLUGS: string[] = Array.from(
-  new Set([
-    ...Object.keys(es),
-    ...Object.keys(en),
-    ...Object.keys(zh),
-    ...Object.keys(fr),
-  ])
-);
+const legacyContent: Record<string, TopicLocaleContent> = { es, en, zh, fr };
+const LOCALE_CONTENT = Object.fromEntries(Object.entries(legacyContent).map(([locale, topics]) => [
+  locale, { ...topics, ...makeNearbyTopics(locale) },
+]));
+
+export const TOPIC_SLUGS = Array.from(new Set(Object.values(LOCALE_CONTENT).flatMap(Object.keys)));
 
 export function getTopic(slug: string, locale: string): TopicContent | undefined {
-  return LOCALE_CONTENT[locale]?.[slug];
+  const content = LOCALE_CONTENT[locale]?.[slug];
+  const place = legacyPlaces[slug];
+  if (content && place) return { ...content, place: { ...place, photo: place.photo ?? placePhotos[slug] } };
+  return content;
 }
 
-export function topicLocales(slug: string): string[] {
-  return Object.keys(LOCALE_CONTENT).filter((l) => LOCALE_CONTENT[l][slug]);
+export function topicLocales(slug: string) {
+  return routing.locales.filter((locale) => LOCALE_CONTENT[locale][slug]);
 }
 
 export function topicSlugsForLocale(locale: string): string[] {
@@ -39,5 +42,6 @@ export function topicAlternates(slug: string, site: string): Record<string, stri
   for (const l of topicLocales(slug)) {
     map[HREFLANG[l] ?? l] = `${site}/${l}/${slug}`;
   }
+  if (map.es) map['x-default'] = map.es;
   return map;
 }
