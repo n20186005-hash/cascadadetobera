@@ -7,19 +7,23 @@ import type { TopicLocaleContent, TopicContent } from './topic-types';
 
 import { makeNearbyTopics, placePhotos } from './nearby';
 import { legacyPlaces } from './nearby/legacy';
+import { addLegacyGuide } from './nearby/guide';
 
 const legacyContent: Record<string, TopicLocaleContent> = { es, en, zh, fr };
 const LOCALE_CONTENT = Object.fromEntries(Object.entries(legacyContent).map(([locale, topics]) => [
-  locale, { ...topics, ...makeNearbyTopics(locale) },
+  locale, {
+    ...topics,
+    ...Object.fromEntries(Object.entries(legacyPlaces).map(([slug, place]) => [
+      slug, addLegacyGuide(topics[slug], slug, locale, { ...place, photo: place.photo ?? placePhotos[slug] }),
+    ])),
+    ...makeNearbyTopics(locale),
+  },
 ]));
 
 export const TOPIC_SLUGS = Array.from(new Set(Object.values(LOCALE_CONTENT).flatMap(Object.keys)));
 
 export function getTopic(slug: string, locale: string): TopicContent | undefined {
-  const content = LOCALE_CONTENT[locale]?.[slug];
-  const place = legacyPlaces[slug];
-  if (content && place) return { ...content, place: { ...place, photo: place.photo ?? placePhotos[slug] } };
-  return content;
+  return LOCALE_CONTENT[locale]?.[slug];
 }
 
 export function topicLocales(slug: string) {

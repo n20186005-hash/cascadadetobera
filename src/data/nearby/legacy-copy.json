@@ -1,0 +1,332 @@
+{
+  "ruta-cascadas-tobera": {
+    "es": {
+      "name": "Ruta de las cascadas de Tobera",
+      "walk": "Desde el área recreativa, sigue el paseo del Molinar hasta el mirador alto. Para ver la base del salto, baja por el tramo de piedra y vuelve por el camino señalizado.",
+      "photo": "Encuadra el salto desde la barandilla del mirador alto. Desde abajo, busca una toma lateral que reúna la roca y el agua.",
+      "detail": "El recorrido reúne varios saltos del Molinar. En el cauce se reconocen los muros y canales de los molinos que aprovechaban su caudal. Observa las formas de travertino desde los miradores y mantén las manos fuera de las superficies húmedas.",
+      "context": ""
+    },
+    "en": {
+      "name": "Tobera Waterfalls Walk",
+      "walk": "Start at the recreation area and follow the Molinar walk to the upper viewpoint. Take the stone descent to the foot of the falls, then follow the marked return.",
+      "photo": "Frame the falls from the upper rail. From below, look for a side angle that captures rock and water together.",
+      "detail": "The route links several falls on the Molinar. Look for walls and channels once used by mills to harness the flow. From the viewpoints, study the travertine formations and leave the wet rock undisturbed.",
+      "context": "Begin at the municipal recreation area, about 400 m from the main access. It has information panels, tables, a bike rack and toilets during opening hours. Use the signed riverside circuit. At the upper viewpoint, look down onto the main falls; the lower viewpoint is closer to the travertine. Smaller falls and the old mills line the river. Allow 1½–2½ hours at a leisurely pace. The upper section is gentler, while the descent can be slippery after rain. From Frías the signed route to the waterfalls is about 2.5 km one way."
+    },
+    "zh": {
+      "name": "托贝拉瀑布步道",
+      "walk": "从休憩区沿莫利纳尔河走到上观景台。想看瀑底，可走石阶下到低处，再循标记步道返回。",
+      "photo": "从上观景台栏杆处拍落差。下到低处后，找能同时拍到岩面和水帘的侧面角度。",
+      "detail": "这段步道串起莫利纳尔河的几处跌水，沿途还能看见旧磨坊利用水力留下的墙基和引水渠。站在观景台观察石灰华的沉积纹理，湿润的岩面留给自然。",
+      "context": "从市政休憩区出发，距主要入口约 400 米。这里有解说牌、桌椅、自行车架，厕所随休憩区开放。沿带标记的河边环线走，在上观景台俯看主瀑布，再到低处看石灰华。河中还有小跌水和旧磨坊遗迹。按散步节奏可留 1.5 至 2.5 小时。上段较缓，下坡雨后容易打滑。从弗里亚斯到瀑布区的标记步道单程约 2.5 公里。"
+    },
+    "fr": {
+      "name": "Sentier des cascades de Tobera",
+      "walk": "Partez de l’aire de loisirs et suivez le Molinar jusqu’au belvédère supérieur. Descendez par les marches de pierre vers le pied de la cascade, puis revenez par le chemin balisé.",
+      "photo": "Cadrez la chute depuis le garde-corps du belvédère supérieur. En bas, cherchez un angle latéral réunissant roche et eau.",
+      "detail": "Le trajet relie plusieurs chutes du Molinar. Au bord de l’eau, repérez les murs et les canaux des anciens moulins. Depuis les belvédères, observez le travertin sans toucher aux surfaces humides.",
+      "context": "Partez de l’aire de loisirs municipale, à environ 400 m de l’accès principal. Elle dispose de panneaux, de tables, d’un support à vélos et de toilettes pendant ses heures d’ouverture. Suivez la boucle balisée. Le belvédère haut domine la chute principale ; celui du bas permet de voir le travertin de plus près. Plusieurs chutes secondaires et des vestiges de moulins bordent le cours d’eau. Comptez 1 h 30 à 2 h 30. Le haut est moins pentu et la descente glisse après la pluie. Depuis Frías, le sentier balisé jusqu’aux cascades fait environ 2,5 km à l’aller."
+    }
+  },
+  "que-ver-en-tobera": {
+    "es": {
+      "name": "Qué ver en Tobera",
+      "walk": "Empieza por los dos barrios del pueblo y baja hacia el Molinar. Continúa por los saltos y deja la ermita de la Hoz para el final.",
+      "photo": "Busca una toma desde el paseo que reúna las casas de piedra con el cauce.",
+      "detail": "El Molinar es el eje que enlaza los barrios del pueblo. Las cascadas y los antiguos molinos muestran cómo convivieron el agua y los oficios locales; la ermita y el puente amplían el paseo hacia el patrimonio de piedra.",
+      "context": ""
+    },
+    "en": {
+      "name": "What to See in Tobera",
+      "walk": "Begin with the hamlet’s two quarters and walk down towards the Molinar. Continue past the falls and finish at the Hoz chapel.",
+      "photo": "Find a view from the path that brings the stone houses and river into the same frame.",
+      "detail": "The Molinar links the hamlet’s quarters. Its falls and former mills show how the river shaped local work, while the shrine and bridge add a second stop for the village’s stone heritage.",
+      "context": "Start with the information panel at the recreation area, then visit the upper and lower viewpoints. Continue along the banks for smaller falls, mill channels and stonework. The church of San Vicente and the Santa María de la Hoz chapel give the village walk a cultural side. The riparian woodland and gorge are protected; observe the fragile travertine from the path. Allow two to four hours if you include a meal."
+    },
+    "zh": {
+      "name": "托贝拉有什么好看",
+      "walk": "先走村子的两片街区，再向下走到莫利纳尔河。沿河看几处跌水，最后去拉奥斯小堂。",
+      "photo": "从步道上找个角度，把石屋和河道拍进同一画面。",
+      "detail": "莫利纳尔河贯穿村子，把几片街区串在一起。瀑布和旧磨坊显示河水怎样支持过去的生产，小堂与石桥则是了解村落石建筑的另一站。",
+      "context": "先到休憩区看解说牌，再按顺序走上、下观景台。沿河继续寻找小跌水、引水渠和磨坊石墙。圣文森特教堂与圣玛利亚德拉奥斯小堂为村落散步补上人文看点。河岸林地与峡谷属保护区域，沿步道观察脆弱的石灰华。若还安排用餐，可留 2 至 4 小时。"
+    },
+    "fr": {
+      "name": "Que voir à Tobera",
+      "walk": "Commencez par les deux quartiers du hameau et descendez vers le Molinar. Longez les cascades et terminez à la chapelle de la Hoz.",
+      "photo": "Depuis le chemin, choisissez un cadre qui réunit les maisons de pierre et la rivière.",
+      "detail": "Le Molinar relie les quartiers du village. Les cascades et les anciens moulins montrent son rôle dans le travail local. L’ermitage et le pont prolongent la découverte du patrimoine de pierre.",
+      "context": "Commencez par le panneau de l’aire de loisirs, puis gagnez les belvédères haut et bas. Suivez la rive pour les petites chutes, les canaux et les murs des moulins. L’église San Vicente et l’ermitage Santa María de la Hoz complètent le volet culturel. Le bois de rive et la gorge sont protégés ; observez le travertin fragile depuis le sentier. Prévoyez deux à quatre heures avec un repas."
+    }
+  },
+  "rio-molinar-y-molinos": {
+    "es": {
+      "name": "Río Molinar y antiguos molinos",
+      "walk": "Sigue la ribera desde Tobera y mira primero los canales y azudes. Luego compara sus muros con la roca porosa que se forma en los saltos.",
+      "photo": "Usa un ángulo lateral para mostrar cómo el canal se separa del cauce, siempre desde la senda.",
+      "detail": "La caída del agua favorece el depósito de carbonato cálcico. Cerca del cauce, distingue las capas de travertino de los canales y muros hechos por los molineros para conducir el agua hacia sus instalaciones.",
+      "context": ""
+    },
+    "en": {
+      "name": "Molinar River and Historic Mills",
+      "walk": "Follow the river from Tobera and look first for the channels and weirs. Then compare the mill masonry with the porous rock forming at the waterfalls.",
+      "photo": "Use a side angle to show where a channel branches away from the river, staying on the path.",
+      "detail": "As the water falls, calcium carbonate is deposited. From the path, distinguish the travertine layers from the built channels and walls that carried water to the mills.",
+      "context": "The river runs through Jurassic limestone. As falling water releases dissolved carbon dioxide, calcium carbonate builds travertine in layers. Look for old weirs, millraces and mill walls from the marked paths. The recreation area’s panels and Frías Tourist Office describe these rural uses of water; keep to the exterior where ruins border private ground."
+    },
+    "zh": {
+      "name": "莫利纳尔河与旧磨坊",
+      "walk": "从托贝拉沿河走，先辨认引水渠和堰坝。再把磨坊墙体与跌水旁形成的多孔石灰华对照着看。",
+      "photo": "站在步道上斜拍，让引水渠与主河道分开的地方清楚入镜。",
+      "detail": "水流落下时会促进碳酸钙沉积。在沿河步道上可对照自然沉积的石灰华与工匠砌出的引水渠和墙体，辨认哪些痕迹来自磨坊。",
+      "context": "河流穿过侏罗纪石灰岩。跌水释放溶解的二氧化碳，碳酸钙逐层沉积形成石灰华。沿标记步道辨认旧堰坝、磨坊引水渠和石墙。休憩区的解说牌和弗里亚斯旅游办公室可帮助了解水力生产；遗迹紧邻私人地界时，从外侧观赏。"
+    },
+    "fr": {
+      "name": "Le Molinar et ses anciens moulins",
+      "walk": "Suivez la rive depuis Tobera et repérez d’abord les canaux et les seuils. Comparez ensuite les murs des moulins à la roche poreuse qui se forme aux cascades.",
+      "photo": "Depuis le sentier, choisissez un angle latéral pour montrer la séparation du canal et de la rivière.",
+      "detail": "La chute de l’eau favorise le dépôt de carbonate de calcium. Depuis le chemin, distinguez les couches de travertin des canaux et murs construits pour alimenter les moulins.",
+      "context": "Le Molinar traverse des calcaires du Jurassique. En chutant, l’eau libère du dioxyde de carbone dissous et dépose du carbonate de calcium en couches de travertin. Depuis le sentier, repérez seuils, biefs et murs des moulins. Les panneaux de l’aire de loisirs et l’office de Frías expliquent ces usages. Observez de l’extérieur à proximité des terrains privés."
+    }
+  },
+  "ermitas-y-puente-tobera": {
+    "es": {
+      "name": "Ermita y puente de Tobera",
+      "walk": "Empieza junto al puente sobre el Molinar. Pasa al entorno de Santa María de la Hoz y vuelve al paseo de las cascadas por el camino público.",
+      "photo": "Desde el acceso, prueba un encuadre que muestre el arco del puente y la relación de la ermita con el roquedo.",
+      "detail": "Santa María de la Hoz se apoya en el estrecho del valle. Desde el entorno del puente se entiende cómo la obra de piedra comparte espacio con la ladera y el curso de agua. El paseo exterior se enlaza con los saltos del Molinar.",
+      "context": ""
+    },
+    "en": {
+      "name": "Tobera Chapel and Bridge",
+      "walk": "Begin at the bridge over the Molinar. Walk to Santa María de la Hoz, then return to the waterfall path by the public approach.",
+      "photo": "From the approach, frame the bridge arch and the chapel against the rock.",
+      "detail": "Santa María de la Hoz stands in the valley narrows. The bridge approach shows how the stone structures fit between the slope and the river. Continue outside towards the Molinar waterfalls.",
+      "context": "Local tradition links the chapel to a shepherdess named María and a refuge behind a curtain of water. Compare the small bridge over the Molinar with the masonry of the mills from the public path. The fortified Old Bridge is a separate stop in Frías on the Ebro. Plan to see the chapel exterior and use the local calendar for interior openings."
+    },
+    "zh": {
+      "name": "托贝拉小堂与石桥",
+      "walk": "先到莫利纳尔河上的石桥，再沿小径去看圣玛利亚德拉奥斯小堂。最后沿公共步道接回瀑布路线。",
+      "photo": "从步道入口取景，让桥拱和背靠崖壁的小堂出现在同一画面。",
+      "detail": "圣玛利亚德拉奥斯小堂坐落在谷地收窄处。站在石桥附近，能看懂当地石建筑怎样落在山坡与水道之间。外观游览可接着走到莫利纳尔河的跌水。",
+      "context": "当地传说把小堂与一位名叫玛丽亚的牧羊女和水帘后的避难处联系起来。沿公共步道比较莫利纳尔河的小桥与磨坊砌石。带防御塔的古桥位于弗里亚斯，是埃布罗河上的另一站。小堂可看外观；入内按本地开放日程安排。"
+    },
+    "fr": {
+      "name": "Chapelle et pont de Tobera",
+      "walk": "Commencez au pont sur le Molinar. Approchez de Santa María de la Hoz, puis revenez au sentier des cascades par le passage public.",
+      "photo": "Depuis l’accès, cadrez l’arche du pont et la chapelle adossée au rocher.",
+      "detail": "Santa María de la Hoz se trouve au resserrement de la vallée. Depuis le pont, on voit comment les ouvrages de pierre s’insèrent entre le versant et la rivière. Le chemin extérieur rejoint les chutes du Molinar.",
+      "context": "La tradition locale associe l’ermitage à une bergère nommée María et à un refuge derrière un rideau d’eau. Comparez le petit pont du Molinar aux murs des anciens moulins depuis le sentier public. Le pont fortifié de Frías constitue une autre étape, sur l’Èbre. Prévoyez l’extérieur de l’ermitage et consultez le calendrier local pour entrer."
+    }
+  },
+  "que-ver-en-frias": {
+    "es": {
+      "name": "Qué ver en Frías",
+      "walk": "Empieza en la parte alta, entre San Vicente y el castillo. Recorre las casas colgadas y deja el puente del Ebro para una segunda parada en la parte baja.",
+      "photo": "Para la silueta de la villa, busca una vista abierta desde abajo; dentro del casco, encuadra las calles en pendiente.",
+      "detail": "El casco alto y el puente fortificado muestran dos partes de la villa: el recinto sobre La Muela y el paso del Ebro. Reparte el paseo entre las calles empedradas de arriba y la vista de los arcos desde la ribera.",
+      "context": ""
+    },
+    "en": {
+      "name": "What to See in Frías",
+      "walk": "Start in the upper town, between San Vicente church and the castle. Walk past the hanging houses and make the Ebro bridge a second stop on lower ground.",
+      "photo": "For the hilltop silhouette, find an open view from below. In the old town, frame the sloping lanes.",
+      "detail": "The hilltop and fortified bridge show two sides of the town: the enclosure on La Muela and the crossing of the Ebro. Divide the visit between the upper cobbled streets and a view of the bridge arches from the bank.",
+      "context": "The cobbled upper town brings together the castle, San Vicente and the hanging houses. The fortified bridge is down on the Ebro. Check the parish opening through the Tourist Office if you plan to enter. The centre is a useful lunch and supply stop after Tobera, about 2 km away by road; the marked link to the waterfall area is about 2.5 km on foot each way."
+    },
+    "zh": {
+      "name": "弗里亚斯古城游览",
+      "walk": "先走高处的圣文森特教堂和城堡，再去看悬崖民居。埃布罗河上的古桥在低处，另留一段时间。",
+      "photo": "从低处拍山顶古城轮廓，进老城后可沿斜坡街巷取景。",
+      "detail": "古城高处和加固石桥解释了镇子的两种功能：拉穆埃拉岩台是防御重地，低处是跨越埃布罗河的通道。给高处石板街和桥边看拱券各留一段行程。",
+      "context": "石板铺成的高处古城集中了城堡、圣文森特教堂和悬崖民居，带防御塔的古桥则在低处的埃布罗河上。打算进教堂，可向旅游办公室了解开放时段。从托贝拉村开车过来约 2 公里，镇中心适合用餐与补给。步行连接瀑布区的标记步道单程约 2.5 公里。"
+    },
+    "fr": {
+      "name": "Que voir à Frías",
+      "walk": "Commencez en haut, entre San Vicente et le château. Passez devant les maisons suspendues et gardez le pont de l’Èbre pour une seconde étape dans la partie basse.",
+      "photo": "Pour la silhouette du bourg, cherchez une vue dégagée depuis le bas. Dans la vieille ville, cadrez les rues pentues.",
+      "detail": "Le bourg haut et le pont fortifié montrent deux aspects de Frías : l’enceinte sur La Muela et le passage de l’Èbre. Alternez les rues pavées du haut et la vue sur les arches depuis la rive.",
+      "context": "Le bourg haut pavé réunit le château, San Vicente et les maisons suspendues. Le pont fortifié se trouve en bas, sur l’Èbre. Pour entrer dans l’église, consultez l’office de tourisme. Frías est pratique pour déjeuner ou se ravitailler après Tobera, à environ 2 km par la route. Le sentier balisé vers les cascades compte environ 2,5 km à l’aller."
+    }
+  },
+  "castillo-de-frias": {
+    "es": {
+      "name": "Castillo de los Duques de Frías",
+      "walk": "Desde la plaza del Castillo entra al recinto, recorre el patio y sube por los tramos abiertos hacia la torre. Detente a mirar la relación entre roca, muralla y valle.",
+      "photo": "Desde el recinto, usa la muralla como primer plano y deja el valle del Ebro al fondo.",
+      "detail": "La fortaleza ocupa la peña de La Muela. En el recinto, fíjate en cómo los muros aprovechan la roca para reforzar la defensa. Desde arriba, el Ebro y el puente medieval sitúan el castillo en la red de pasos del valle.",
+      "context": ""
+    },
+    "en": {
+      "name": "Castle of the Dukes of Frías",
+      "walk": "Enter from Plaza del Castillo, cross the courtyard and take the open route towards the tower. Pause to see how the rock, walls and valley relate.",
+      "photo": "From inside the enclosure, frame the wall in the foreground and the Ebro valley behind it.",
+      "detail": "The castle occupies the rock of La Muela. Inside, note how the walls take advantage of the stone for defence. The Ebro and medieval bridge below put the castle in the context of the valley crossings.",
+      "context": "Walk up the sloping cobbled streets to the castle square and browse the publicly open enclosure and tower. Look down towards the Old Bridge, the hanging houses and the Ebro bend. The Tourist Office faces the entrance. Public parking near the bridge gives you a lower starting point if you plan to combine both sights."
+    },
+    "zh": {
+      "name": "弗里亚斯公爵城堡",
+      "walk": "从城堡广场进入围院，穿过庭院，沿开放路线走向塔楼。停下来观察岩体、城墙与河谷的关系。",
+      "photo": "从城堡内侧把城墙放在前景，埃布罗河谷留在远处。",
+      "detail": "城堡占据拉穆埃拉的岩台。进入围院后看看城墙怎样借助天然岩体增加防御。从高处辨认埃布罗河和古桥，就能理解城堡与河谷通道的联系。",
+      "context": "沿斜坡石板街登到城堡广场，走开放的围院与塔楼区域。从高处找埃布罗河弯、古桥和悬崖民居。旅游办公室正对入口。若同游古桥，可从桥边公共停车点走起，再上到山顶。"
+    },
+    "fr": {
+      "name": "Château des ducs de Frías",
+      "walk": "Entrez par la place du Château, traversez la cour et suivez les parties ouvertes vers la tour. Observez les rapports entre rocher, muraille et vallée.",
+      "photo": "Depuis l’enceinte, placez la muraille au premier plan et la vallée de l’Èbre à l’arrière-plan.",
+      "detail": "Le château occupe le rocher de La Muela. Dans l’enceinte, regardez comment la muraille utilise la roche pour la défense. L’Èbre et le pont médiéval en contrebas situent le château par rapport aux passages de la vallée.",
+      "context": "Remontez les rues pavées jusqu’à la place du château et parcourez l’enceinte et la tour selon le circuit ouvert. Repérez en contrebas le vieux pont, les maisons suspendues et le méandre de l’Èbre. L’office de tourisme fait face à l’entrée. Pour combiner les deux visites, le stationnement public près du pont donne un départ en bas du bourg."
+    }
+  },
+  "puente-medieval-frias": {
+    "es": {
+      "name": "Puente medieval de Frías",
+      "walk": "Acércate desde la ribera para ver la sucesión de arcos. Cruza el Ebro por el puente y mira la torre desde la otra orilla antes de volver.",
+      "photo": "Baja visualmente a la cota del río desde un punto firme de la orilla para reunir torre, arcos y reflejo.",
+      "detail": "El puente de piedra cruza el Ebro mediante una sucesión de arcos. Su torre de portazgo permite leer la antigua regulación del paso. Se distingue la composición completa desde la ribera con más claridad que desde el propio tablero.",
+      "context": ""
+    },
+    "en": {
+      "name": "Frías Medieval Bridge",
+      "walk": "Approach from the bank to see the row of arches. Cross the Ebro on the bridge and look back at the tower from the opposite bank before returning.",
+      "photo": "Use a firm riverside point near water level to frame the tower, arches and reflections.",
+      "detail": "The stone bridge spans the Ebro in a succession of arches. Its toll tower recalls how the crossing was once controlled. From the riverbank you can see the complete structure more clearly than from the deck.",
+      "context": "The limestone arches and the toll tower show the importance of this Ebro crossing in medieval Frías. See the bridge from the bank and cross it on foot when the passage is open. The existing public parking is by the bridge; for warm light on the stone, leave this stop for late afternoon."
+    },
+    "zh": {
+      "name": "弗里亚斯中世纪古桥",
+      "walk": "先从河岸看一连串桥拱，再步行跨过埃布罗河。从对岸回望塔楼，然后原路返回。",
+      "photo": "在河岸稳固处用低视角，把塔楼、桥拱与倒影一起拍下。",
+      "detail": "古桥用一连串石拱跨过埃布罗河，桥上的征税塔让人看到古时怎样管理往来通行。相比站在桥面上，从岸边更容易看全拱券与塔楼。",
+      "context": "石灰岩拱券与征税塔说明这处埃布罗河渡点在中古弗里亚斯的重要性。先在岸边看全桥，通行开放时再步行过桥。公共停车区在桥旁；想拍到暖色石墙，可以把这站留到下午较晚时。"
+    },
+    "fr": {
+      "name": "Pont médiéval de Frías",
+      "walk": "Approchez depuis la rive pour voir la suite d’arches. Traversez l’Èbre, puis regardez la tour depuis l’autre rive avant de revenir.",
+      "photo": "Depuis un point stable près de l’eau, cadrez la tour, les arches et leur reflet.",
+      "detail": "Le pont de pierre franchit l’Èbre par une suite d’arches. La tour de péage rappelle le contrôle de l’ancien passage. Depuis la rive, l’ensemble se lit mieux que depuis le tablier.",
+      "context": "Les arches de calcaire et la tour de péage montrent l’importance médiévale de ce passage de l’Èbre. Regardez le pont depuis la rive et traversez-le à pied lorsque le passage est ouvert. Le stationnement public est à côté. La lumière de fin d’après-midi réchauffe la pierre."
+    }
+  },
+  "casas-colgadas-frias": {
+    "es": {
+      "name": "Casas colgadas de Frías",
+      "walk": "Asómate a La Muela desde los espacios públicos del casco. Sigue las calles altas para comparar la alineación de las fachadas y busca una vista baja antes de terminar.",
+      "photo": "Para mostrar la altura, incluye la base del peñasco en el encuadre en lugar de recortar solo las fachadas.",
+      "detail": "Las viviendas se ordenan sobre el borde rocoso de La Muela. Mira cómo las fachadas y sus salientes siguen la línea del cantil: una vista baja hace visible la diferencia entre el suelo de la calle alta y el pie del peñasco.",
+      "context": ""
+    },
+    "en": {
+      "name": "Hanging Houses of Frías",
+      "walk": "Look towards La Muela from public parts of the old town. Follow the upper streets to compare the facades, then find a lower view before you finish.",
+      "photo": "Include the base of the rock in your shot to show how high the facades stand.",
+      "detail": "The homes line the rocky edge of La Muela. Their facades and projecting portions follow the cliff. A lower viewpoint makes the height from the upper street to the foot of the rock easier to see.",
+      "context": "The cliff forced the buildings of the upper town to use a narrow strip of ground. Compare the houses from public lanes and from below the rock. The interiors are homes. Keep doors and residential passages clear and use open viewpoints for photographs."
+    },
+    "zh": {
+      "name": "弗里亚斯悬崖民居",
+      "walk": "从古城公共区域望向拉穆埃拉岩台，沿上层街道比较外墙排列。再换到低处，看民居怎样贴着悬崖。",
+      "photo": "取景时带上崖脚，更容易表现房屋所在的高度。",
+      "detail": "这些民居沿拉穆埃拉岩台边缘排开。外墙与挑出部分跟着崖线转折，站到低处就能看出高处街面的房基与崖脚之间的落差。",
+      "context": "崖边地形让上城住宅只能利用狭窄的一带土地。先从公共村巷看房屋，再换到岩台下方比较。这里是居民住所，走访时让出门口和生活通道，并从公共观景点拍摄。"
+    },
+    "fr": {
+      "name": "Maisons suspendues de Frías",
+      "walk": "Observez La Muela depuis les espaces publics du vieux bourg. Suivez les rues hautes pour comparer les façades, puis prenez du recul depuis le bas.",
+      "photo": "Incluez le pied du rocher dans le cadre pour montrer la hauteur des maisons.",
+      "detail": "Les maisons longent le bord rocheux de La Muela. Façades et parties en saillie épousent la ligne de la falaise. Depuis le bas, on distingue mieux la hauteur entre la rue et le pied du rocher.",
+      "context": "La falaise a imposé une bande étroite aux bâtiments du bourg haut. Comparez les maisons depuis les rues publiques et depuis le bas du rocher. Ce sont des logements. Laissez libres les portes et passages résidentiels, et photographiez depuis les points de vue ouverts."
+    }
+  },
+  "iglesia-san-vicente-frias": {
+    "es": {
+      "name": "Iglesia de San Vicente Mártir",
+      "walk": "Acércate por la parte alta del casco. Mira la iglesia desde la plaza y continúa hacia el castillo. Si el templo está abierto, deja unos minutos para su interior.",
+      "photo": "Desde la plaza, usa una vista oblicua que muestre la iglesia y el borde del caserío.",
+      "detail": "La parroquia ocupa un extremo del casco alto. Al acercarte, observa su volumen junto a las casas y el desnivel del terreno. La iglesia y el castillo son dos paradas distintas en la misma subida por la villa.",
+      "context": ""
+    },
+    "en": {
+      "name": "Church of San Vicente Mártir",
+      "walk": "Approach through the upper old town. See the church from the square and continue towards the castle. When the church is open, allow time for the interior.",
+      "photo": "From the square, choose an angle that shows both the church and the edge of the old town.",
+      "detail": "The parish church stands at one end of the upper town. On arrival, compare its mass with the nearby houses and slopes. The church and castle are separate stops on the same uphill walk.",
+      "context": "The main parish stands in the old town near the castle and shares its dedication with Tobera. Its masonry reflects several building periods. Use the Tourist Office for visiting and service hours; during worship, leave room for the congregation and follow the church’s rules for photography."
+    },
+    "zh": {
+      "name": "弗里亚斯圣文森特教堂",
+      "walk": "从古城高处走到广场，先看教堂外观，再沿街走向城堡。遇教堂开放时，留一点时间参观内部。",
+      "photo": "从广场斜拍，让教堂和古城建筑边缘同时入镜。",
+      "detail": "堂区教堂占据古城高处的一端。走近时可把教堂体量与周围房屋和坡地对照。它与城堡适合串在同一段上坡路线，每处各留一个停留点。",
+      "context": "主堂区教堂坐落在古城近城堡处，与托贝拉的教堂同奉圣文森特。砌石体现了不同时期的建造。可向旅游办公室查询入内和礼拜时间；礼拜时给会众留出空间，拍照遵循堂内规定。"
+    },
+    "fr": {
+      "name": "Église San Vicente Mártir de Frías",
+      "walk": "Approchez par la partie haute de la vieille ville. Observez l’église depuis la place, puis poursuivez vers le château. Lorsqu’elle est ouverte, gardez quelques minutes pour l’intérieur.",
+      "photo": "Depuis la place, cherchez un angle oblique qui montre l’église et le bord du bourg.",
+      "detail": "L’église paroissiale marque une extrémité du bourg haut. En approchant, comparez son volume aux maisons et au dénivelé. L’église et le château forment deux étapes de la même montée.",
+      "context": "L’église paroissiale principale se trouve près du château et partage son vocable avec celle de Tobera. Ses maçonneries témoignent de plusieurs périodes. Consultez l’office pour les horaires de visite et de culte. Pendant les offices, laissez de la place aux fidèles et suivez les consignes de photographie."
+    }
+  },
+  "cascada-pedrosa-tobalina": {
+    "es": {
+      "name": "Cascada de Pedrosa de Tobalina",
+      "walk": "Ve hacia el salto del Jerea, junto a Pedrosa de Tobalina. Empieza por la vista alta y sigue únicamente el acceso abierto hacia la ribera antes de regresar al pueblo.",
+      "photo": "Abre el encuadre desde la vista alta para mostrar la anchura del salto y la curva de la roca.",
+      "detail": "El río Jerea salva un escalón de roca junto a Pedrosa, en el Valle de Tobalina. Desde el borde alto se lee la anchura del salto. Después compara esa vista con la del tramo de ribera abierto al paseo.",
+      "context": ""
+    },
+    "en": {
+      "name": "Pedrosa de Tobalina Waterfall",
+      "walk": "Head to the Jerea falls by Pedrosa de Tobalina. Start at the upper view and follow the open riverside approach before returning to the village.",
+      "photo": "Use a wide frame from above to show the breadth of the falls and the curve of the rock.",
+      "detail": "The Jerea drops over a rock ledge beside Pedrosa, in the Tobalina valley. From above you can read the full width of the falls. Compare it with the view from the publicly accessible riverside path.",
+      "context": "Pedrosa is a separate stop in the Tobalina valley. Save time for the drive after a morning at Tobera. The Molinar walk has its recreation area; at Pedrosa, use the signed access to the Jerea viewpoint and check the local parking signs for your return."
+    },
+    "zh": {
+      "name": "佩德罗萨德托瓦利纳瀑布",
+      "walk": "导航到村边的赫雷亚河跌水，先看上方全景。再沿开放入口走向河岸，最后沿原路返回村里。",
+      "photo": "从上方用广角拍下宽阔水帘和岩壁的弧线。",
+      "detail": "托瓦利纳河谷的赫雷亚河在佩德罗萨村旁越过岩坎。高处能看清水帘横向铺开的尺度，再与开放河岸步道看到的视角对照。",
+      "context": "佩德罗萨在托瓦利纳河谷，是另一处独立停留点。可早上先走托贝拉步道，再留出自驾时间去佩德罗萨。莫利纳尔河边有休憩区；到佩德罗萨则循标记去赫雷亚河观景位置，回程按本地停车标识走。"
+    },
+    "fr": {
+      "name": "Cascade de Pedrosa de Tobalina",
+      "walk": "Rejoignez la chute du Jerea près de Pedrosa de Tobalina. Commencez par la vue haute, puis suivez l’accès ouvert à la rive avant de revenir au village.",
+      "photo": "Depuis le haut, cadrez largement pour montrer la largeur de la chute et la courbe de la roche.",
+      "detail": "Le Jerea franchit un ressaut rocheux près de Pedrosa, dans le Valle de Tobalina. Depuis le haut, on lit toute la largeur de la chute. Comparez cette vue à celle du sentier de rive ouvert au public.",
+      "context": "Pedrosa forme une étape distincte dans la vallée de Tobalina. Gardez du temps pour le trajet après une matinée à Tobera. Le Molinar possède son aire de loisirs ; à Pedrosa, suivez l’accès balisé au point de vue du Jerea et les panneaux de stationnement."
+    }
+  },
+  "ona-desde-tobera": {
+    "es": {
+      "name": "Visitar Oña desde Tobera",
+      "walk": "Comienza en la plaza de Oña y ajusta el paseo a la entrada del monasterio. Tras recorrer el casco, sigue hacia los antiguos jardines benedictinos.",
+      "photo": "Busca una vista desde la plaza que muestre la escala de la iglesia abacial frente a las casas del pueblo.",
+      "detail": "El monasterio de San Salvador explica la importancia de Oña en la historia de Castilla. El paseo desde la plaza permite alternar calles tradicionales, fachada abacial y el antiguo espacio de huertas convertido en jardín.",
+      "context": ""
+    },
+    "en": {
+      "name": "Visiting Oña from Tobera",
+      "walk": "Begin in Oña’s square and arrange your walk around the monastery visit. After exploring the old streets, continue to the former Benedictine gardens.",
+      "photo": "From the square, frame the abbey church against the village houses to show their difference in scale.",
+      "detail": "San Salvador Abbey explains Oña’s role in the history of Castile. A walk from the square takes in traditional streets, the abbey facade and the former kitchen gardens.",
+      "context": "Set aside half a day for Oña if you want the abbey, old streets and a meal. For a longer day, start at Tobera and Frías, then drive to Oña with its abbey slot in mind. The village fits naturally into the Raíces de Castilla route alongside the other historic settlements."
+    },
+    "zh": {
+      "name": "从托贝拉去奥尼亚",
+      "walk": "先到奥尼亚广场，按修道院的入场时段排好路线。走过老街后，再去旧本笃会花园。",
+      "photo": "从广场把修道院教堂与村屋一起拍下，能看出两者的尺度差异。",
+      "detail": "圣萨尔瓦多修道院是理解奥尼亚在卡斯蒂利亚历史上地位的起点。从广场出发，可以依次走过传统街巷、教堂正面和由旧菜园改成的花园。",
+      "context": "若想看修道院、老街并在镇上用餐，给奥尼亚留半天。排成一日行程时可先游托贝拉和弗里亚斯，再按修道院开放时段驾车到奥尼亚。这一站也可串进「卡斯蒂利亚之根」古镇路线。"
+    },
+    "fr": {
+      "name": "Visiter Oña depuis Tobera",
+      "walk": "Commencez sur la place d’Oña et ajustez votre promenade à l’heure d’entrée au monastère. Après les vieilles rues, poursuivez vers les anciens jardins bénédictins.",
+      "photo": "Depuis la place, cadrez l’abbatiale et les maisons du bourg pour montrer la différence d’échelle.",
+      "detail": "L’abbaye de San Salvador éclaire le rôle d’Oña dans l’histoire de la Castille. Depuis la place, alternez rues traditionnelles, façade abbatiale et anciens potagers devenus jardin.",
+      "context": "Réservez une demi-journée à Oña pour l’abbaye, les vieilles rues et un repas. Pour une journée plus longue, commencez par Tobera et Frías, puis gagnez Oña en tenant compte du créneau de l’abbaye. Le bourg s’intègre au circuit Raíces de Castilla."
+    }
+  }
+}

@@ -133,7 +133,7 @@ export const en: TopicLocaleContent = {
     ],
     faq: [
       { q: 'How long do you need in Tobera?', a: `Between 2 and 4 hours if you do the route and stop for a meal. Mid-morning is usually best.` },
-      { q: 'Is it worth coming just for the waterfall?', a: `Yes, but combining it with Frías (8 km away) makes for a much fuller day.` },
+      { q: 'Is it worth coming just for the waterfall?', a: `Yes, but combining it with Frías (2 km away) makes for a much fuller day.` },
     ],
     related: ['ruta-cascadas-tobera', 'rio-molinar-y-molinos', 'ermitas-y-puente-tobera', 'que-ver-en-frias', 'donde-comer'],
   },
@@ -143,15 +143,15 @@ export const en: TopicLocaleContent = {
     category: 'frias',
     title: 'What to see in Frías: medieval town guide',
     metaTitle: 'What to see in Frías: castle, bridge, hanging houses and San Vicente church',
-    metaDescription: `What to see in Frías, the medieval town 8 km from Tobera: castle, fortified bridge, hanging houses, church and Ebro viewpoints.`,
+    metaDescription: `What to see in Frías, the medieval town 2 km from Tobera: castle, fortified bridge, hanging houses, church and Ebro viewpoints.`,
     intro: `Frías is one of the best-preserved medieval ensembles in Burgos and the natural complement to the Cascada de Tobera. Both fit in the same morning or afternoon if you plan transport.`,
     sections: [
       { id: 'old-town', heading: 'The old town', body: `Frías keeps cobbled streets, the rocky castle, the fortified Old Bridge over the Ebro and the famous hanging houses above the river. It is a compact, very photogenic walk.` },
       { id: 'sanvicente', heading: 'Church of San Vicente Mártir', body: `The parish church of San Vicente is the main religious building of Frías and a reference point on the walk. Check opening times at the Tourist Office.` },
-      { id: 'base', heading: 'Frías as a base', body: `Frías gathers several restaurants and supply shops (8 km from the waterfall). It is the logical place to eat after the Tobera route.` },
+      { id: 'base', heading: 'Frías as a base', body: `Frías gathers several restaurants and supply shops (2 km from the waterfall). It is the logical place to eat after the Tobera route.` },
     ],
     faq: [
-      { q: 'How long from Tobera to Frías?', a: `About 8 km by car (10–15 min). On foot via the signed trail is a longer day; see the specific route.` },
+      { q: 'How long from Tobera to Frías?', a: `About 2 km by road to Tobera. The signed trail to the waterfall area is about 2.5 km one way.` },
       { q: 'Is Frías worth it if I only came for the waterfall?', a: `Yes. The waterfall + Frías combo is the most complete proposal of the area.` },
     ],
     related: ['castillo-de-frias', 'puente-medieval-frias', 'casas-colgadas-frias', 'iglesia-san-vicente-frias', 'donde-comer'],
@@ -163,7 +163,7 @@ export const en: TopicLocaleContent = {
     title: 'Where to eat in Tobera and Frías',
     metaTitle: 'Where to eat in Tobera and Frías: restaurant types and how to choose',
     metaDescription: `Where to eat near the Cascada de Tobera: restaurants in Tobera and Frías, Castilian cuisine, and how to choose by situation.`,
-    intro: `After the waterfall route, the area offers dining both in the hamlet of Tobera and in Frías (8 km). This page compares by location and type of food, without recommending specific businesses.`,
+    intro: `After the waterfall route, the area offers dining both in the hamlet of Tobera and in Frías (2 km). This page compares by location and type of food, without recommending specific businesses.`,
     sections: [
       { id: 'tobera', heading: 'Eating in Tobera', body: `The hamlet has riverside establishments, ideal for eating right after the waterfall without moving the car. They are family-style, nature settings.` },
       { id: 'frias', heading: 'Eating in Frías', body: `Frías has more variety: traditional Castilian restaurants, pinchos and raciones bars, and dessert and coffee spots in the medieval core. It is the logical base for the excursion lunch.` },
@@ -186,7 +186,7 @@ export const en: TopicLocaleContent = {
     intro: `The most complete combo in the area is to visit the Cascada de Tobera and the medieval core of Frías the same day. This itinerary balances nature and heritage.`,
     sections: [
       { id: 'morning', heading: 'Morning: Cascada de Tobera', body: `Arrive early (before 09:00 in high season), park at the Recreational Area and do the Paseo del Molinar to the viewpoints. Allow 2–3 hours.` },
-      { id: 'lunch', heading: 'Lunch in Frías', body: `Mid-morning or at midday, drop to Frías (8 km) to eat. Use the Puente Viejo parking.` },
+      { id: 'lunch', heading: 'Lunch in Frías', body: `Mid-morning or at midday, drop to Frías (2 km) to eat. Use the Puente Viejo parking.` },
       { id: 'afternoon', heading: 'Afternoon: medieval Frías', body: `Visit the castle, the Old Bridge, the hanging houses and the church of San Vicente on foot. End with coffee or tapas in the core.` },
     ],
     faq: [
@@ -223,12 +223,12 @@ export const en: TopicLocaleContent = {
     metaDescription: `Where to sleep near the Cascada de Tobera: comparison of areas (Frías, hamlets, Briviesca) and types of accommodation.`,
     intro: `If you want to be early at the waterfall or extend the route, sleeping nearby makes sense. Frías and its hamlets have the most offer; Briviesca is farther but with more services.`,
     sections: [
-      { id: 'frias', heading: 'Sleeping in Frías', body: `The most complete area: small hotels in the core, rural lodgings and the bonus of strolling the town at night. 8 km from the waterfall.` },
+      { id: 'frias', heading: 'Sleeping in Frías', body: `The most complete area: small hotels in the core, rural lodgings and the bonus of strolling the town at night. 2 km from the waterfall.` },
       { id: 'hamlets', heading: 'Nearby hamlets (Ranera, Tobera)', body: `Some hamlets have rural lodging or restaurant-with-rooms (like El Molinar in Ranera), ideal for being very close to nature.` },
       { id: 'briviesca', heading: 'Briviesca and surroundings', body: `About 24 km away, with more services (supermarket, petrol station, health centre) but a longer morning transfer to the waterfall.` },
     ],
     faq: [
-      { q: 'Where is closest to the waterfall?', a: `In the hamlet of Tobera or Ranera; Frías at 8 km is already comfortable.` },
+      { q: 'Where is closest to the waterfall?', a: `In the hamlet of Tobera or Ranera; Frías at 2 km is already comfortable.` },
       { q: 'Should I book ahead?', a: `In high season and weekends, yes. Verify licence and reviews before booking.` },
     ],
     related: ['casas-rurales', 'el-molinar-ranera', 'fin-de-semana', 'que-ver-en-frias'],

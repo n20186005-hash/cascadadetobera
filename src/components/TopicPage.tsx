@@ -1,6 +1,8 @@
 import { nearbyLabels } from '@/data/nearby/labels';
 import { nearbyPlaces } from '@/data/nearby';
+import FullPlaceGuide from './FullPlaceGuide';
 import { TopicPlaceOverview, TopicPlaceRoute } from './TopicPlaceDetails';
+import { getPlaceGuide, guideLabels, legacyGuideCopy } from '@/data/nearby/guide';
 import Header from './Header';
 import Footer from './Footer';
 import type { TopicContent } from '@/data/topic-types';
@@ -15,6 +17,18 @@ export default function TopicPage({
   locale: string;
 }) {
   const t = nearbyLabels[locale];
+  const guide = getPlaceGuide(content, locale);
+  const g = guideLabels(locale);
+  const faqs = guide ? [
+    ...content.faq,
+    { q: g.arrivalFaq, a: guide.hours },
+    { q: g.routeFaq, a: guide.decision },
+    ...(legacyGuideCopy(content.slug, locale) && content.faq.length < 5 ? [
+      { q: g.priceFaq, a: guide.admission },
+      { q: t.questions[3], a: guide.photo ?? guide.highlights },
+      { q: t.questions[4], a: guide.lodge },
+    ] : []),
+  ] : content.faq;
   const homePath = locale === 'es' ? '/es' : `/${locale}`;
   const selfUrl = `${SITE_URL}/${locale}/${content.slug}`;
 
@@ -53,7 +67,7 @@ export default function TopicPage({
   const faqLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: content.faq.map((f) => ({
+    mainEntity: faqs.map((f) => ({
       '@type': 'Question',
       name: f.q,
       acceptedAnswer: { '@type': 'Answer', text: f.a },
@@ -69,7 +83,7 @@ export default function TopicPage({
             {t.home}
           </a>
           <span className="mx-2">/</span>
-          {nearbyPlaces[content.slug] && <>
+          {(guide || nearbyPlaces[content.slug]) && <>
             <a href={`/${locale}/nearby`} className="underline">{t.title}</a>
             <span className="mx-2">/</span>
           </>}
@@ -77,6 +91,9 @@ export default function TopicPage({
         </nav>
 
         <article>
+          {guide && content.place ? (
+            <FullPlaceGuide content={{ ...content, place: content.place }} locale={locale} guide={guide} />
+          ) : <>
           <header>
             <h1 className="font-display text-3xl text-[var(--text-primary)] md:text-4xl">
               {content.title}
@@ -94,14 +111,15 @@ export default function TopicPage({
           ))}
 
           {content.place && <TopicPlaceRoute place={content.place} locale={locale} />}
+          </>}
 
-          {content.faq.length > 0 && (
+          {faqs.length > 0 && (
             <section className="mt-10">
               <h2 className="font-display text-2xl text-[var(--text-primary)]">
                 {t.faq}
               </h2>
               <div className="mt-4 space-y-3">
-                {content.faq.map((f, i) => (
+                {faqs.map((f, i) => (
                   <details
                     key={i}
                     className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-secondary)] p-4"

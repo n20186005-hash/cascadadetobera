@@ -133,7 +133,7 @@ export const zh: TopicLocaleContent = {
     ],
     faq: [
       { q: '在托贝拉需要多久？', a: `若走步道并停下来用餐，约 2–4 小时。上午中段通常最佳。` },
-      { q: '只为瀑布值得来吗？', a: `值得，但结合 8 公里外的弗里亚斯会让一天更完整。` },
+      { q: '只为瀑布值得来吗？', a: `值得，但结合 2 公里外的弗里亚斯会让一天更完整。` },
     ],
     related: ['ruta-cascadas-tobera', 'rio-molinar-y-molinos', 'ermitas-y-puente-tobera', 'que-ver-en-frias', 'donde-comer'],
   },
@@ -143,15 +143,15 @@ export const zh: TopicLocaleContent = {
     category: 'frias',
     title: '弗里亚斯看点：中世纪小镇指南',
     metaTitle: '弗里亚斯看点：城堡、古桥、悬空民居与圣维森特教堂',
-    metaDescription: `距托贝拉 8 公里的弗里亚斯中世纪小镇看点：城堡、加固古桥、悬空民居、教堂与埃布罗河观景。`,
+    metaDescription: `距托贝拉 2 公里的弗里亚斯中世纪小镇看点：城堡、加固古桥、悬空民居、教堂与埃布罗河观景。`,
     intro: `弗里亚斯是布尔戈斯保存最完好的中世纪聚落之一，也是托贝拉瀑布的自然补充。若安排好交通，半天或下午都装得下。`,
     sections: [
       { id: 'old-town', heading: '老城', body: `弗里亚斯保留石板街、岩上城堡、埃布罗河上加固的老桥，以及临河悬空民居，是一段紧凑又出片的步行。` },
       { id: 'sanvicente', heading: '圣维森特·马尔蒂尔教堂', body: `圣维森特堂区教堂是弗里亚斯主要宗教建筑，也是步行中的地标。开放时间请咨询旅游办公室。` },
-      { id: 'base', heading: '以弗里亚斯为基地', body: `弗里亚斯汇集数家餐厅和补给店（距瀑布 8 公里），是托贝拉路线后用餐的合理地点。` },
+      { id: 'base', heading: '以弗里亚斯为基地', body: `弗里亚斯汇集数家餐厅和补给店（距瀑布 2 公里），是托贝拉路线后用餐的合理地点。` },
     ],
     faq: [
-      { q: '托贝拉到弗里亚斯多久？', a: `自驾约 8 公里（10–15 分钟）。步行走标志步道是更长的一天，见专门路线页。` },
+      { q: '托贝拉到弗里亚斯多久？', a: `沿公路到托贝拉村约 2 公里。循标记步道走到瀑布一带，单程约 2.5 公里。` },
       { q: '只为瀑布值得去弗里亚斯吗？', a: `值得。瀑布 + 弗里亚斯是本区最完整的组合。` },
     ],
     related: ['castillo-de-frias', 'puente-medieval-frias', 'casas-colgadas-frias', 'iglesia-san-vicente-frias', 'donde-comer'],
@@ -163,7 +163,7 @@ export const zh: TopicLocaleContent = {
     title: '托贝拉与弗里亚斯在哪里吃',
     metaTitle: '托贝拉与弗里亚斯哪里吃：餐厅类型与如何选择',
     metaDescription: `托贝拉瀑布附近用餐：托贝拉与弗里亚斯的餐厅、卡斯蒂利亚菜，以及按场景如何选择。`,
-    intro: `瀑布路线后，本区在托贝拉村与 8 公里外的弗里亚斯都有餐饮。本页按位置与餐型比较，不推荐具体商家。`,
+    intro: `瀑布路线后，本区在托贝拉村与 2 公里外的弗里亚斯都有餐饮。本页按位置与餐型比较，不推荐具体商家。`,
     sections: [
       { id: 'tobera', heading: '在托贝拉吃', body: `村中有临河餐饮，适合走完瀑布后不挪车就用餐，为家庭式、自然场景。` },
       { id: 'frias', heading: '在弗里亚斯吃', body: `弗里亚斯选择更多：传统卡斯蒂利亚餐厅、pinchos 与 raciones 小酒馆、老城中的甜点与咖啡。是当天午餐的合理基地。` },
@@ -186,7 +186,7 @@ export const zh: TopicLocaleContent = {
     intro: `本区最完整的组合是同一天游览托贝拉瀑布与弗里亚斯中世纪老城。此行程兼顾自然与遗产。`,
     sections: [
       { id: 'morning', heading: '上午：托贝拉瀑布', body: `早到（旺季 09:00 前），停在休闲区，走莫利纳尔步道到观景台，约 2–3 小时。` },
-      { id: 'lunch', heading: '弗里亚斯午餐', body: `上午中段或正午下行到弗里亚斯（8 公里）用餐，停老桥停车场。` },
+      { id: 'lunch', heading: '弗里亚斯午餐', body: `上午中段或正午下行到弗里亚斯（2 公里）用餐，停老桥停车场。` },
       { id: 'afternoon', heading: '下午：中世纪弗里亚斯', body: `步行游览城堡、老桥、悬空民居与圣维森特教堂，以老城咖啡或 tapas 收尾。` },
     ],
     faq: [
@@ -223,12 +223,12 @@ export const zh: TopicLocaleContent = {
     metaDescription: `托贝拉瀑布附近住宿：区域比较（弗里亚斯、村落、布里维斯卡）与住宿类型。`,
     intro: `若想清晨到瀑布或延长行程，就近住宿很合理。弗里亚斯及周边村落选择最多；布里维斯卡更远但服务更全。`,
     sections: [
-      { id: 'frias', heading: '住弗里亚斯', body: `最完整区域：老城内小酒店、乡村住宿，以及夜晚散步老城的便利。距瀑布 8 公里。` },
+      { id: 'frias', heading: '住弗里亚斯', body: `最完整区域：老城内小酒店、乡村住宿，以及夜晚散步老城的便利。距瀑布 2 公里。` },
       { id: 'hamlets', heading: '附近村落（拉内拉、托贝拉）', body: `部分村落有乡村住宿或含房的餐厅（如拉内拉的 El Molinar），适合贴近自然。` },
       { id: 'briviesca', heading: '布里维斯卡一带', body: `约 24 公里，服务更多（超市、加油站、卫生中心），但清晨到瀑布车程更长。` },
     ],
     faq: [
-      { q: '离瀑布最近在哪？', a: `托贝拉村或拉内拉；弗里亚斯 8 公里也已方便。` },
+      { q: '离瀑布最近在哪？', a: `托贝拉村或拉内拉；弗里亚斯 2 公里也已方便。` },
       { q: '要提前订吗？', a: `旺季与周末要。预订前请核实执照与评价。` },
     ],
     related: ['casas-rurales', 'el-molinar-ranera', 'fin-de-semana', 'que-ver-en-frias'],

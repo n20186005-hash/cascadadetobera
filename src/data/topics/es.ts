@@ -135,7 +135,7 @@ export const es: TopicLocaleContent = {
       {
         id: 'esquema',
         heading: 'Esquema de posiciones',
-        body: `La Cascada de Tobera y el Área Recreativa están en la pedanía de Tobera. El casco histórico de Frías (castillo, puente, casas colgadas, iglesia de San Vicente) queda a unos 8 km al sur. El restaurante Entre Pozas está en la propia pedanía de Tobera, junto al río.`,
+        body: `La Cascada de Tobera y el Área Recreativa están en la pedanía de Tobera. El casco histórico de Frías (castillo, puente, casas colgadas, iglesia de San Vicente) queda a unos 2 km al sur. El restaurante Entre Pozas está en la propia pedanía de Tobera, junto al río.`,
       },
       {
         id: 'coordenadas',
@@ -262,7 +262,7 @@ export const es: TopicLocaleContent = {
     faq: [
       {
         q: '¿Hay aseos para cambiar al bebé?',
-        a: `El bloque de aseos del Área Recreativa incluye uno adaptado; fuera de su horario, usa los de Frías (a 8 km).`,
+        a: `El bloque de aseos del Área Recreativa incluye uno adaptado; fuera de su horario, usa los de Frías (a 2 km).`,
       },
       {
         q: '¿Se puede ir con carrito?',
@@ -418,7 +418,7 @@ export const es: TopicLocaleContent = {
       },
       {
         q: '¿Vale la pena venir solo por la cascada?',
-        a: `Sí, pero combinarla con Frías (a 8 km) convierte el día en una visita mucho más completa.`,
+        a: `Sí, pero combinarla con Frías (a 2 km) convierte el día en una visita mucho más completa.`,
       },
     ],
     related: ['ruta-cascadas-tobera', 'rio-molinar-y-molinos', 'ermitas-y-puente-tobera', 'que-ver-en-frias', 'donde-comer'],
@@ -455,7 +455,7 @@ export const es: TopicLocaleContent = {
       },
       {
         q: '¿El puente es el de Frías?',
-        a: `No. El Puente Viejo fortificado es el de Frías (a 8 km). El de Tobera es un puente más modesto sobre el Molinar.`,
+        a: `No. El Puente Viejo fortificado es el de Frías (a 2 km). El de Tobera es un puente más modesto sobre el Molinar.`,
       },
     ],
     related: ['que-ver-en-tobera', 'rio-molinar-y-molinos', 'iglesia-san-vicente-frias', 'puente-medieval-frias'],
@@ -503,7 +503,7 @@ export const es: TopicLocaleContent = {
     category: 'frias',
     title: 'Qué ver en Frías: guía de la ciudad medieval',
     metaTitle: 'Qué ver en Frías: castillo, puente, casas colgadas e iglesia de San Vicente',
-    metaDescription: `Qué ver en Frías, la ciudad medieval a 8 km de Tobera: castillo, puente fortificado, casas colgadas, iglesia y miradores sobre el Ebro.`,
+    metaDescription: `Qué ver en Frías, la ciudad medieval a 2 km de Tobera: castillo, puente fortificado, casas colgadas, iglesia y miradores sobre el Ebro.`,
     intro: `Frías es uno de los conjuntos medievales mejor conservados de Burgos y el complemento natural de la visita a la Cascada de Tobera. Caben en la misma mañana o tarde si planificas el transporte.`,
     sections: [
       {
@@ -519,13 +519,13 @@ export const es: TopicLocaleContent = {
       {
         id: 'comer',
         heading: 'Frías como base',
-        body: `Frías reúne varios restaurantes y comercios de aprovisionamiento (a 8 km de la cascada). Es el lugar lógico para comer tras la ruta de Tobera.`,
+        body: `Frías reúne varios restaurantes y comercios de aprovisionamiento (a 2 km de la cascada). Es el lugar lógico para comer tras la ruta de Tobera.`,
       },
     ],
     faq: [
       {
         q: '¿Cuánto se tarda de Tobera a Frías?',
-        a: `Unos 8 km en coche (10–15 min). A pie por el sendero señalizado es una jornada más larga; ver la ruta específica.`,
+        a: `Unos 2 km por carretera hasta Tobera. El sendero hasta la zona de las cascadas es de unos 2,5 km de ida.`,
       },
       {
         q: '¿Frías merece la pena aunque solo venga por la cascada?',
@@ -562,7 +562,7 @@ export const es: TopicLocaleContent = {
     faq: [
       {
         q: '¿Se puede subir al castillo gratis?',
-        a: `Depende de la gestión actual; confírmalo en la oficina de turismo. Esta guía no vende ni recomienda entradas.`,
+        a: `La entrada general al castillo cuesta 2 € según la Oficina de Turismo. La plaza y el paseo exterior son de acceso público.`,
       },
       {
         q: '¿Hay aparcamiento cerca del castillo?',
@@ -603,7 +603,7 @@ export const es: TopicLocaleContent = {
       },
       {
         q: '¿El puente es de Tobera?',
-        a: `No; es el Puente Viejo de Frías, a unos 8 km de la cascada.`,
+        a: `No; es el Puente Viejo de Frías, a unos 2 km de la cascada.`,
       },
     ],
     related: ['que-ver-en-frias', 'castillo-de-frias', 'casas-colgadas-frias', 'mapa'],
@@ -615,17 +615,17 @@ export const es: TopicLocaleContent = {
     title: 'Casas colgadas de Frías',
     metaTitle: 'Casas colgadas de Frías: dónde verlas y por qué son únicas',
     metaDescription: `Las casas colgadas de Frías: edificios sobre el Ebro, mejor mirador y por qué son símbolo del pueblo.`,
-    intro: `Las casas colgadas de Frías son el reclamo más conocido del pueblo: viviendas construidas sobre la roca a orillas del Ebro, colgando sobre el río.`,
+    intro: `Las casas colgadas de Frías son el reclamo más conocido del pueblo: viviendas construidas sobre el borde rocoso de La Muela, en el casco medieval.`,
     sections: [
       {
         id: 'donde',
         heading: 'Dónde verlas',
-        body: `Están en la margen del Ebro, integradas en el casco medieval. Se contemplan mejor desde el Puente Viejo o desde la otra orilla del río.`,
+        body: `Están en el borde de La Muela, integradas en el casco medieval. Para ver la altura de los voladizos, busca una vista baja desde espacios públicos del pueblo.`,
       },
       {
         id: 'porque',
         heading: 'Por qué son singulares',
-        body: `Frías es uno de los pocos lugares de Castilla y León con este tipo de arquitectura "colgada" sobre el agua, fruto de aprovechar el escaso suelo urbanizable junto al río.`,
+        body: `Frías es uno de los pocos lugares de Castilla y León con este tipo de arquitectura "colgada" sobre el cortado, fruto de aprovechar el escaso suelo del casco alto.`,
       },
       {
         id: 'respeto',
@@ -677,7 +677,7 @@ export const es: TopicLocaleContent = {
       },
       {
         q: '¿Está cerca de la cascada?',
-        a: `A unos 8 km, en Frías.`,
+        a: `A unos 2 km, en Frías.`,
       },
     ],
     related: ['que-ver-en-frias', 'castillo-de-frias', 'ermitas-y-puente-tobera'],
@@ -694,7 +694,7 @@ export const es: TopicLocaleContent = {
       {
         id: 'donde',
         heading: 'Dónde está',
-        body: `Pedrosa de Tobalina es otro municipio de Las Merindades, a cierta distancia en coche de Tobera. Conviene situarla bien en el navegador y reservar tiempo de desplazamiento.`,
+        body: `Pedrosa de Tobalina es una localidad del municipio Valle de Tobalina. Marca el salto del río Jerea en el navegador y reserva un tramo de coche entre las dos cascadas.`,
       },
       {
         id: 'diferencias',
@@ -763,7 +763,7 @@ export const es: TopicLocaleContent = {
     title: 'Dónde comer en Tobera y Frías',
     metaTitle: 'Dónde comer en Tobera y Frías: tipos de restaurante y cómo elegir',
     metaDescription: `Dónde comer cerca de la Cascada de Tobera: restaurantes en Tobera y Frías, cocina castellana, y cómo elegir según la situación.`,
-    intro: `Tras la ruta de la cascada, la zona ofrece opciones de restauración tanto en la propia pedanía de Tobera como en Frías (a 8 km). Esta página compara por ubicación y tipo de comida, sin recomendar comercios concretos.`,
+    intro: `Tras la ruta de la cascada, la zona ofrece opciones de restauración tanto en la propia pedanía de Tobera como en Frías (a 2 km). Esta página compara por ubicación y tipo de comida, sin recomendar comercios concretos.`,
     sections: [
       {
         id: 'tobera',
@@ -1147,7 +1147,7 @@ export const es: TopicLocaleContent = {
       {
         id: 'comida',
         heading: 'Comida en Frías',
-        body: `A media mañana o al mediodía, baja a Frías (8 km) para comer. Aprovecha para dejar el coche en el parking del Puente Viejo.`,
+        body: `A media mañana o al mediodía, baja a Frías (2 km) para comer. Aprovecha para dejar el coche en el parking del Puente Viejo.`,
       },
       {
         id: 'tarde',
@@ -1475,7 +1475,7 @@ export const es: TopicLocaleContent = {
       {
         id: 'frias',
         heading: 'Dormir en Frías',
-        body: `Es la zona más completa: hoteles pequeños en el casco, alojamientos rurales y la ventaja de pasear el pueblo de noche. A 8 km de la cascada.`,
+        body: `Es la zona más completa: hoteles pequeños en el casco, alojamientos rurales y la ventaja de pasear el pueblo de noche. A 2 km de la cascada.`,
       },
       {
         id: 'pedanias',
@@ -1491,7 +1491,7 @@ export const es: TopicLocaleContent = {
     faq: [
       {
         q: '¿Dónde está más cerca de la cascada?',
-        a: `En la pedanía de Tobera o Ranera; Frías está a 8 km y ya es cómodo.`,
+        a: `En la pedanía de Tobera o Ranera; Frías está a 2 km y ya es cómodo.`,
       },
       {
         q: '¿Reservo con antelación?',
