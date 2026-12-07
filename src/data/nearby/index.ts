@@ -4,6 +4,7 @@ import zh from './zh.json';
 import fr from './fr.json';
 import records from './places.json';
 import photos from './photos.json';
+import santaCruzCopy from './santa-cruz-copy.json';
 import { describePlace } from './management';
 import { placeAccess } from './access';
 import { nearbyLabels } from './labels';
@@ -43,6 +44,8 @@ const visitSources: Record<string, string> = {
   'iglesia-san-lorenzo-vallejo': 'https://www.lasmerindades.com/es/patrimonio-romanico/vallejo-de-mena-iglesia-de-san-lorenzo',
 };
 
+const santaCruzSlug = 'iglesia-santa-cruz-medina';
+
 const regionalRoutes = 'https://www.burgos.es/rutas-de-la-zona-de-las-merindades';
 
 export function mapSearch(place: string, town: string) {
@@ -51,7 +54,7 @@ export function mapSearch(place: string, town: string) {
 
 export function makeNearbyTopics(locale: string): TopicLocaleContent {
   const labels = nearbyLabels[locale];
-  return Object.fromEntries(Object.entries(nearbyPlaces).map(([slug, place]) => {
+  const topics = Object.fromEntries(Object.entries(nearbyPlaces).filter(([slug]) => slug !== santaCruzSlug).map(([slug, place]) => {
     const { name, walk, photo, detail, background, extraFaq } = copy[locale][slug];
     const { town, zone, kind } = place;
     const drive = labels.approach(town);
@@ -92,4 +95,21 @@ export function makeNearbyTopics(locale: string): TopicLocaleContent {
     };
     return [slug, content];
   }));
+  const church = santaCruzCopy[locale as keyof typeof santaCruzCopy];
+  const official = 'https://turismo.medinadepomar.es/patrimonio-de-medina-de-pomar-patrimonio-medieval/iglesia-de-santa-cruz';
+  const destination = 'Iglesia de Santa Cruz, Calle Santa Cruz, Medina de Pomar, Burgos, España';
+  const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
+  topics[santaCruzSlug] = {
+    slug: santaCruzSlug, category: 'rutas', title: church.title,
+    metaTitle: `${church.title} | Cascada de Tobera`, metaDescription: church.intro,
+    intro: church.intro, sections: church.sections, faq: church.faq,
+    related: ['alcazar-condestables', 'monasterio-santa-clara', 'ermita-san-millan-medina'],
+    place: {
+      town: 'Calle Santa Cruz, Medina de Pomar, Burgos', type: labels.types.church, map,
+      directions: `https://www.google.com/maps/dir/?api=1&origin=Tobera%2C%20Burgos&destination=${encodeURIComponent(destination)}&travelmode=driving`,
+      about: { heading: labels.highlights, role: labels.source, entity: 'Ayuntamiento de Medina de Pomar · Museo Histórico de Las Merindades', url: official, background: church.card },
+      visit: official, photo: { src: '/nearby/santa-cruz-medina.jpg', source: 'https://commons.wikimedia.org/wiki/File:Medina_de_Pomar_-_Iglesia_de_Santa_Cruz_1.jpg', credit: 'Zarateman / Wikimedia Commons · CC0 1.0' },
+    },
+  };
+  return topics;
 }

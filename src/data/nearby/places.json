@@ -153,5 +153,10 @@
     "town": "Vallejo de Mena",
     "kind": "church",
     "zone": "east"
+  },
+  "iglesia-santa-cruz-medina": {
+    "town": "Medina de Pomar",
+    "kind": "church",
+    "zone": "merindades"
   }
 }

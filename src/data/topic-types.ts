@@ -41,5 +41,5 @@ export type TopicPlace = {
   about?: { heading: string; role: string; entity: string; url: string; background: string };
   operator?: string;
   visit?: string;
-  photo?: { src: string; source: string };
+  photo?: { src: string; source: string; credit?: string };
 };

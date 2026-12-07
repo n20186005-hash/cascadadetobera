@@ -13,7 +13,7 @@ export function TopicPlaceOverview({ place, title, locale }: { place: TopicPlace
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={place.photo.src} alt={title} className="max-h-[32rem] w-full rounded-lg object-contain bg-[var(--bg-secondary)]" />
           <figcaption className="mt-2 text-sm text-[var(--text-muted)]">
-            <a className="underline" href={place.photo.source}>{t.photoSource}</a>
+            <a className="underline" href={place.photo.source}>{t.photoSource}</a>{place.photo.credit && ` · ${place.photo.credit}`}
           </figcaption>
         </figure>
       )}
