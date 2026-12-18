@@ -2,85 +2,135 @@ import type { TopicLocaleContent } from '../topic-types';
 
 export const es: TopicLocaleContent = {
   'ruta-cascadas-tobera': {
-    slug: 'ruta-cascadas-tobera',
-    category: 'tobera',
-    title: 'Ruta de las cascadas de Tobera: cómo hacer el paseo del Molinar',
-    metaTitle: 'Ruta de las cascadas de Tobera: punto de inicio, distancia y qué ver',
-    metaDescription: `Cómo hacer el paseo del Molinar junto a la Cascada de Tobera: punto de salida en el Área Recreativa, miradores, duración y conexión con la ruta a Frías. Guía práctica y neutral.`,
-    intro: `El paseo del Molinar es un recorrido señalizado y de dificultad baja que permite ver la Cascada de Tobera y varios saltos menores del río Molinar sin alejarse de la pedanía. Se hace a pie desde el Área Recreativa municipal, situada a unos 400 m del acceso principal.`,
+    slug: "ruta-cascadas-tobera",
+    category: "tobera",
+    title: "Cascada de Tobera: ruta del Molinar desde la ermita",
+    metaTitle: "Cascada de Tobera: ruta del Molinar desde la ermita",
+    metaDescription: "Paseo de 1 km por las cascadas de Tobera. Dónde empezar, qué miradores visitar y cuándo volver sin cruzar el río.",
+    intro: "Para ver la cascada de Tobera, empieza junto al puente de piedra y la ermita de Santa María de la Hoz. Desde el panel se baja hacia los saltos del Molinar. La vuelta por el pueblo incluye piedras de paso y una rampa pronunciada.",
     sections: [
       {
-        id: 'salida',
-        heading: 'Dónde empieza la ruta',
-        body: `La ruta parte del Área Recreativa de Tobera, donde hay mesas, aseos (en horario del área), panel de información y un bicicletario. Desde allí, un camino compactado y señalizado (marcaje blanco y rojo del sendero local SL-BU 17) rodea la cortina de agua y regresa al punto de partida en un trazado circular.`,
+        id: "transport",
+        heading: "Desde Frías",
+        body: "Toma la BU-504 hacia Briviesca. Tras unos 2 km llegas a Tobera. Continúa unos cientos de metros hasta el aparcamiento de la derecha frente a la ermita. El mapa de la cascada señala el salto dentro del pueblo."
       },
       {
-        id: 'miradores',
-        heading: 'Miradores y puntos de interés',
-        body: `En el recorrido se distinguen el Mirador Superior, accesible y con vista cenital del salto principal, y el Mirador Inferior, junto a la base de la cascada, donde se aprecian las cristalizaciones de travertino vivo. A lo largo del cauce hay varios saltos menores y restos de antiguos molinos que dan nombre al paraje.`,
+        id: "salida",
+        heading: "Del puente a los miradores",
+        body: "Localiza las flechas del paseo junto al conjunto de la ermita. Baja por la margen derecha del Molinar. Tras el primer mirador, las escaleras de piedra llevan a un desvío a la izquierda. Acércate al mirador de piedra y mira atrás para ver el desfiladero.",
+        link: {
+          label: "Plano de la Confederación Hidrográfica del Ebro",
+          href: "https://www.chebro.es/documents/20121/3557414/10%2BFri%CC%81as%2By%2BTobera.pdf/7d7145b2-7d3f-494f-0994-b5f77f7963f9"
+        }
       },
       {
-        id: 'duracion',
-        heading: 'Tiempo y dificultad',
-        body: `El paseo completo se hace cómodamente en entre 1,5 y 2,5 horas según el ritmo, con desnivel suave en la parte superior. En primavera y tras lluvias el caudal es mayor y el suelo puede estar resbaladizo: calzado cerrado y antideslizante es recomendable.`,
-      },
+        id: "miradores",
+        heading: "Después de los saltos",
+        body: "Vuelve del ramal de las cascadas para buscar el paso de piedras. Si el agua lo cubre o no tienes apoyo firme, desanda el camino. En la otra orilla, sube por las calles de Tobera y cruza el puente indicado para recuperar las escaleras de salida."
+      }
     ],
     faq: [
       {
-        q: '¿La ruta es apta para niños y mayores?',
-        a: `Sí, en su mayor parte. El tramo al Mirador Superior es de pendiente moderada y transitable; el descenso a la base conviene hacerlo con precaución por rocas húmedas. Familias con coches de bebé pueden dejar el carrito en el Área Recreativa.`,
+        q: "¿Cuánto dura el paseo del Molinar?",
+        a: "El panel indica de 30 a 60 minutos para 1 km y unos 45 m de desnivel. Las paradas largas y el traslado desde Frías se añaden aparte."
       },
       {
-        q: '¿Se puede hacer la ruta sin guía?',
-        a: `Sí. La señalización y los paneles interpretativos permiten hacerla por libre. Las actividades geoturísticas en grupo se consultan en la Oficina Municipal de Turismo de Frías.`,
+        q: "¿Dónde empiezo si solo quiero ver la ermita?",
+        a: "Desde el aparcamiento del desfiladero localiza el puente y la fachada. Puedes ver el conjunto exterior sin bajar a los saltos."
       },
       {
-        q: '¿Hay alguna ruta más larga que conecte con Frías?',
-        a: `Sí. El sendero PR-BU 15 (Raíces de Castilla) es una ruta de mayor recorrido que enlaza varios pueblos de la comarca, y existe un variante señalizada que conecta Tobera con el casco histórico de Frías por la margen del Molinar.`,
+        q: "¿Se ve más de una cascada?",
+        a: "Sí. El itinerario pasa por dos saltos. Desde el mirador de piedra también se ven las casas y el puente del pueblo."
       },
+      {
+        q: "¿Puedo hacer la vuelta con carrito?",
+        a: "Las escaleras, las piedras del cauce y la rampa impiden contar con un recorrido continuo sin escalones. Valora el entorno del puente antes de iniciar el descenso."
+      },
+      {
+        q: "¿Qué hago después de una lluvia fuerte?",
+        a: "Respeta cualquier cierre. Si los peldaños están resbaladizos, quédate arriba. No te adentres en el río para evitar un paso inundado."
+      },
+      {
+        q: "¿Cómo distingo la vuelta local del camino a Frías?",
+        a: "Sigue las flechas del paseo del Molinar. Al principio comparte trazado con el PR-BU 15 y otros senderos, así que el color de las marcas no basta."
+      }
     ],
-    related: ['como-llegar', 'aparcamiento', 'que-ver-en-tobera', 'fotos', 'ruta-frias-tobera'],
+    related: [
+      "como-llegar",
+      "ruta-frias-tobera",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'como-llegar': {
-    slug: 'como-llegar',
-    category: 'practico',
-    title: 'Cómo llegar a Tobera (pedanía de Frías, Burgos)',
-    metaTitle: 'Cómo llegar a Tobera: coche, autobús y últimos kilómetros desde Burgos o Bilbao',
-    metaDescription: `Cómo llegar a la Cascada de Tobera en coche desde Burgos, Bilbao o Vitoria, últimos kilómetros por la BU-V-1002, y opciones de transporte público a Frías.`,
-    intro: `Tobera es una pedanía del municipio de Frías, en la comarca de Las Merindades (Burgos). El acceso en coche es el más cómodo; en transporte público se llega hasta Frías y desde allí queda un tramo a pie o en taxi.`,
+    slug: "como-llegar",
+    category: "tobera",
+    title: "Cómo llegar de Frías a la cascada de Tobera por la BU-504",
+    metaTitle: "Cómo llegar de Frías a la cascada de Tobera por la BU-504",
+    metaDescription: "Dónde dejar la BU-504, cómo reconocer el aparcamiento frente a la ermita y qué comprobar si llegas a Frías sin coche.",
+    intro: "Desde Frías toma la BU-504 hacia Briviesca. En unos 2 km llegas a Tobera. Para empezar el paseo de las cascadas, sigue unos cientos de metros más hasta el aparcamiento de la derecha, frente a la ermita de Santa María de la Hoz.",
     sections: [
       {
-        id: 'coche',
-        heading: 'En coche',
-        body: `Desde Burgos ciudad (unos 78 km, ~1 h 10 min) se toma la N-234 hasta Briviesca y luego las carreteras comarcales BU-V-1001 y BU-V-1002 en dirección a Frías y Tobera. Los últimos 3 km tienen curvas cerradas: conviene conducir con atención, especialmente con lluvia o nieve.`,
+        id: "salida",
+        heading: "Qué punto guardar en el navegador",
+        body: "Guarda el inicio del paseo del Molinar antes de salir. Si buscas solo «Cascada de Tobera», el mapa puede llevarte al salto dentro del pueblo. Para reunirte con alguien, usa el aparcamiento del desfiladero como referencia.",
+        link: {
+          label: "Inicio del paseo en Google Maps",
+          href: "https://maps.app.goo.gl/H2RC9icZS3KVTWzs9"
+        }
       },
       {
-        id: 'publico',
-        heading: 'Transporte público',
-        body: `Existen líneas de autobús Burgos–Briviesca y conexiones hasta Frías, con parada en el cruce de Tobera a algo más de 1 km del mirador superior por camino asfaltado. Los horarios son más reducidos en fin de semana; confírmalos antes de viajar. Desde los aeropuertos de Burgos, Vitoria, Bilbao o Santander se recomienda alquiler de coche.`,
+        id: "acceso",
+        heading: "Al llegar al desfiladero",
+        body: "Comprueba las señales antes de entrar. Si no hay plaza, sigue hasta un lugar autorizado donde puedas maniobrar. Evita esperar en una curva o bloquear la entrada de los vecinos.",
+        link: {
+          label: "Incidencias de tráfico de la DGT",
+          href: "https://www.dgt.es/conoce-el-estado-del-trafico/informacion-e-incidencias-de-trafico/"
+        }
       },
       {
-        id: 'gps',
-        heading: 'Cómo situar el destino en el navegador',
-        body: `Usa la dirección "C. San Vicente, 2, 09211 Tobera, Burgos" o el enlace de Google Maps de la ficha oficial. El último tramo pierde cobertura en algunos puntos; descarga la ruta antes de salir.`,
-      },
+        id: "sin-coche",
+        heading: "Si llegas en autobús a Frías",
+        body: "Antes de comprar el billete de vuelta, confirma la parada exacta y la última salida para tu fecha. Si vas a caminar, descarga el trazado del PR-BU 15 y reserva tiempo para desandar el camino. Para volver en taxi, acuerda el punto de recogida con antelación.",
+        link: {
+          label: "Trazado de Raíces de Castilla",
+          href: "https://www.raicesdecastilla.com/pr-bu-15-raices-de-castilla/"
+        }
+      }
     ],
     faq: [
       {
-        q: '¿Se puede visitar Tobera sin coche?',
-        a: `Es posible combinando autobús hasta Frías y a pie/taxi el último tramo, pero las frecuencias son limitadas. Consulta la página sin-coche para valorar la opción.`,
+        q: "¿Los 2 km terminan en el aparcamiento?",
+        a: "Son la distancia aproximada por carretera hasta Tobera. Desde Frías, el inicio del paseo queda algo más adelante en dirección a Briviesca."
       },
       {
-        q: '¿Hay peaje o autopista obligatoria?',
-        a: `No. La ruta se hace por carretera convencional (N-234 y comarcales). El único coste es el combustible; el aparcamiento en Tobera es gratuito.`,
+        q: "¿Qué veo primero al bajar del coche?",
+        a: "El puente de piedra y la ermita están junto al inicio. Busca el panel del paseo antes de bajar a los miradores."
       },
       {
-        q: '¿A qué distancia está de Bilbao?',
-        a: `Unos 90–100 km (aprox. 1 h 30 min – 1 h 45 min) por la A-625 / N-625 y la N-232 hasta la zona de Frías.`,
+        q: "¿Se puede ir a pie desde Frías?",
+        a: "Sí, el PR-BU 15 pasa por Tobera camino de Oña. Utiliza su trazado peatonal para planificar la ida y la vuelta."
       },
+      {
+        q: "¿Hay una parada garantizada junto a la cascada?",
+        a: "No cuentes con ella sin comprobar el servicio de ese día. Si el billete indica Frías, organiza también el tramo hasta Tobera."
+      },
+      {
+        q: "¿Dónde consulto si hay cortes?",
+        a: "Consulta la BU-504 en el mapa de la DGT antes de salir. En el desfiladero sigue los desvíos locales aunque el navegador indique otra cosa."
+      },
+      {
+        q: "¿Cuánto tiempo añado para las cascadas?",
+        a: "El panel indica entre 30 y 60 minutos para la vuelta por el Molinar. Suma aparte el viaje desde Frías y las paradas para hacer fotos."
+      }
     ],
-    related: ['aparcamiento', 'sin-coche', 'ruta-frias-tobera', 'excursion-desde-bilbao', 'excursion-desde-burgos'],
+    related: [
+      "ruta-cascadas-tobera",
+      "ruta-frias-tobera",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'aparcamiento': {
@@ -1169,40 +1219,69 @@ export const es: TopicLocaleContent = {
   },
 
   'ruta-frias-tobera': {
-    slug: 'ruta-frias-tobera',
-    category: 'rutas',
-    title: 'Ruta a pie de Frías a Tobera',
-    metaTitle: 'Ruta Frías–Tobera: camino señalizado, distancia y vuelta',
-    metaDescription: `Ruta a pie de Frías a Tobera por el Molinar: distancia aproximada, señalización y opciones de vuelta.`,
-    intro: `Existe un recorrido señalizado que une el casco de Frías con la pedanía de Tobera por la margen del río Molinar. Es una buena opción para quienes quieren hacer la ruta sin coche.`,
+    slug: "ruta-frias-tobera",
+    category: "rutas",
+    title: "De Frías a Tobera a pie por el PR-BU 15",
+    metaTitle: "De Frías a Tobera a pie por el PR-BU 15",
+    metaDescription: "Cómo seguir el tramo hacia Tobera, enlazar con los miradores del Molinar y calcular la vuelta a Frías sin confundir las distancias.",
+    intro: "En Frías busca el PR-BU 15 en dirección a Oña. Tobera es la primera localidad del itinerario en ese sentido. Si tu destino son las cascadas, deja el recorrido largo en Tobera antes de seguir hacia Ranera.",
     sections: [
       {
-        id: 'trazado',
-        heading: 'El trazado',
-        body: `El sendero conecta Frías con Tobera siguiendo el entorno del Molinar. Es de mayor recorrido que el paseo local de la cascada y requiere preparación física y de agua.`,
+        id: "trazado",
+        heading: "Cómo elegir el tramo en el mapa",
+        body: "Raíces de Castilla publica la etapa de Oña a Frías. Descarga el trazado y léelo al revés desde Frías hasta Tobera. Marca tu salida real y el punto de regreso. Los 27 km de la ficha corresponden a la etapa entera.",
+        link: {
+          label: "Ficha y descarga del PR-BU 15",
+          href: "https://www.raicesdecastilla.com/pr-bu-15-raices-de-castilla/"
+        }
       },
       {
-        id: 'vuelta',
-        heading: 'Cómo volver',
-        body: `Puedes volver por el mismo sendero o combinar con transporte (taxi o autobús desde Frías). Planifica la vuelta antes de empezar, sobre todo si vas con niños o mascotas.`,
+        id: "enlace",
+        heading: "Al encontrar el Molinar",
+        body: "Busca las flechas del paseo local. Al principio coinciden varias rutas y los colores de las marcas pueden confundirte. Si llegas por las casas del pueblo, sitúate primero en el plano para decidir si subes a la ermita o visitas los saltos desde abajo.",
+        link: {
+          label: "Plano del paseo del Molinar",
+          href: "https://www.chebro.es/documents/20121/3557414/10%2BFri%CC%81as%2By%2BTobera.pdf/7d7145b2-7d3f-494f-0994-b5f77f7963f9"
+        }
       },
       {
-        id: 'precaucion',
-        heading: 'Precauciones',
-        body: `Lleva calzado adecuado, agua y protección solar. El trazado junto al río puede estar resbaladizo tras la lluvia.`,
-      },
+        id: "vuelta",
+        heading: "Fija una hora para dar la vuelta",
+        body: "Usa el tiempo real de ida como primera referencia y añade margen para las subidas y la luz disponible. Si vas justo, elige un mirador y regresa por terreno conocido en vez de completar la vuelta por el río."
+      }
     ],
     faq: [
       {
-        q: '¿Cuánto dura la ruta a pie?',
-        a: `Depende del punto exacto de inicio en Frías; cuenta con una jornada de varias horas ida y vuelta.`,
+        q: "¿Puedo usar la distancia de la BU-504 para calcular la caminata?",
+        a: "No. Los 2 km aproximados describen el acceso por carretera. Mide el tramo desde tu salida en el trazado del PR."
       },
       {
-        q: '¿Está bien señalizada?',
-        a: `Sí, forma parte de la red de senderos señalizados de la comarca; lleva el mapa descargado por si pierdes cobertura.`,
+        q: "¿El paseo de 1 km me devuelve a Frías?",
+        a: "Termina en Tobera. Para volver andando hay que retomar el PR hacia Frías."
       },
+      {
+        q: "¿Debo ir hasta Ranera?",
+        a: "No. Si sales de Frías, Ranera queda después de Tobera en dirección a Oña. Revisa el plano antes de seguir."
+      },
+      {
+        q: "¿Qué hago si pierdo las marcas?",
+        a: "Vuelve a la última señal reconocible y contrasta el mapa. Evita improvisar un atajo por la carretera del desfiladero."
+      },
+      {
+        q: "¿Hay que cruzar el río por las piedras?",
+        a: "Solo para seguir esa parte de la vuelta local. Si el agua las cubre o resbalan, vuelve por el mismo camino sin cruzar."
+      },
+      {
+        q: "¿Puedo dejar la vuelta para el último autobús?",
+        a: "Comprueba dónde para y a qué hora sale. Si el servicio parte de Frías, tendrás que estar de vuelta allí antes de la salida."
+      }
     ],
-    related: ['frias-y-tobera-un-dia', 'como-llegar', 'sin-coche', 'con-ninos'],
+    related: [
+      "ruta-cascadas-tobera",
+      "como-llegar",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'ruta-dos-cascadas': {

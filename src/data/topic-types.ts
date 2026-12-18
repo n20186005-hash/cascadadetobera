@@ -10,6 +10,7 @@ export type TopicSection = {
   id: string;
   heading: string;
   body: string;
+  link?: { label: string; href: string };
 };
 
 export type TopicFaq = {

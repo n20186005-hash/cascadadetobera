@@ -2,43 +2,135 @@ import type { TopicLocaleContent } from '../topic-types';
 
 export const zh: TopicLocaleContent = {
   'ruta-cascadas-tobera': {
-    slug: 'ruta-cascadas-tobera',
-    category: 'tobera',
-    title: '托贝拉瀑布步道：如何走莫利纳尔小径',
-    metaTitle: '托贝拉瀑布路线：起点、距离与看点',
-    metaDescription: `如何走托贝拉瀑布旁的莫利纳尔步道（Paseo del Molinar）：从休闲区出发、观景台、所需时间与通往弗里亚斯的连接。`,
-    intro: `莫利纳尔步道（Paseo del Molinar）是一条有路标、难度低的步道，让你不必离开托贝拉村就能看到托贝拉瀑布和莫利纳尔河上几处较小的瀑布。步道从村属的休闲区步行出发，距主入口约 400 米。`,
+    slug: "ruta-cascadas-tobera",
+    category: "tobera",
+    title: "托贝拉瀑布步道，从隐修院走到莫利纳尔河两处跌水",
+    metaTitle: "托贝拉瀑布步道，从隐修院走到莫利纳尔河两处跌水",
+    metaDescription: "从石桥出发走约 1 公里的村内环线，沿途找观景台，在过河踏石前决定继续还是原路折返。",
+    intro: "从圣玛丽亚隐修院（Santa María de la Hoz）和石桥旁出发，顺着说明牌旁的小路下行，就能沿莫利纳尔河看到两处瀑布。绕村返回要踩踏石过河，还要走一段陡坡。",
     sections: [
-      { id: 'start', heading: '路线从哪开始', body: `步道始于托贝拉休闲区，那里有桌椅、洗手间（按休闲区开放时间）、说明牌和自行车架。从这里沿着夯实并设有标志的小路（白色—红色地方步道 SL-BU 17）环绕瀑布，回到起点形成环线。` },
-      { id: 'views', heading: '观景台与看点', body: `沿途有上观景台（可达、俯瞰主瀑布）和瀑布底部下方的下观景台，可看到活体石灰华。沿河床还有几处较小瀑布和旧磨坊遗迹，正是地名由来。` },
-      { id: 'time', heading: '时间与难度', body: `完整环线按轻松步速约需 1.5–2.5 小时，上段为缓坡。雨后地面易滑，建议穿包脚防滑鞋。` },
+      {
+        id: "transport",
+        heading: "从弗里亚斯出发",
+        body: "沿 BU-504 往 Briviesca 方向开约 2 公里到托贝拉，再往前几百米，右侧停车区正对隐修院。页面上的瀑布定位指向村内跌水处。"
+      },
+      {
+        id: "start",
+        heading: "从石桥下到观景台",
+        body: "在隐修院附近找河畔步道箭头，沿莫利纳尔河右岸下行。过第一个观景台后沿石阶继续走，留意左侧岔路。走到石砌观景台后回头看，可以看到来时的峡谷。",
+        link: {
+          label: "查看埃布罗河流域管理局步道图",
+          href: "https://www.chebro.es/documents/20121/3557414/10%2BFri%CC%81as%2By%2BTobera.pdf/7d7145b2-7d3f-494f-0994-b5f77f7963f9"
+        }
+      },
+      {
+        id: "crossing",
+        heading: "看过瀑布后怎么走？",
+        body: "从看瀑布的支路退回，找到过河踏石。石块被水淹没或落脚不稳就原路返回。若能安全到达对岸，沿村内街巷上坡，按路标过桥，接回起点附近的石阶。"
+      }
     ],
     faq: [
-      { q: '适合老人和小孩吗？', a: `大部分适合。上观景台为缓坡可步行；下到瀑底需留意湿滑岩石。婴儿车可留在休闲区。` },
-      { q: '可以不跟向导自己走吗？', a: `可以。路标和说明牌支持自助游览。团体地质导览可在弗里亚斯市政旅游办公室咨询。` },
-      { q: '有到弗里亚斯的长步道吗？', a: `有。PR-BU 15（Raíces de Castilla）是连接本区多个村镇的较长路线，另有标志支路沿莫利纳尔河岸连接托贝拉与弗里亚斯老城。` },
+      {
+        q: "环线走一圈要多久？",
+        a: "说明牌标注约 1 公里，高差约 45 米，参考时间为 30 至 60 分钟。长时间拍照和从弗里亚斯往返另计。"
+      },
+      {
+        q: "只看隐修院需要下到河边吗？",
+        a: "从峡谷停车区就能找到石桥和隐修院正面。只看建筑外观，可以省去下到瀑布的石阶。"
+      },
+      {
+        q: "沿途只有一处瀑布吗？",
+        a: "这条线路经过两处跌水。站在石砌观景台还能看到村里的房屋和下方的桥。"
+      },
+      {
+        q: "能推婴儿车走完全程吗？",
+        a: "途中有石阶、过河踏石和陡坡，无法一路平推。先在桥边查看地面，再决定是否下行。"
+      },
+      {
+        q: "大雨后该怎么安排？",
+        a: "遇到封闭标志就止步。石阶打滑时留在上方，踏石被淹时不要涉水绕行。"
+      },
+      {
+        q: "怎么避免误入去弗里亚斯的长线？",
+        a: "认准莫利纳尔河散步道的方向箭头。起点附近有一段与 PR-BU 15 等线路重合，只看色标容易跟错。"
+      }
     ],
-    related: ['como-llegar', 'aparcamiento', 'que-ver-en-tobera', 'fotos', 'ruta-frias-tobera'],
+    related: [
+      "como-llegar",
+      "ruta-frias-tobera",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'como-llegar': {
-    slug: 'como-llegar',
-    category: 'practico',
-    title: '如何到达托贝拉（布尔戈斯省弗里亚斯辖区）',
-    metaTitle: '如何到达托贝拉：自驾、巴士与最后几公里',
-    metaDescription: `如何自驾从布尔戈斯、毕尔巴鄂或维多利亚前往托贝拉瀑布，最后一段走 BU-V-1002，以及到弗里亚斯的公共交通。`,
-    intro: `托贝拉是布尔戈斯省拉斯梅林达德斯地区弗里亚斯市的一个村。自驾最方便；乘公共交通可到弗里亚斯，再步行或打车走完最后一段。`,
+    slug: "como-llegar",
+    category: "tobera",
+    title: "从弗里亚斯到托贝拉瀑布怎么走？BU-504 公路与步道入口",
+    metaTitle: "从弗里亚斯到托贝拉瀑布怎么走？BU-504 公路与步道入口",
+    metaDescription: "从 Frías 出发，辨认隐修院对面的停车区，区分瀑布定位和步道入口，并安排无车往返。",
+    intro: "从弗里亚斯（Frías）沿 BU-504 公路往布里维耶斯卡（Briviesca）方向开，约 2 公里抵达托贝拉村。继续前行几百米，右手边是峡谷停车区，对面就是圣玛丽亚隐修院（Santa María de la Hoz）。",
     sections: [
-      { id: 'car', heading: '自驾', body: `从布尔戈斯市区（约 78 公里，约 1 小时 10 分）走 N-234 到布里维斯卡，再经 BU-V-1001、BU-V-1002 前往弗里亚斯和托贝拉。最后 3 公里弯道较急，雨天或雪天请小心。` },
-      { id: 'public', heading: '公共交通', body: `有布尔戈斯—布里维斯卡的巴士，可转乘到弗里亚斯，在托贝拉路口下车，距上观景台约 1 公里多的铺装路。周末班次较少，出行前请确认。从布尔戈斯、维多利亚、毕尔巴鄂或桑坦德机场建议租车。` },
-      { id: 'gps', heading: '导航如何设目的地', body: `使用地址「C. San Vicente, 2, 09211 Tobera, Burgos」或官方 Google 地图链接。最后一段会失去信号，出发前请下载路线。` },
+      {
+        id: "start",
+        heading: "导航要选哪个点？",
+        body: "直接搜瀑布，地图可能把终点落在村里的跌水旁。想从头走莫利纳尔河步道，请先保存峡谷停车区的位置。约人接送时也可以把这个定位发给对方。",
+        link: {
+          label: "用 Google 地图查看步道起点",
+          href: "https://maps.app.goo.gl/H2RC9icZS3KVTWzs9"
+        }
+      },
+      {
+        id: "road",
+        heading: "驶入峡谷前",
+        body: "先看停车标志。车位已满就继续开到允许且能安全调头的地方，别在弯道等候，也别堵住住户的出入口。",
+        link: {
+          label: "西班牙交通总局路况查询",
+          href: "https://www.dgt.es/conoce-el-estado-del-trafico/informacion-e-incidencias-de-trafico/"
+        }
+      },
+      {
+        id: "bus",
+        heading: "搭巴士到弗里亚斯后怎么办？",
+        body: "买回程票前，先确认当天上车地点与末班时间。准备步行就下载 PR-BU 15 轨迹，算上原路返回的时间。打算坐出租车就提前约好接车点。",
+        link: {
+          label: "查看 Raíces de Castilla 步道轨迹",
+          href: "https://www.raicesdecastilla.com/pr-bu-15-raices-de-castilla/"
+        }
+      }
     ],
     faq: [
-      { q: '没有车能去托贝拉吗？', a: `可以：搭巴士到弗里亚斯，再步行/打车走完最后一段，但班次有限。详见「无车出行」页。` },
-      { q: '有收费或必走高速吗？', a: `没有。全程走普通公路（N-234 及地方公路），唯一花费是油费，托贝拉停车免费。` },
-      { q: '离毕尔巴鄂多远？', a: `约 90–100 公里（约 1 小时 30 分—1 小时 45 分），经 A-625 / N-625、N-232 前往弗里亚斯一带。` },
+      {
+        q: "开满 2 公里就到停车区了吗？",
+        a: "约 2 公里是到村子的公路距离。从弗里亚斯过来，还要往布里维耶斯卡方向再开一段才到步道起点。"
+      },
+      {
+        q: "下车先看什么？",
+        a: "先找石桥和隐修院，再到步道说明牌确认方向，沿石阶下行看瀑布。"
+      },
+      {
+        q: "能从弗里亚斯步行过来吗？",
+        a: "可以。往奥尼亚（Oña）方向的 PR-BU 15 经过托贝拉，规划往返要看步道轨迹。"
+      },
+      {
+        q: "巴士会停在瀑布旁吗？",
+        a: "应核对当天班次的停靠站。车票只到弗里亚斯时，仍需安排到托贝拉的这一段。"
+      },
+      {
+        q: "出发前在哪查封路？",
+        a: "在西班牙交通总局（DGT）路况地图查 BU-504。导航与当地临时绕行标志有出入时，以现场指示为准。"
+      },
+      {
+        q: "看瀑布还要留多久？",
+        a: "说明牌给村内环线的参考时间为 30 至 60 分钟。从弗里亚斯往返和长时间拍照要另外留时间。"
+      }
     ],
-    related: ['aparcamiento', 'sin-coche', 'ruta-frias-tobera', 'excursion-desde-bilbao', 'excursion-desde-burgos'],
+    related: [
+      "ruta-cascadas-tobera",
+      "ruta-frias-tobera",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'aparcamiento': {
@@ -197,22 +289,69 @@ export const zh: TopicLocaleContent = {
   },
 
   'ruta-frias-tobera': {
-    slug: 'ruta-frias-tobera',
-    category: 'rutas',
-    title: '弗里亚斯到托贝拉步行路线',
-    metaTitle: '弗里亚斯—托贝拉路线：标志步道、距离与回程',
-    metaDescription: `弗里亚斯到托贝拉沿莫利纳尔的步行路线：大约距离、路标与回程选项。`,
-    intro: `有一条标志步道沿莫利纳尔河岸连接弗里亚斯老城与托贝拉村，适合想无车走完路线的人。`,
+    slug: "ruta-frias-tobera",
+    category: "rutas",
+    title: "从弗里亚斯步行到托贝拉，怎样走 PR-BU 15？",
+    metaTitle: "从弗里亚斯步行到托贝拉，怎样走 PR-BU 15？",
+    metaDescription: "看懂奥尼亚至弗里亚斯的路线图，找到托贝拉下撤点，接上莫利纳尔河观景步道并安排返程。",
+    intro: "从弗里亚斯（Frías）沿 PR-BU 15 朝奥尼亚（Oña）方向走，路线表上第一个村子就是托贝拉（Tobera）。只想看瀑布，到这里就转入村内步道，别继续往拉内拉（Ranera）走。",
     sections: [
-      { id: 'layout', heading: '路线走向', body: `步道沿莫利纳尔周边连接弗里亚斯与托贝拉，比村中瀑布步道更长，需要体能与饮水准备。` },
-      { id: 'return', heading: '如何返回', body: `可原路返回，或结合交通（弗里亚斯的出租车或巴士）。出发前规划回程，尤其带小孩或宠物时。` },
-      { id: 'care', heading: '注意事项', body: `穿合适鞋、带水与防晒。河岸路段雨后易滑。` },
+      {
+        id: "track",
+        heading: "地图方向和出发方向相反怎么办？",
+        body: "Raíces de Castilla 按奥尼亚到弗里亚斯的顺序介绍这段路。下载轨迹，从弗里亚斯一端反向找到托贝拉，标好实际起点和折返点。资料里的 27 公里涵盖整段线路。",
+        link: {
+          label: "查看并下载 PR-BU 15 轨迹",
+          href: "https://www.raicesdecastilla.com/pr-bu-15-raices-de-castilla/"
+        }
+      },
+      {
+        id: "join",
+        heading: "接上莫利纳尔河步道",
+        body: "几条线路在村内步道起点附近重合，选路时要看指向河畔散步道的箭头。若先走到民居之间，先在图上找到自己，再决定上坡看隐修院，还是从低处看瀑布。",
+        link: {
+          label: "查看莫利纳尔河步道图",
+          href: "https://www.chebro.es/documents/20121/3557414/10%2BFri%CC%81as%2By%2BTobera.pdf/7d7145b2-7d3f-494f-0994-b5f77f7963f9"
+        }
+      },
+      {
+        id: "return",
+        heading: "先定折返时间",
+        body: "按来程实际用时初估返程，再给上坡和天黑前赶路留出余量。时间紧就选一处观景台，从熟悉的路折返。"
+      }
     ],
     faq: [
-      { q: '步行多久？', a: `取决于弗里亚斯具体起点；往返为几小时的一日行程。` },
-      { q: '路标清楚吗？', a: `清楚，属本区标志步道网；请下载地图以防失联。` },
+      {
+        q: "可以用 BU-504 的里程估算步行时间吗？",
+        a: "约 2 公里是开车到村子的参考距离。步行要在 PR 轨迹上从实际出发点量到目的地。"
+      },
+      {
+        q: "走完 1 公里环线就回到弗里亚斯了吗？",
+        a: "环线在托贝拉村内结束。回弗里亚斯还要重新接上朝 Frías 方向的 PR 步道。"
+      },
+      {
+        q: "需要走到拉内拉吗？",
+        a: "不需要。从弗里亚斯出发，过了托贝拉才到拉内拉。看到往 Ranera 的路牌时先核对位置。"
+      },
+      {
+        q: "找不到路标怎么办？",
+        a: "回到上一个能确认的标记，对照离线轨迹。不要沿峡谷公路抄近路。"
+      },
+      {
+        q: "必须踩石头过河吗？",
+        a: "只有走村内环线的过河段才涉及踏石。石面湿滑或被淹时就沿原路退回。"
+      },
+      {
+        q: "返程能赶上末班车吗？",
+        a: "先查发车站和发车时间。如果车从弗里亚斯开出，还要预留从托贝拉走回车站的时间。"
+      }
     ],
-    related: ['frias-y-tobera-un-dia', 'como-llegar', 'sin-coche', 'con-ninos'],
+    related: [
+      "ruta-cascadas-tobera",
+      "como-llegar",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'donde-dormir': {

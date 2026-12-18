@@ -13,6 +13,9 @@ export default function FullPlaceGuide({ content, locale, guide }: Props) {
   const { title, place } = content;
   const t = nearbyLabels[locale];
   const g = guideLabels(locale);
+  const drivingLabel = content.slug === 'ruta-cascadas-tobera'
+    ? ({ es: 'De Frías al inicio del paseo', en: 'Drive from Frías to the trailhead', zh: '从弗里亚斯驾车到步道起点', fr: 'De Frías au départ de la promenade' } as Record<string, string>)[locale]
+    : g.byCar;
   return (
     <>
       <header>
@@ -59,12 +62,12 @@ export default function FullPlaceGuide({ content, locale, guide }: Props) {
 
       <GuideSection id="admission" title={g.admission}>
         <p>{guide.admission}</p>
-        {guide.rest.filter((section) => section.id === 'access').map((section) => <p key={section.id} className="mt-3">{section.body}</p>)}
+        {guide.rest.filter((section) => section.id === 'access').map((section) => <p key={section.id} className="mt-3">{section.body} {section.link && <a className="underline" href={section.link.href}>{section.link.label}</a>}</p>)}
       </GuideSection>
 
       <GuideSection id="getting-there" title={t.drive}>
         <p>{guide.travel}</p>
-        <a className="mt-2 inline-block underline" href={guide.directions}>{g.byCar}</a>
+        <a className="mt-2 inline-block underline" href={guide.directions}>{drivingLabel}</a>
       </GuideSection>
 
       <GuideSection id="discover" title={g.discovery}>
@@ -74,7 +77,7 @@ export default function FullPlaceGuide({ content, locale, guide }: Props) {
             {guide.rest.filter((section) => section.id !== 'access').map((section) => (
               <div key={section.id} id={section.id}>
                 <h3 className="font-medium text-[var(--text-primary)]">{section.heading}</h3>
-                <p className="mt-1">{section.body}</p>
+                <p className="mt-1">{section.body} {section.link && <a className="underline" href={section.link.href}>{section.link.label}</a>}</p>
               </div>
             ))}
           </div>
@@ -101,7 +104,7 @@ export default function FullPlaceGuide({ content, locale, guide }: Props) {
         <address className="not-italic">{place.town}</address>
         <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
           <a className="underline" href={place.map}>{t.map}</a>
-          <a className="underline" href={guide.directions}>{g.byCar}</a>
+          <a className="underline" href={guide.directions}>{drivingLabel}</a>
         </div>
       </GuideSection>
     </>

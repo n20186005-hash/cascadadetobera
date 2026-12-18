@@ -2,43 +2,135 @@ import type { TopicLocaleContent } from '../topic-types';
 
 export const en: TopicLocaleContent = {
   'ruta-cascadas-tobera': {
-    slug: 'ruta-cascadas-tobera',
-    category: 'tobera',
-    title: 'Tobera waterfalls walk: how to do the Paseo del Molinar',
-    metaTitle: 'Tobera waterfalls route: start point, distance and what to see',
-    metaDescription: `How to walk the Paseo del Molinar by the Cascada de Tobera: start at the Recreational Area, viewpoints, duration and connection to Frías.`,
-    intro: `The Paseo del Molinar is a signed, easy walk that lets you see the Cascada de Tobera and several smaller falls of the Molinar river without leaving the hamlet. It is done on foot from the municipal Recreational Area, about 400 m from the main access.`,
+    slug: "ruta-cascadas-tobera",
+    category: "tobera",
+    title: "Tobera Falls walk from the chapel along the Molinar",
+    metaTitle: "Tobera Falls walk from the chapel along the Molinar",
+    metaDescription: "Follow the 1 km Tobera waterfall circuit from the stone bridge to the viewpoints and decide whether to cross the river or turn back.",
+    intro: "Start by the stone bridge and Santa María de la Hoz chapel. The path descends from the information board to the waterfalls on the Molinar. The return through the village involves stepping stones and a steep ramp.",
     sections: [
-      { id: 'start', heading: 'Where the route starts', body: `The walk begins at the Tobera Recreational Area, with tables, toilets (in area hours), an info panel and a bike rack. From there a compact signed path (white-red local trail SL-BU 17) circles the waterfall and returns to the start as a loop.` },
-      { id: 'views', heading: 'Viewpoints and points of interest', body: `Along the way are the Upper Viewpoint (accessible, top-down view of the main fall) and the Lower Viewpoint by the base, where you see the living travertine. Several minor falls and old mill remains give the place its name.` },
-      { id: 'time', heading: 'Time and difficulty', body: `The full loop takes about 1.5–2.5 hours at an easy pace, with a gentle climb to the upper section. After rain the ground can be slippery: wear closed, grippy shoes.` },
+      {
+        id: "transport",
+        heading: "From Frías",
+        body: "Take the BU-504 towards Briviesca for about 2 km to Tobera. Continue a few hundred metres to the parking area on the right opposite the chapel. The waterfall pin marks the cascade in the village."
+      },
+      {
+        id: "start",
+        heading: "From the bridge to the viewpoints",
+        body: "Look for the local walk arrows by the chapel. Descend along the right bank of the Molinar. Beyond the first viewpoint, stone steps lead to a left turn. Take it to the stone lookout and look back up the gorge.",
+        link: {
+          label: "Ebro River Basin Authority trail map",
+          href: "https://www.chebro.es/documents/20121/3557414/10%2BFri%CC%81as%2By%2BTobera.pdf/7d7145b2-7d3f-494f-0994-b5f77f7963f9"
+        }
+      },
+      {
+        id: "crossing",
+        heading: "Beyond the waterfalls",
+        body: "Retrace the waterfall spur to find the stepping stones. Turn back if they are submerged or you cannot get a firm footing. On the far bank, climb the village streets and cross the signposted bridge to rejoin the steps to the start."
+      }
     ],
     faq: [
-      { q: 'Is it suitable for children and older visitors?', a: `Yes, for the most part. The Upper Viewpoint is a moderate, walkable slope; the descent to the base needs care on wet rocks. Leave strollers at the Recreational Area.` },
-      { q: 'Can I do it without a guide?', a: `Yes. Signage and interpretive panels let you go self-guided. Group geo-tours are arranged at the Frías Municipal Tourist Office.` },
-      { q: 'Is there a longer trail to Frías?', a: `Yes. The PR-BU 15 (Raíces de Castilla) is a longer route linking villages of the comarca, and a signed variant connects Tobera with the old town of Frías along the Molinar bank.` },
+      {
+        q: "How long does the Molinar walk take?",
+        a: "The board suggests 30–60 minutes for 1 km with about 45 m of elevation change. Allow extra time for photos and travel from Frías."
+      },
+      {
+        q: "Where do I start for the chapel alone?",
+        a: "Look for the bridge and chapel façade from the gorge parking area. You can see the exterior without descending to the falls."
+      },
+      {
+        q: "Is there more than one waterfall?",
+        a: "Yes. The walk passes two cascades. From the stone lookout you can also see village houses and the bridge below."
+      },
+      {
+        q: "Can I take a pushchair around the loop?",
+        a: "Steps, stepping stones and a steep ramp break up the route. Check the ground near the bridge before committing to the descent."
+      },
+      {
+        q: "What if it has rained heavily?",
+        a: "Respect any barriers and stay at the top if the steps are slippery. Never wade around a flooded crossing."
+      },
+      {
+        q: "How do I avoid following the trail to Frías?",
+        a: "Use the arrows for the local Molinar walk. The first stretch overlaps the PR-BU 15 and other trails, so paint colours alone can mislead."
+      }
     ],
-    related: ['como-llegar', 'aparcamiento', 'que-ver-en-tobera', 'fotos', 'ruta-frias-tobera'],
+    related: [
+      "como-llegar",
+      "ruta-frias-tobera",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'como-llegar': {
-    slug: 'como-llegar',
-    category: 'practico',
-    title: 'How to get to Tobera (Frías hamlet, Burgos)',
-    metaTitle: 'How to get to Tobera: by car, bus and the last kilometres from Burgos or Bilbao',
-    metaDescription: `How to reach the Cascada de Tobera by car from Burgos, Bilbao or Vitoria, the final stretch on the BU-V-1002, and public transport options to Frías.`,
-    intro: `Tobera is a hamlet of the municipality of Frías, in the comarca of Las Merindades (Burgos). Driving is the most convenient way; by public transport you reach Frías and then walk or taxi the last stretch.`,
+    slug: "como-llegar",
+    category: "tobera",
+    title: "How to get from Frías to Tobera Falls via the BU-504",
+    metaTitle: "How to get from Frías to Tobera Falls via the BU-504",
+    metaDescription: "Find the parking area opposite the chapel, choose the right map pin and plan the last leg from Frías without a car.",
+    intro: "Take the BU-504 from Frías towards Briviesca. You reach Tobera after about 2 km. Continue a few hundred metres to the parking area on the right, opposite the chapel of Santa María de la Hoz.",
     sections: [
-      { id: 'car', heading: 'By car', body: `From Burgos city (about 78 km, ~1 h 10 min) take the N-234 to Briviesca, then the BU-V-1001 and BU-V-1002 towards Frías and Tobera. The last 3 km have tight curves: drive carefully, especially in rain or snow.` },
-      { id: 'public', heading: 'Public transport', body: `Buses run Burgos–Briviesca with connections to Frías, stopping at the Tobera crossroads just over 1 km from the upper viewpoint on a paved road. Weekend frequencies are limited; confirm before travelling. From Burgos, Vitoria, Bilbao or Santander airports, car hire is recommended.` },
-      { id: 'gps', heading: 'Setting the destination in your navigator', body: `Use "C. San Vicente, 2, 09211 Tobera, Burgos" or the official Google Maps link. Coverage drops on the final stretch; download the route before leaving.` },
+      {
+        id: "start",
+        heading: "Save the trailhead before leaving Frías",
+        body: "A search for the waterfall can put the pin down in the village. For the start of the Molinar walk, use the parking area in the gorge. Share that pin if someone is meeting you there.",
+        link: {
+          label: "Trailhead on Google Maps",
+          href: "https://maps.app.goo.gl/H2RC9icZS3KVTWzs9"
+        }
+      },
+      {
+        id: "road",
+        heading: "As you approach the gorge",
+        body: "Check the parking signs. If the spaces are full, carry on until you can turn legally and safely. Keep bends and entrances clear while waiting for your group.",
+        link: {
+          label: "DGT traffic incidents",
+          href: "https://www.dgt.es/conoce-el-estado-del-trafico/informacion-e-incidencias-de-trafico/"
+        }
+      },
+      {
+        id: "bus",
+        heading: "Arriving in Frías by bus",
+        body: "Check the stop and last departure for your travel date before booking the return. Walkers should save the PR-BU 15 track and allow time to retrace it. For a taxi, agree on a pickup point in advance.",
+        link: {
+          label: "Raíces de Castilla trail map",
+          href: "https://www.raicesdecastilla.com/pr-bu-15-raices-de-castilla/"
+        }
+      }
     ],
     faq: [
-      { q: 'Can I visit Tobera without a car?', a: `It is possible by combining bus to Frías and walking/taxi the last part, but frequencies are limited. See the without-car page.` },
-      { q: 'Is there a toll or compulsory motorway?', a: `No. The route uses conventional roads (N-234 and comarcales). The only cost is fuel; parking at Tobera is free.` },
-      { q: 'How far is it from Bilbao?', a: `About 90–100 km (roughly 1 h 30 min – 1 h 45 min) via the A-625 / N-625 and N-232 towards Frías.` },
+      {
+        q: "Does the 2 km take me to the car park?",
+        a: "That is the approximate road distance to Tobera. The trailhead is a little farther along towards Briviesca."
+      },
+      {
+        q: "What do I see first from the parking area?",
+        a: "Look for the stone bridge and chapel, then the walk information board before descending to the viewpoints."
+      },
+      {
+        q: "Can I walk from Frías?",
+        a: "Yes. The PR-BU 15 passes through Tobera on the way towards Oña. Use its walking track to plan both legs."
+      },
+      {
+        q: "Will the bus drop me by the falls?",
+        a: "Check the stops on your particular service. If your ticket ends in Frías, arrange the onward trip to Tobera separately."
+      },
+      {
+        q: "Where can I check for closures?",
+        a: "Look up the BU-504 on the DGT traffic map before leaving. Follow local diversions in the gorge even if your satnav disagrees."
+      },
+      {
+        q: "How long should I add for the falls?",
+        a: "The trail board gives 30–60 minutes for the Molinar circuit. Add travel from Frías and any long photo stops separately."
+      }
     ],
-    related: ['aparcamiento', 'sin-coche', 'ruta-frias-tobera', 'excursion-desde-bilbao', 'excursion-desde-burgos'],
+    related: [
+      "ruta-cascadas-tobera",
+      "ruta-frias-tobera",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'aparcamiento': {
@@ -197,22 +289,69 @@ export const en: TopicLocaleContent = {
   },
 
   'ruta-frias-tobera': {
-    slug: 'ruta-frias-tobera',
-    category: 'rutas',
-    title: 'Walking route from Frías to Tobera',
-    metaTitle: 'Frías–Tobera route: signed path, distance and return',
-    metaDescription: `Walking route from Frías to Tobera along the Molinar: approximate distance, signage and return options.`,
-    intro: `There is a signed route linking the core of Frías with the hamlet of Tobera along the Molinar bank. A good option for those who want to do the route without a car.`,
+    slug: "ruta-frias-tobera",
+    category: "rutas",
+    title: "Walking from Frías to Tobera on the PR-BU 15",
+    metaTitle: "Walking from Frías to Tobera on the PR-BU 15",
+    metaDescription: "Find the Tobera section of the long trail, connect to the Molinar viewpoints and plan the walk back to Frías.",
+    intro: "From Frías follow the PR-BU 15 towards Oña. Tobera is the first village listed in that direction. For the waterfalls, leave the longer trail at Tobera before it continues to Ranera.",
     sections: [
-      { id: 'layout', heading: 'The layout', body: `The trail connects Frías with Tobera following the Molinar surroundings. It is longer than the local waterfall walk and requires physical preparation and water.` },
-      { id: 'return', heading: 'How to return', body: `You can return by the same trail or combine with transport (taxi or bus from Frías). Plan the return before starting, especially with children or pets.` },
-      { id: 'care', heading: 'Precautions', body: `Wear proper shoes, water and sun protection. The riverside layout can be slippery after rain.` },
+      {
+        id: "track",
+        heading: "Pick out the right section",
+        body: "Raíces de Castilla describes the stage from Oña to Frías. Download the track and read it backwards from Frías to Tobera. Mark your actual starting point and where to turn back. The published 27 km covers the whole stage.",
+        link: {
+          label: "PR-BU 15 guide and track",
+          href: "https://www.raicesdecastilla.com/pr-bu-15-raices-de-castilla/"
+        }
+      },
+      {
+        id: "join",
+        heading: "When you reach the Molinar",
+        body: "Look for arrows for the local walk. Several trails share the first stretch, so colours alone can be confusing. If you arrive among the village houses, check the plan before deciding whether to climb to the chapel or see the falls from below.",
+        link: {
+          label: "Molinar walk map",
+          href: "https://www.chebro.es/documents/20121/3557414/10%2BFri%CC%81as%2By%2BTobera.pdf/7d7145b2-7d3f-494f-0994-b5f77f7963f9"
+        }
+      },
+      {
+        id: "return",
+        heading: "Choose a turnaround time",
+        body: "Use your outward walking time as a starting estimate and allow extra time for climbs and fading light. If time is short, visit one viewpoint and retrace familiar ground."
+      }
     ],
     faq: [
-      { q: 'How long is the walk?', a: `Depends on the exact start in Frías; count on a several-hour round trip.` },
-      { q: 'Is it well signed?', a: `Yes, it is part of the comarca\'s signed trail network; carry the downloaded map in case you lose coverage.` },
+      {
+        q: "Can I use the BU-504 distance to time my walk?",
+        a: "No. The roughly 2 km figure describes the drive to Tobera. Measure your section on the PR track from where you will start."
+      },
+      {
+        q: "Does the 1 km circuit take me back to Frías?",
+        a: "It ends in Tobera. Rejoin the PR towards Frías to walk back."
+      },
+      {
+        q: "Do I need to reach Ranera?",
+        a: "No. Coming from Frías, Ranera is beyond Tobera towards Oña. Check your position before continuing."
+      },
+      {
+        q: "What if I lose the trail markings?",
+        a: "Return to the last sign you recognised and check the downloaded track. Avoid taking a shortcut along the gorge road."
+      },
+      {
+        q: "Do I have to use the stepping stones?",
+        a: "Only to complete that part of the local loop. If the stones are submerged or slippery, turn back on the same path."
+      },
+      {
+        q: "Can I rely on the last bus home?",
+        a: "Check its departure point and time. If it leaves from Frías, allow for the walk back there before boarding."
+      }
     ],
-    related: ['frias-y-tobera-un-dia', 'como-llegar', 'sin-coche', 'con-ninos'],
+    related: [
+      "ruta-cascadas-tobera",
+      "como-llegar",
+      "ermitas-y-puente-tobera",
+      "que-ver-en-frias"
+    ]
   },
 
   'donde-dormir': {

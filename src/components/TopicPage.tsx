@@ -106,7 +106,7 @@ export default function TopicPage({
           {content.sections.map((s) => (
             <section key={s.id} id={s.id} className="mt-8">
               <h2 className="font-display text-2xl text-[var(--text-primary)]">{s.heading}</h2>
-              <p className="mt-2 text-[var(--text-secondary)] leading-relaxed">{s.body}</p>
+              <p className="mt-2 text-[var(--text-secondary)] leading-relaxed">{s.body} {s.link && <a className="underline" href={s.link.href}>{s.link.label}</a>}</p>
             </section>
           ))}
 

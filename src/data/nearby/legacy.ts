@@ -14,7 +14,11 @@ const tobera = {
 };
 
 export const legacyPlaces: Record<string, TopicPlace> = {
-  'ruta-cascadas-tobera': tobera,
+  'ruta-cascadas-tobera': {
+    ...tobera,
+    directions: 'https://www.google.com/maps/dir/?api=1&origin=Fr%C3%ADas%2C+Burgos&destination=42.748291%2C-3.307248&travelmode=driving',
+    visit: 'https://www.chebro.es/en-GB/100-itinerarios-ruta-10',
+  },
   'que-ver-en-tobera': { ...tobera, map: mapSearch('Tobera', 'Frías') },
   'rio-molinar-y-molinos': {
     town: 'Tobera, Burgos',
